@@ -35,3 +35,7 @@ These families (such as i.MX6, i.MX7) load firmware found at the one kilobyte of
 Allwinner sunxi
 ---------------
 These families (both 32 and 64bit) load firmware found at the 8 kilobyte offset of an SD or eMMC device.
+
+Rockchip SoCs (RK3xxx)
+-------------------------
+If SoCs load from SD or eMMC, they do so from sector 64 (32KB).
