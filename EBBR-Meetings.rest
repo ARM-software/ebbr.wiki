@@ -1,0 +1,23 @@
+The weekly EBBR meeting is open for anyone to join. Notes from each meeting are posted here.
+
+Date/Time
+---------
+Every Thursday at 16:30 UTC/BST, 8:30 PST/PDT, 00:30 CST
+(following UTC/BST daylight savings time shifts)
+
+Conference Details
+------------------
+Skype for Business Conference ID: `4664465 <https://meet.lync.com/armh/grant.likely/YBY93TIK>`_
+
+Online meeting: https://meet.lync.com/armh/grant.likely/YBY93TIK
+
+Skype Web App: https://meet.lync.com/armh/grant.likely/YBY93TIK?sl=1
+
+Phone: +44 2033215213, 4664465#
+
+Find a local number:
+https://dialin.lync.com/7bdb65cd-97d0-44fe-bc03-bf8072eadc33
+
+Past meetings
+-------------
+* [[EBBR Notes 26 April 2018]]
