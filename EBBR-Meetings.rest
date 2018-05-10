@@ -20,4 +20,8 @@ https://dialin.lync.com/7bdb65cd-97d0-44fe-bc03-bf8072eadc33
 
 Past meetings
 -------------
-* [[EBBR Notes 26 April 2018]]
+* [[EBBR Notes 10 May 2018|EBBR Notes 2018.05.10]]
+* [[EBBR Notes 26 April 2018|EBBR Notes 2018.04.26]]
+* [[EBBR Notes 19 April 2018|EBBR Notes 2018.04.19]]
+* [[EBBR Notes 12 April 2018|EBBR Notes 2018.04.12]]
+* [[EBBR Notes 5 April 2018|EBBR Notes 2018.04.05]]
