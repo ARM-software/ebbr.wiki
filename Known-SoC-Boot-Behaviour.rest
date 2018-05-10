@@ -8,7 +8,7 @@ Note: *The scope of this document is for systems that load firmware from some ki
 Raspberry Pi
 ------------
 
-Masked ROM looks for first MBR partition formatted as FAT and loads ``bootcode.bin``. ``bootcode.bin`` loads and runs ``start.elf``, which in turn loads ``config.txt``, ``cmdline.txt``, and an executable (defaults to ``kernel*.img``).
+Masked ROM looks for first MBR partition formatted as FAT (partition type 0x0C) and loads ``bootcode.bin``. ``bootcode.bin`` loads and runs ``start.elf``, which in turn loads ``config.txt``, ``cmdline.txt``, and an executable (defaults to ``kernel*.img``).
 
 Supposedly newer Raspberry Pis can handle GUID Partition Tables, but haven't found any information as to which.
 
