@@ -1,4 +1,4 @@
-# EBBR Notes - 26 April 2018
+# 26 April 2018
 
 ## Attendees
 
