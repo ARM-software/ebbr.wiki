@@ -39,3 +39,7 @@ These families (both 32 and 64bit) load firmware found at the 8 kilobyte offset 
 Rockchip SoCs (RK3xxx)
 -------------------------
 If SoCs load from SD or eMMC, they do so from sector 64 (32KB).
+
+QorIQ (AArch64)
+--------------
+QorIQ family SOCs (such as LS1046, LS2088) has firmware (UEFI or u-boot) from block number 0x808 onward on SD card.
