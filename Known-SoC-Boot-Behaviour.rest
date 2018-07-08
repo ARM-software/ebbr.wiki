@@ -43,3 +43,34 @@ If SoCs load from SD or eMMC, they do so from sector 64 (32KB).
 QorIQ (AArch64)
 --------------
 QorIQ family SOCs (such as LS1046, LS2088) has firmware (UEFI or u-boot) from block number 0x808 onward on SD card.
+
+TI ARMv7 SOCs
+-------------
+ROM:
+
+Many TI ARMv7 SOCs have a similar boot ROM.  This includes the AM335x SOCs used in BeagleBone family of boards, the AM57x used in the BeagleBoard X15, and the AM3530 and AM3730 used in the original BeagleBoard and BeagleBoard-xM.
+
+When booting from SD/MMC (including eMMC) the boot ROM supports raw block mode or FAT file mode.  On each boot the ROM checks for the RAW mode and then if not found attempts the FAT file mode.
+
+The raw block mode assumes 512 byte blocks and reads from blocks 0, 256, and on later devices 512, and 768.  This first location with a valid header is used.
+
+The FAT file mode looks for a bootable FAT12 (0x01), FAT16 (0x04, 0x06, 0x0E), or FAT32 (0x0B, 0x0C, 0x0F) partition type in the MBR.  The ROM then reads, verifies, and boots a file named "MLO" in the root directory of that partition.
+(The ROM also supports direct boot of FAT images w/o an MBR but this is not deemed useful.)
+
+Early boot ROMs were quiet picky about the MBR, the contents of sector 256, and the presence of long file names in the root directory of the FAT.  The ROM on AM335x and later devices is much more forgiving.
+
+The SOC boot ROM supports other boot devices including UART, [Q]SPI, NAND, NOR, USB device mode, and most support direct BOOTP/TFTP boot from Ethernet if the board meets specific constraints. 
+Other TI ARMv7 SOCs support I2C boot, SATA boot, and PCI EP slave boot.
+
+Selection of bootmode is controlled via strapping of the SYSBOOT pins on power-on-reset.  Many TI SOCs, including the ones mentioned above, try a number of boot methods for a given strapping of the SYSBOOT pins.
+
+Boards:
+
+BeagleBone Black starts ROM boot from the on board eMMC by default but will start with the uSD slot if a button is held while powering up the board.  
+Other ROM bootmodes can be configured via pull-ups and pull-downs on the SYSBOOT pins available on the expansion header.
+Board without eMMC like the original BeagleBone or the PocketBeagle start boot from the uSD.
+
+Existing firmware:
+
+The images from BeagleBoard.org switched to using raw block mode a number of years ago.  These images embedded the u-boot SPL and u-boot image in the space between the MBR and the first LBA of the first partition.
+
