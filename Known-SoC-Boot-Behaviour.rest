@@ -54,7 +54,7 @@ When booting from SD/MMC (including eMMC) the boot ROM supports raw block mode o
 
 The raw block mode assumes 512 byte blocks and reads from blocks 0, 256, and on later devices 512, and 768.  The first location with a valid header is used.
 
-The FAT file mode looks for a bootable FAT12 (0x01), FAT16 (0x04, 0x06, 0x0E), or FAT32 (0x0B, 0x0C, 0x0F) partition type in the MBR.  The ROM then reads, verifies, and runs a file named "MLO" in the root directory of that partition.
+The FAT file mode looks for a bootable FAT12 (0x01), FAT16 (0x04, 0x06, 0x0E), or FAT32 (0x0B, 0x0C) partition type in the MBR.  The ROM then reads, verifies, and runs a file named "MLO" in the root directory of that partition.
 (The ROM also supports direct boot of FAT images w/o an MBR but this is not deemed useful.)
 
 Early boot ROMs were quite picky about the MBR, the contents of sector 256, and the presence of long file names in the root directory of the FAT.  The ROM on AM335x and later devices is much more forgiving.
