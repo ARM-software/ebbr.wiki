@@ -1,60 +1,57 @@
-# 24 May 2018
+# 31 May 2018
 
-
-## Attendees
-
-* Alex Graf (SUSE)
+* Ryan Harkin (Linaro)
 * Rob Herring (Linaro)
-* Udit Kumar (NXP)
 * Grant Likely (Arm)
-* Leif Lindholm (Linaro)
 * Bill Mills (TI)
-* Tom Rini (Konsulko)
 * Daniel Thompson (Linaro)
 
 ## Agenda
 
-
-
-1.  Issue review
-1.  Document layout (Grant/Bill)
-1.  MBR/GPT partitioning rules (Daniel)
-1.  How to we handle testing? (Udit)
-1.  Etiquette of discussion (Daniel)
-    1.  Do we discuss on mailing list or on GitHub issues?
-    1.  Answer: Discuss on Mailing LIst; summarize on github issue.
+1.  Issue Review / Roundtable
+1.  Release schedule
+1.  ONIE
+1.  Other business
 
 
 ## Notes
 
-
-### Issue Review:
-
-[https://github.com/ARM-software/EBBR/issues](https://github.com/ARM-software/EBBR/issues)
+Roundtable:
 
 
 
-*   Remove Daniel from #13
-*   Remove BIll form #14
-*   Leave #16 open until CI loop is set up so that PDF is referenced
+*   Grant - not much this week; sent email to ONIE and Google folks
+*   Bill - trying to figure out the importance of true ISO images to EBBR
+    *   These systems won't have CDROM packages
+    *   Is it important to be able to DD the image to a USB drive?
+        *   Grant: it is the easiest for creating a bootable device
+    *   How do we handle separate firmware partitions on an ISO image?
+    *   if everyone agrees that a separate firmware flash is reasonable to ask, then some of these concerns go away.
+        *   Rob: if we include firmware we could be creating a new problem - how does the firmware get updated?
+*   Daniel - Has been pushing boot from removable media because it is the proof case that EBBR actually works and is valuable.
+*   Daniel - working on v2 patch, hope to get it posted next week
+
+Release schedule
 
 
-### Document Layout
 
+*   What needs to be in the v0.6 release?
+    *   Grant has taken a first pass and marked the issues that should be resolved for v0.6
+    *   Grant would like to tag a v0.6 release by the 3rd week of June
+    *   Daniel takes issue with tagging #11 because it is interpretive
+        *   Should only gate on spec issues, not interpretation
+    *   Need to add AArch32 support for v0.6
+        *   Bill: Does it need to be complete? Or just a placeholder to show AArch32 support will be added before it is released
+        *   Grant: I'm okay with that
+    *   Bill: would like to see a top-25 list right at the beginning of the document laying out what the document is:
+        *   NOT prose
+        *   For example:
+            *   Designed to target embedded / $8 boards
+            *   UEFI firmware interface
+            *   U-Boot, Tianocore implementation
+            *   DT and ACPI supported
+            *   Support commodity distros on embedded boards
 
-### MBRs and protective partitions
+Getting buy-in:
 
-
-
-*   Need to add follow-on issues in github:
-    *   El-torito or not?
-    *   Management of ESP
-*   We will disallow hybrid MBRs
-*   Conclusion
-    *   Agree to disallow Hybrid-MBR scheme
-    *   Agree long term goal is to require GPT support in masked roms
-        *   (thought about this after: this is just for block devices; UFS media has native partitioning)
-    *   Disagreement on whether to require firmware components to be stored in ESP, or require a separate firmware partition.
-        *   Separate ESP & Firmware partitions means the ESP can be completely cleared to recover a bad OS install
-        *   Unified ESP & Firmware partition means one less partition to manage and is easier to add files to
-        *   Daniel will post patch v2 and leave this question open. Will discuss more and resolve later.
+	Bill: Would be good to get supportive statements from RPi, Bill will work on BeagleBone folks, etc.
