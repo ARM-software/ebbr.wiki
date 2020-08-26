@@ -2,21 +2,27 @@ The weekly EBBR meeting is open for anyone to join. Notes from each meeting are 
 
 Date/Time
 ---------
-Every Thursday at 16:30 UTC/BST, 8:30 PST/PDT, 00:30 CST
+Biweekly on Mondays at 16:00 UTC/BST, 8:00 PST/PDT, 00:00 CST
 (following UTC/BST daylight savings time shifts)
 
 Conference Details
 ------------------
-Skype for Business Conference ID: `4664465 <https://meet.lync.com/armh/grant.likely/YBY93TIK>`_
+Time: This is a recurring meeting Meet anytime
 
-Online meeting: https://meet.lync.com/armh/grant.likely/YBY93TIK
+Join Zoom Meeting
+https://armltd.zoom.us/j/92081365511?pwd=SFZpRitXUEp3Zy9GM0h3UUZ1b1pnUT09
 
-Skype Web App: https://meet.lync.com/armh/grant.likely/YBY93TIK?sl=1
+Meeting ID: 920 8136 5511
+Password: 490324
 
-Phone: +44 2033215213, 4664465#
+One tap mobile
++14086380968,,92081365511#,,#,490324# US (San Jose)
++16465189805,,92081365511#,,#,490324# US (New York)
 
-Find a local number:
-https://dialin.lync.com/7bdb65cd-97d0-44fe-bc03-bf8072eadc33
+Dial by your location
+        +1 408 638 0968 US (San Jose)
+        +1 646 518 9805 US (New York)
+        +1 346 248 7799 US (Houston)
 
 Past meetings
 -------------
