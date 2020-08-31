@@ -11,10 +11,20 @@
 
 ## Attendees
 
-- Takahiro AKASHI
-- Simon Glass
-- Grant Likely
-- ...
+- Takahiro AKASHI (Linaro)
+- Ilias Apopolos (Linaro)
+- Joakim Bech (Linaro)
+- Sughosh Ganu (Arm)
+- Sumit Garg (Linaro)
+- Simon Glass (Google)
+- Ruchika Gupta (NXP)
+- Priyanka Jain (NXP)
+- Grant Likely (Arm)
+- Jose Marinho (Arm)
+- Francois Ozog (Linaro)
+- Atish Patra
+- Heinrich Schuchardt
+- Stuart Yoder (Arm)
 
 # Notes
 
