@@ -6,7 +6,7 @@ Attendees:
 - Priyanka Jain (NXP)
 - Grant Likely (Arm)
 - Daniel Thompson (Linaro)
-- Ruchika
+- Ruchika (Linaro)
 
 
 Agenda
@@ -18,11 +18,11 @@ Agenda
 
 Note on patches - We discussed if patches should go via mailing list or Github PR. Grant is happy to receive either. More technical or more controversially patches would be better to the mailing list for discussion purposes, but *all* commits are subject to review by this committee before release of document. (Came up during patch review)
 
-Secure Platform Requriements
-- No progress. Had a short discussion about how to craft the requriements. Some notes:
+Secure Platform Requirements
+- No progress. Had a short discussion about how to craft the requirements. Some notes:
   - Would be good to leverage existing specs (e.g. PSA)
   - Will still need EBBR specific language where the other specs are insufficient
-  - How do we address sidechannel attacks in the spec?
+  - How do we address Side Channel Attacks (SCA) in the spec (and in general)?
   - Joakim is investigating
 
 Discussion on DT stability requirements
