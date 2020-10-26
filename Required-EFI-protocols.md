@@ -13,7 +13,7 @@ Currently EBBR indicates the mandatory EFI protocols primarily by citing from th
 | EFI_SIMPLE_TEXT_INPUT_EX_PROTOCOL   | availaable, toggle key cannot be set |
 | EFI_SIMPLE_TEXT_OUTPUT              | available |
 | EFI_BLOCK_IO_PROTOCOL               | available |
-| EFI_SIMPLE_FILE_SYSTEM_PROTOCOL     | available, FAT bugs to be resolved |
+| EFI_SIMPLE_FILE_SYSTEM_PROTOCOL     | available, FAT bugs to be resolved, _EX functions not implemented |
 | EFI_LOADED_IMAGE_PROTOCOL           | available |
 | EFI_GRAPHICS_OUTPUT_PROTOCOL        | available |
 | EFI_HII_STRING_PROTOCOL             | available, only needed for SCT |
