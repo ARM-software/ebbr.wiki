@@ -10,7 +10,7 @@ Currently EBBR indicates the mandatory EFI protocols primarily by citing from th
 | EFI_UNICODE_COLLATION_PROTOCOL2     | available |
 | EFI_DRIVER_BINDING_PROTOCOL         | can be consumed by ConnectController() |
 | EFI_SIMPLE_TEXT_INPUT_PROTOCOL      | available |
-| EFI_SIMPLE_TEXT_INPUT_EX_PROTOCOL   | availaable, toggle key cannot be set |
+| EFI_SIMPLE_TEXT_INPUT_EX_PROTOCOL   | available, toggle key cannot be set |
 | EFI_SIMPLE_TEXT_OUTPUT              | available |
 | EFI_BLOCK_IO_PROTOCOL               | available |
 | EFI_SIMPLE_FILE_SYSTEM_PROTOCOL     | available, FAT bugs to be resolved, _EX functions not implemented |
@@ -27,3 +27,6 @@ Currently EBBR indicates the mandatory EFI protocols primarily by citing from th
 
 
 # What is currently implicitly included via section 2.6?
+
+* LoadImage() should support EFI_LOAD_FILE2_PROTOCOL and EFI_LOAD_FILE_PROTOCOL
+* ConnectController() should support overload protocols
