@@ -29,4 +29,4 @@ Currently EBBR indicates the mandatory EFI protocols primarily by citing from th
 # What is currently implicitly included via section 2.6?
 
 * LoadImage() should support EFI_LOAD_FILE2_PROTOCOL and EFI_LOAD_FILE_PROTOCOL
-* ConnectController() should support overload protocols
+* ConnectController() should support EFI_DRIVER_FAMILY_OVERRIDE_PROTOCOL, EFI_PLATFORM_DRIVER_OVERRIDE_PROTOCOL, EFI_BUS_SPECIFIC_DRIVER_OVERRIDE_PROTOCOL
