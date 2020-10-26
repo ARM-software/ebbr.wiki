@@ -12,5 +12,18 @@ Currently EBBR indicates the mandatory EFI protocols primarily by citing from th
 | EFI_SIMPLE_TEXT_INPUT_PROTOCOL      | available
 | EFI_SIMPLE_TEXT_INPUT_EX_PROTOCOL   | availaable, toggle key cannot be set
 | EFI_SIMPLE_TEXT_OUTPUT              | available
+| EFI_BLOCK_IO_PROTOCOL               | available
+| EFI_SIMPLE_FILE_SYSTEM_PROTOCOL     | available, FAT bugs to be resolved
+| EFI_LOADED_IMAGE_PROTOCOL           | available
+| EFI_GRAPHICS_OUTPUT_PROTOCOL        | available
+| EFI_HII_STRING_PROTOCOL             | available, only needed for SCT
+| EFI_HII_DATABASE_PROTOCOL           | available, only needed for SCT
+| EFI_HII_CONFIG_ROUTING_PROTOCOL     | stub for SCT
+| EFI_LOAD_FILE2_PROTOCOL             | experimental support to provide initrd to Linux
+| EFI_RNG_PROTOCOL                    | available if DM_RNG driver available
+| EFI_SIMPLE_NETWORK_PROTOCOL         | available, only required services
+| EFI_PXE_BASE_CODE_PROTOCOL          | stub for old versions of GRUB
+
+
 
 # What is currently implicitly included via section 2.6?
