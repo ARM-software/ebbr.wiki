@@ -16,7 +16,7 @@ Currently EBBR indicates the mandatory EFI protocols primarily by citing from th
 | EFI_SIMPLE_FILE_SYSTEM_PROTOCOL     | available, FAT bugs to be resolved, _EX functions not implemented |
 | EFI_LOADED_IMAGE_PROTOCOL           | available |
 | EFI_GRAPHICS_OUTPUT_PROTOCOL        | available |
-| EFI_HII_STRING_PROTOCOL             | available, only needed for SCT |
+| EFI_HII_STRING_PROTOCOL             | stub for SCT |
 | EFI_HII_DATABASE_PROTOCOL           | available, only needed for SCT |
 | EFI_HII_CONFIG_ROUTING_PROTOCOL     | stub for SCT |
 | EFI_LOAD_FILE2_PROTOCOL             | experimental support to provide initrd to Linux |
