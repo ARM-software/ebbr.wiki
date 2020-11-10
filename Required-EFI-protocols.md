@@ -24,7 +24,7 @@ Currently EBBR indicates the mandatory EFI protocols primarily by citing from th
 | EFI_SIMPLE_NETWORK_PROTOCOL         | available, only required services |
 | EFI_PXE_BASE_CODE_PROTOCOL          | stub for old versions of GRUB |
 
-
+Cf. https://github.com/U-Boot-EFI/u-boot-sct-results/blob/master/PlatformConfig.ini
 
 # What is currently implicitly included via section 2.6?
 
