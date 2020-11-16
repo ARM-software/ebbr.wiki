@@ -30,3 +30,57 @@ Cf. https://github.com/U-Boot-EFI/u-boot-sct-results/blob/master/PlatformConfig.
 
 * LoadImage() should support EFI_LOAD_FILE2_PROTOCOL and EFI_LOAD_FILE_PROTOCOL
 * ConnectController() should support EFI_DRIVER_FAMILY_OVERRIDE_PROTOCOL, EFI_PLATFORM_DRIVER_OVERRIDE_PROTOCOL, EFI_BUS_SPECIFIC_DRIVER_OVERRIDE_PROTOCOL
+
+# Draft Text for Requirements List
+
+EBBR compliant platform shall conform to a subset of the [UEFI]_ spec as listed
+in this section.
+Normally, UEFI compliance would require full compliance with all items listed
+in section 2.6 of the UEFI spec.
+However, the EBBR target market has a reduced set of requirements,
+and so some UEFI features are omitted as unnecessary.
+
+This section overrides the requirements of [UEFI]_ § 2.6 for EBBR compliance.
+
+Required Elements
+-----------------
+
+EFI_SYSTEM_TABLE
+Implement full access to UEFI Boot services, UEFI Runtime Services, consoles, and the system configuration tables.
+
+EFI_BOOT_SERVICES
+All methods for boot services must be implemented, even for behaviour that is not implemented. Methods shall return the appropriate error code for any unimplemented behaviour.
+
+EFI_RUNTIME_SERVICES
+All methods for runtime services must be implemented, even for behaviour that is not implemented. Methods shall return the appropriate error code for any unimplemented behaviour.
+
+EFI_LOADED_IMAGE_PROTOCOL
+EFI_LOAD_FILE_PROTOCOL
+EFI_LOAD_FILE2_PROTOCOL
+EFI_PLATFORM_DRIVER_OVERRIDE_PROTOCOL
+EFI_DRIVER_FAMILY_OVERRIDE_PROTOCOL
+EFI_DEVICE_PATH_PROTOCOL
+EFI_DEVICE_PATH_UTILITIES_PROTOCOL
+EFI_DEVICE_PATH_TO_TEXT_PROTOCOL
+EFI_SIMPLE_TEXT_INPUT_PROTOCOL
+EFI_SIMPLE_TEXT_INPUT_EX_PROTOCOL
+EFI_HII_STRING_PROTOCOL
+EFI_BLOCK_IO_PROTOCOL
+EFI_SIMPLE_FILE_SYSTEM_PROTOCOL
+EFI_RNG_PROTOCOL
+
+Required Global Variables
+-------------------------
+
+EBBR compliant platforms are required to implement the following Global
+Variables as found in [UEFI]_ § 3.3.
+
+==============================================================================
+Variable Name      Description
+================== ===========================================================
+Boot####           A boot load option. #### is a numerical hex value
+BootCurrent        The boot option that was selected for the current boot
+BootNext           The boot option that will be used for the next boot only
+BootOrder          An ordered list of boot options. Firmware will attempt each
+                   Boot#### entry in this order
+================== ===========================================================
