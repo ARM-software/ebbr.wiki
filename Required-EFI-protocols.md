@@ -69,35 +69,44 @@ All methods for runtime services must be implemented, even for behaviour that is
 
 ### Required Protocols
 
+_Heinrich: We should separate 2.6.1, 2.6.2, and 2.6.3 requirements_
+
 The following protocols must be implemented as described below
 
 | Protocol | Notes
 |-|-
-| EFI_LOADED_IMAGE_PROTOCOL
+| EFI_LOADED_IMAGE_PROTOCOL | must be installed for each loaded image
+| EFI_LOADED_IMAGE_DEVICE_PATH_PROTOCOL | must be installed for each loaded image
 | EFI_DEVICE_PATH_PROTOCOL
 | EFI_DEVICE_PATH_UTILITIES_PROTOCOL
-| EFI_DEVICE_PATH_TO_TEXT_PROTOCOL
+| EFI_DEVICE_PATH_TO_TEXT_PROTOCOL | U-Boot does not support all node types
 | EFI_SIMPLE_TEXT_INPUT_PROTOCOL
 | EFI_SIMPLE_TEXT_INPUT_EX_PROTOCOL
+| EFI_BLOCK_IO_PROTOCOL | if platform has block device
+| EFI_SIMPLE_FILE_SYSTEM_PROTOCOL | if platform has block device
+| EFI_SIMPLE_NETWORK_PROTOCOL | if platform has network
+| EFI_RNG_PROTOCOL | Required if platform has a suitable hardware entropy source
 | EFI_HII_STRING_PROTOCOL | required for EFI shell, SCT ??
 | EFI_HII_DATABASE_PROTOCOL | required for EFI shell, SCT ??
 | EFI_HII_CONFIG_ROUTING_PROTOCOL | required for EFI shell, SCT ??
-| EFI_BLOCK_IO_PROTOCOL
-| EFI_SIMPLE_FILE_SYSTEM_PROTOCOL
-| EFI_RNG_PROTOCOL | Required if platform has a suitable hardware entropy source
+| EFI_UNICODE_COLLATION2_PROTOCOL | required for Shell, SCT ??
 
 ### Optional Protocols
+
+_Heinrich: We should separate 2.6.1, 2.6.2, and 2.6.3 requirements_
 
 The following protocols are required by UEFI section 2.6, but are optional for EBBR compliance.
 Reasoning for protocols being optional is given below
 
 | Protocol | Reason for being optional
 |-|-
-| EFI_LOADED_IMAGE_DEVICE_PATH_PROTOCOL
-| EFI_DECOMPRESS_PROTOCOL | Seldom used interface, deemed unnecessary for primarly use cases
-| EFI_DISK_IO_PROTOCOL | Deemed unnecessary as primary use cases use either the SIMPLE_FILE_SYSTEM_PROTOCOL, or the BLOCK_IO_PROTOCOL directly.
+| EFI_DECOMPRESS_PROTOCOL | Seldom used interface, deemed unnecessary for primary use cases. Biggest benefit would be for drivers delivered by PCI card EPROMS like on graphics cards. But as these typically are x86 we would not be able run them without emulation on other architectures.
+| EFI_DISK_IO_PROTOCOL | Deemed unnecessary as primary use cases use either the SIMPLE_FILE_SYSTEM_PROTOCOL, or the BLOCK_IO_PROTOCOL directly. The benefit of the EFI_DISK_IO_PROTOCOL over the EFI_BLOCK_IO_PROTOCOL is that it does not require alignment of buffers.
 | EFI_NETWORK_INTERFACE_IDENTIFIER_PROTOCOL
 | EFI_EDID_* | Deemed unnecessary for primary use cases
+| EFI_GRAPHICS_OUTPUT_PROTOCOL | text output should be good enough for most use cases
+| EFI_HII_CONFIG_ACCESS_PROTOCOL | not needed for EFI shell, SCT ??
+| EFI_PXE_BASE_CODE_PROTOCOL | TFTP is really insecure.
 
 Required Global Variables
 -------------------------
