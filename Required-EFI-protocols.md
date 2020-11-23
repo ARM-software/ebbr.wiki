@@ -50,11 +50,22 @@ Implement full access to UEFI Boot services, UEFI Runtime Services, consoles, an
 
 ### EFI_BOOT_SERVICES
 
-All methods for boot services must be implemented, even for behaviour that is not implemented. Methods shall return the appropriate error code for any unimplemented behaviour.
+All methods for boot services must be exist, even for behaviour that is not implemented. Methods shall return the appropriate error code for any unimplemented behaviour.
+
+Method Specific Notes
+| Method | Note
+|-|-
+| ConnectController | The ConnectController() method is not required to implement support for EFI_PLATFORM_DRIVER_OVERRIDE_PROTOCOL, EFI_DRIVER_FAMILY_OVERRIDE_PROTOCOL, or EFI_BUS_SPECIFIC_DRIVER_OVERRIDE_PROTOCOL.
+| LoadImage | LoadImage is only required to implement support for EFI_SIMPLE_FILE_SYSTEM_PROTOCOL, and does not need to implement EFI_LOAD_FILE_PROTOCOL or EFI_LOAD_FILE2_PROTOCOL support.
+
+** ACTION from 23/11/2020: Determine if U-Boot should just go ahead and implement full LoadImage support for the above.
 
 ### EFI_RUNTIME_SERVICES
 
 All methods for runtime services must be implemented, even for behaviour that is not implemented. Methods shall return the appropriate error code for any unimplemented behaviour.
+
+**Action: Deal with EFI_RUNTIME_SERVICES requirements table to be clearer
+** Put table in this location
 
 ### Required Protocols
 
@@ -63,10 +74,6 @@ The following protocols must be implemented as described below
 | Protocol | Notes
 |-|-
 | EFI_LOADED_IMAGE_PROTOCOL
-| EFI_LOAD_FILE_PROTOCOL
-| EFI_LOAD_FILE2_PROTOCOL
-| EFI_PLATFORM_DRIVER_OVERRIDE_PROTOCOL
-| EFI_DRIVER_FAMILY_OVERRIDE_PROTOCOL
 | EFI_DEVICE_PATH_PROTOCOL
 | EFI_DEVICE_PATH_UTILITIES_PROTOCOL
 | EFI_DEVICE_PATH_TO_TEXT_PROTOCOL
