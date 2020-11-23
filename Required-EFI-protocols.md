@@ -42,45 +42,65 @@ and so some UEFI features are omitted as unnecessary.
 
 This section overrides the requirements of [UEFI]_ § 2.6 for EBBR compliance.
 
-Required Elements
------------------
+## Required Elements
 
-EFI_SYSTEM_TABLE
+### EFI_SYSTEM_TABLE
+
 Implement full access to UEFI Boot services, UEFI Runtime Services, consoles, and the system configuration tables.
 
-EFI_BOOT_SERVICES
+### EFI_BOOT_SERVICES
+
 All methods for boot services must be implemented, even for behaviour that is not implemented. Methods shall return the appropriate error code for any unimplemented behaviour.
 
-EFI_RUNTIME_SERVICES
+### EFI_RUNTIME_SERVICES
+
 All methods for runtime services must be implemented, even for behaviour that is not implemented. Methods shall return the appropriate error code for any unimplemented behaviour.
 
-EFI_LOADED_IMAGE_PROTOCOL
-EFI_LOAD_FILE_PROTOCOL
-EFI_LOAD_FILE2_PROTOCOL
-EFI_PLATFORM_DRIVER_OVERRIDE_PROTOCOL
-EFI_DRIVER_FAMILY_OVERRIDE_PROTOCOL
-EFI_DEVICE_PATH_PROTOCOL
-EFI_DEVICE_PATH_UTILITIES_PROTOCOL
-EFI_DEVICE_PATH_TO_TEXT_PROTOCOL
-EFI_SIMPLE_TEXT_INPUT_PROTOCOL
-EFI_SIMPLE_TEXT_INPUT_EX_PROTOCOL
-EFI_HII_STRING_PROTOCOL
-EFI_BLOCK_IO_PROTOCOL
-EFI_SIMPLE_FILE_SYSTEM_PROTOCOL
-EFI_RNG_PROTOCOL
+### Required Protocols
+
+The following protocols must be implemented as described below
+
+| Protocol | Notes
+|-|-
+| EFI_LOADED_IMAGE_PROTOCOL
+| EFI_LOAD_FILE_PROTOCOL
+| EFI_LOAD_FILE2_PROTOCOL
+| EFI_PLATFORM_DRIVER_OVERRIDE_PROTOCOL
+| EFI_DRIVER_FAMILY_OVERRIDE_PROTOCOL
+| EFI_DEVICE_PATH_PROTOCOL
+| EFI_DEVICE_PATH_UTILITIES_PROTOCOL
+| EFI_DEVICE_PATH_TO_TEXT_PROTOCOL
+| EFI_SIMPLE_TEXT_INPUT_PROTOCOL
+| EFI_SIMPLE_TEXT_INPUT_EX_PROTOCOL
+| EFI_HII_STRING_PROTOCOL
+| EFI_BLOCK_IO_PROTOCOL
+| EFI_SIMPLE_FILE_SYSTEM_PROTOCOL
+| EFI_RNG_PROTOCOL | Required if platform has a suitable hardware entropy source
+
+### Optional Protocols
+
+The following protocols are required by UEFI section 2.6, but are optional for EBBR compliance.
+Reasoning for protocols being optional is given below
+
+| Protocol | Reason for being optional
+|-|-
+| EFI_LOADED_IMAGE_DEVICE_PATH_PROTOCOL
+| EFI_DECOMPRESS_PROTOCOL | Seldom used interface, deemed unnecessary for primarly use cases
+| EFI_DISK_IO_PROTOCOL | Deemed unnecessary as primary use cases use either the SIMPLE_FILE_SYSTEM_PROTOCOL, or the BLOCK_IO_PROTOCOL directly.
+| EFI_NETWORK_INTERFACE_IDENTIFIER_PROTOCOL
+| EFI_EDID_* | Deemed unnecessary for primary use cases
 
 Required Global Variables
 -------------------------
 
 EBBR compliant platforms are required to implement the following Global
 Variables as found in [UEFI]_ § 3.3.
+All other Global Variables are optional.
 
-==============================================================================
-Variable Name      Description
-================== ===========================================================
-Boot####           A boot load option. #### is a numerical hex value
-BootCurrent        The boot option that was selected for the current boot
-BootNext           The boot option that will be used for the next boot only
-BootOrder          An ordered list of boot options. Firmware will attempt each
-                   Boot#### entry in this order
-================== ===========================================================
+| Variable Name     | Description
+|-|-
+| Boot####          | A boot load option. #### is a numerical hex value
+| BootCurrent       | The boot option that was selected for the current boot
+| BootNext          | The boot option that will be used for the next boot only
+| BootOrder         | An ordered list of boot options. Firmware will attempt each Boot#### entry in this order
+
