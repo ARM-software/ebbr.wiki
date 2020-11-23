@@ -79,7 +79,9 @@ The following protocols must be implemented as described below
 | EFI_DEVICE_PATH_TO_TEXT_PROTOCOL
 | EFI_SIMPLE_TEXT_INPUT_PROTOCOL
 | EFI_SIMPLE_TEXT_INPUT_EX_PROTOCOL
-| EFI_HII_STRING_PROTOCOL
+| EFI_HII_STRING_PROTOCOL | required for EFI shell, SCT ??
+| EFI_HII_DATABASE_PROTOCOL | required for EFI shell, SCT ??
+| EFI_HII_CONFIG_ROUTING_PROTOCOL | required for EFI shell, SCT ??
 | EFI_BLOCK_IO_PROTOCOL
 | EFI_SIMPLE_FILE_SYSTEM_PROTOCOL
 | EFI_RNG_PROTOCOL | Required if platform has a suitable hardware entropy source
