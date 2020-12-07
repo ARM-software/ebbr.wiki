@@ -105,6 +105,8 @@ Reasoning for protocols being optional is given below
 | EFI_EDID_* | Deemed unnecessary for primary use cases
 | EFI_GRAPHICS_OUTPUT_PROTOCOL | text output should be good enough for most use cases
 | EFI_PXE_BASE_CODE_PROTOCOL | TFTP is really insecure.
+| EFI_HII_CONFIG_ACCESS_PROTOCOL | neither needed for EFI shell nor for SCT
+| EFI_HII_CONFIG_ROUTING_PROTOCOL | neither needed for EFI shell nor for SCT
 
 Required Global Variables
 -------------------------
