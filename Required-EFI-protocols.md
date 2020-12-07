@@ -86,9 +86,8 @@ The following protocols must be implemented as described below
 | EFI_SIMPLE_FILE_SYSTEM_PROTOCOL | if platform has block device
 | EFI_SIMPLE_NETWORK_PROTOCOL | if platform has network
 | EFI_RNG_PROTOCOL | Required if platform has a suitable hardware entropy source
-| EFI_HII_STRING_PROTOCOL | required for EFI shell, SCT ??
-| EFI_HII_DATABASE_PROTOCOL | required for EFI shell, SCT ??
-| EFI_HII_CONFIG_ROUTING_PROTOCOL | required for EFI shell, SCT ??
+| EFI_HII_STRING_PROTOCOL | required for EFI shell
+| EFI_HII_DATABASE_PROTOCOL | required for EFI shell
 | EFI_UNICODE_COLLATION2_PROTOCOL | required for Shell, SCT ??
 
 ### Optional Protocols
