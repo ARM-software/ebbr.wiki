@@ -25,6 +25,10 @@ Agenda
 
 Next meeting: 18 Jan
 
+# Attachements
+
+[U-Boot Status Update, Heinrich Schuchardt](2020-12-14/u-boot-status-update.pdf)
+
 # Notes
 
 - Heinrich's presentation on U-Boot updates in general and Device tree fixup
