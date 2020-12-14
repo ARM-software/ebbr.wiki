@@ -1,8 +1,8 @@
 EBBR Meeting Notes - 13 Dec 2020
 =====================================
 
-Attendees (Uncomment or add your name)
-------------------------------------------
+Attendees
+------------
 
 - Ilias Apalodimas (Linaro)
 - Grant Likely (Arm)
