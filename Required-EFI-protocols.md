@@ -16,15 +16,49 @@ Currently EBBR indicates the mandatory EFI protocols primarily by citing from th
 | EFI_SIMPLE_FILE_SYSTEM_PROTOCOL     | available, FAT bugs to be resolved, _EX functions not implemented |
 | EFI_LOADED_IMAGE_PROTOCOL           | available |
 | EFI_GRAPHICS_OUTPUT_PROTOCOL        | available |
-| EFI_HII_STRING_PROTOCOL             | stub for SCT |
-| EFI_HII_DATABASE_PROTOCOL           | available, only needed for SCT |
-| EFI_HII_CONFIG_ROUTING_PROTOCOL     | stub for SCT |
+| EFI_HII_STRING_PROTOCOL             | stub for SCT -- needs to be rewritten. Used by Shell/SCT |
+| EFI_HII_DATABASE_PROTOCOL           | available, only needed for shell (and hence needed by SCT) |
+| EFI_HII_CONFIG_ROUTING_PROTOCOL     | removed as was only stub. Not needed for shell |
 | EFI_LOAD_FILE2_PROTOCOL             | experimental support to provide initrd to Linux |
 | EFI_RNG_PROTOCOL                    | available if DM_RNG driver available |
 | EFI_SIMPLE_NETWORK_PROTOCOL         | available, only required services |
 | EFI_PXE_BASE_CODE_PROTOCOL          | stub for old versions of GRUB |
 
 Cf. https://github.com/U-Boot-EFI/u-boot-sct-results/blob/master/PlatformConfig.ini
+
+# Variables
+
+The following variables are *set* by U-Boot:
+
+* BootCurrent
+* BootNext (deleted by U-Boot)
+* PlatformLangCodes
+* PlatformLang (if initial)
+* SignatureSupport
+* OsIndicationsSupported
+* SecureBoot
+* SetupMode
+* AuditMode
+* DeployedMode
+* PK (attributes changed)
+* VendorKeys
+* Capsule####
+* CapsuleLast
+* CapsuleMax
+
+The following variables are *read* by U-Boot:
+
+* Boot####
+* BootNext
+* BootOrder
+* CapsuleLast
+* CapsuleMax
+* OsIndications
+* PlatformLang (only to avoid overwriting, ignored otherwise)
+* PK
+* KEK
+* dbx
+* db
 
 # What is currently implicitly included via section 2.6?
 
@@ -83,12 +117,12 @@ The following protocols must be implemented as described below
 | EFI_SIMPLE_TEXT_INPUT_PROTOCOL
 | EFI_SIMPLE_TEXT_INPUT_EX_PROTOCOL
 | EFI_BLOCK_IO_PROTOCOL | if platform has block device
-| EFI_SIMPLE_FILE_SYSTEM_PROTOCOL | if platform has block device
-| EFI_SIMPLE_NETWORK_PROTOCOL | if platform has network
+| EFI_SIMPLE_FILE_SYSTEM_PROTOCOL | if platform supports booting from block device
+| EFI_SIMPLE_NETWORK_PROTOCOL | if platform supports booting from network
 | EFI_RNG_PROTOCOL | Required if platform has a suitable hardware entropy source
 | EFI_HII_STRING_PROTOCOL | required for EFI shell
 | EFI_HII_DATABASE_PROTOCOL | required for EFI shell
-| EFI_UNICODE_COLLATION2_PROTOCOL | required for Shell, SCT ??
+| EFI_UNICODE_COLLATION2_PROTOCOL | required for EFI Shell
 
 ### Optional Protocols
 
@@ -121,4 +155,5 @@ All other Global Variables are optional.
 | BootCurrent       | The boot option that was selected for the current boot
 | BootNext          | The boot option that will be used for the next boot only
 | BootOrder         | An ordered list of boot options. Firmware will attempt each Boot#### entry in this order
+| OsIndications     |
 
