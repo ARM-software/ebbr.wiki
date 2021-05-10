@@ -34,3 +34,5 @@ Vincent Stehle
 - InternalSetFileSize
   - FAT info is not fully implemented -- bug in U-Boot
 - Write_Func -- set file size is not set up
+
+At this point Heinrich suggested getting together with Vincent separately to go through the failure log in detail and to report back. Action is to provide a report to the EBBR biweekly meeting after that has happened.
