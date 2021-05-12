@@ -4,7 +4,7 @@ This guide assumes the platform is already running a recent version of TF-A and 
 
 # Update to U-Boot v2021.04 or newer
 
-SystemReady IR requires a UEFI implementation. U-Boot support for UEFI is under active development and only recent versions of U-Boot have all the required features implemented
+EBBR requires a UEFI implementation. U-Boot support for UEFI is under active development and only recent versions of U-Boot have sufficiently mature implementations of the UEFI ABI.
 
 # Enable EFI Configuration Options
 
