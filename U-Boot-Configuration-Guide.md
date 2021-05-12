@@ -5,7 +5,8 @@ This guide assumes the platform is already running a recent version of TF-A and 
 # Update to U-Boot v2021.04 or newer
 
 SystemReady IR requires a UEFI implementation. U-Boot support for UEFI is under active development and only recent versions of U-Boot have all the required features implemented
-Enable EFI Configuration Options
+
+# Enable EFI Configuration Options
 
 Make sure the following config options are enabled in the U-Boot .config or <boardname>.defconfig
 Core UEFI features
@@ -34,7 +35,7 @@ CONFIG_EFI_SET_TIME=y
 CONFIG_RTC_EMULATION=y
 ```
 
-Enable Device Firmware update (DFU) and UEFI UpdateCapsule features
+## Enable UpdateCapsule
 
 ```
 CONFIG_CMD_DFU=y
