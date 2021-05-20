@@ -79,6 +79,18 @@ CONFIG_CMD_BOOTEFI_SELFTEST=y
 With those configuration options enabled, the tests can be run from the U-Boot command prompt:
 
 ```
-u-boot=> bootefi hello
-u-boot=> bootefi selftest
+=> bootefi hello
+=> bootefi selftest
+```
+Some of the unit tests have to be chosen manually.
+A list of all available tests can be displayed with:
+```
+=> setenv efi_selftest list
+=> bootefi selftest
+```
+
+A single test can be selected by setting environment variable efi_selftest:
+```
+=> setenv efi_selftest block image transfer
+=> bootefi selftest
 ```
