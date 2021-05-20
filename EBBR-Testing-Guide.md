@@ -45,8 +45,6 @@ u-boot=> efidebug dh
 u-boot=> efidebug memmap
 u-boot=> efidebug tables
 u-boot=> efidebug boot dump
-u-boot=> bootefi hello ${fdtcontroladdr}
-u-boot=> bootefi selftest ${fdtcontroladdr}
 ```
 
 ## UEFI Tests
