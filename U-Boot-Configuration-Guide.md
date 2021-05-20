@@ -63,3 +63,20 @@ fatwrite mmc <dev>:<part> ${loadaddr} /EFI/UpdateCapsule/capsule1.bin 0x${filesi
 ```
 efidebug capsule update -v ${loadaddr}
 ```
+
+## Useful debug options
+
+U-Boot has some UEFI test applications included in the source tree. It is useful to enable them for testing purposes.
+
+```
+CONFIG_CMD_BOOTEFI_HELLO_COMPILE=y
+CONFIG_CMD_BOOTEFI_HELLO=y
+CONFIG_CMD_BOOTEFI_SELFTEST=y
+```
+
+With those configuration options enabled, the tests can be run from the U-Boot command prompt:
+
+```
+u-boot=> bootefi hello ${fdtcontroladdr}
+u-boot=> bootefi selftest ${fdtcontroladdr}
+```
