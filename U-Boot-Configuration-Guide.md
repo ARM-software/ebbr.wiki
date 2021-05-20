@@ -31,10 +31,10 @@ CONFIG_EFI_SECURE_BOOT=y                   # enable secure boot
 Enable RTC support
 
 ```
-CONFIG_DM_RTC=y
-CONFIG_EFI_GET_TIME=y
-CONFIG_EFI_SET_TIME=y
-CONFIG_RTC_EMULATION=y
+CONFIG_DM_RTC=y                             # Enable RTC support using the driver model
+CONFIG_EFI_GET_TIME=y                       # Enable the GetTime() runtime service
+CONFIG_EFI_SET_TIME=y                       # Enable the SetTime() runtime service
+CONFIG_RTC_EMULATION=y                      # If the board has no hardware RTC, you can emulate one and use NTP for setting it.
 ```
 
 ## Enable UpdateCapsule
