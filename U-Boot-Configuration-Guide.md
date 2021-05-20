@@ -78,6 +78,6 @@ CONFIG_CMD_BOOTEFI_SELFTEST=y
 With those configuration options enabled, the tests can be run from the U-Boot command prompt:
 
 ```
-u-boot=> bootefi hello ${fdtcontroladdr}
-u-boot=> bootefi selftest ${fdtcontroladdr}
+u-boot=> bootefi hello
+u-boot=> bootefi selftest
 ```
