@@ -31,6 +31,7 @@ Save the log as 'u-boot-snifftest-<platformname>.log'.
 u-boot=> help
 u-boot=> version
 u-boot=> printenv
+u-boot=> printenv -e
 u-boot=> bdinfo
 u-boot=> rtc list
 u-boot=> sf probe
@@ -118,3 +119,22 @@ To test Linux distro install, write the ISO image to a USB drive and use it to b
 ```
 $ dd if=/path/to/distro-image.iso of=/dev/sd[?] ; sync
 ```
+
+### Linux Sniff Test
+
+While capturing the output from the serial console, boot into the installed
+Linux distro, login as root and run the following commands.
+Save the log as `<distro>-snifftest.log`.
+
+```
+# dmesg
+# lspci -vvv
+# lscpu
+# lsblk
+# dmidecode
+# uname -a
+# efibootmgr
+```
+
+Finally, archive the entire content of `/sys/firmware` as
+`<distro>-firmware.tar.gz`.
