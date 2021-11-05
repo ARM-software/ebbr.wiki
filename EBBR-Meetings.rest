@@ -2,8 +2,10 @@ The weekly EBBR meeting is open for anyone to join. Notes from each meeting are 
 
 Date/Time
 ---------
-Biweekly on Mondays at 16:00 UTC/BST, 8:00 PST/PDT, 00:00 CST
+Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 (following UTC/BST daylight savings time shifts)
+
+As of writing next meeting is 8 Nov 2022
 
 Conference Details
 ------------------
