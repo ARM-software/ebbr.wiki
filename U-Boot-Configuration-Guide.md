@@ -2,6 +2,10 @@ This page documents how to enable the SystemReady IR requirements on a U-Boot ba
 
 This guide assumes the platform is already running a recent version of TF-A and U-Boot.
 
+**Details on this page may be out of date. If you are working on SystemReady IR compliance, Arm has published a SystemReady IR guide at the following link**
+
+https://developer.arm.com/documentation/ARMDUI1101/latest/
+
 # Update to U-Boot v2021.04 or newer
 
 EBBR requires a UEFI implementation. U-Boot support for UEFI is under active development and only recent versions of U-Boot have sufficiently mature implementations of the UEFI ABI.
