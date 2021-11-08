@@ -7,6 +7,24 @@ Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 
 As of writing next meeting is 8 Nov 2021
 
+Upcoming Meetings
+-----------------
+
+8 Nov 2021
+^^^^^^^^^^
+
+- SystemReady IR Program Update
+- Issue review
+- Plans for next iteration of EBBR
+- List of potential new requirements
+- Other business
+
+22 Nov 2021
+^^^^^^^^^^^
+
+6 Dec 2021
+^^^^^^^^^^
+
 Conference Details
 ------------------
 Time: This is a recurring meeting Meet anytime
