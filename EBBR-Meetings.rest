@@ -15,6 +15,7 @@ Upcoming Meetings
 
 - UEFI EBBR Conformance profile (Jose)
   - https://bugzilla.tianocore.org/show_bug.cgi?id=3591
+- Requirements for measured boot (Ilias)
 
 6 Dec 2021
 ^^^^^^^^^^
