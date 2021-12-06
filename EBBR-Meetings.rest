@@ -24,8 +24,9 @@ Upcoming Meetings
   - e.g., via fwupd or similar to stage UpdateCapsule()
 - Requirement to disable or remove command line when secure (Ilias)
 
-20 Dec 2021
+17 Jan 2022
 ^^^^^^^^^^^
+* A/B Update Presentation (Ilias & Jose)
 
 Conference Details
 ------------------
