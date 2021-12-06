@@ -22,11 +22,12 @@ Upcoming Meetings
 - Requirements on A/B update (Ilias)
 - Can the OS be responsible for firmware update? (Ilias)
   - e.g., via fwupd or similar to stage UpdateCapsule()
-- Requirement to disable or remove command line when secure (Ilias)
+- IR 2.1 or 3.0 release schedule
 
 17 Jan 2022
 ^^^^^^^^^^^
-* A/B Update Presentation (Ilias & Jose)
+- A/B Update Presentation (Ilias & Jose)
+- Requirement to disable or remove command line when secure (Ilias)
 
 Conference Details
 ------------------
