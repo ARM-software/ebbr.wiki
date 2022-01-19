@@ -11,7 +11,7 @@
 * Loic Pallardy (ST)
 * Mark Brown (Arm)
 * Rob Herring (Arm)
-* Andreas Farber (SUSE)
+* Andreas Färber (SUSE)
 
 # Agenda
 
