@@ -5,15 +5,10 @@ Date/Time
 Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 (following UTC/BST daylight savings time shifts)
 
-As of writing next meeting is 22 Nov 2021
+As of writing next meeting is 28 Feb 2022
 
 Upcoming Meetings
 -----------------
-
-31 Jan 2022
-^^^^^^^^^^^
-- Disable U-Boot console for security (Ilias)
-- SystemReady IR 2.0 draft plan (Grant)
 
 14 Feb 2022
 ^^^^^^^^^^^
@@ -21,12 +16,10 @@ No meeting
 
 28 Feb 2022
 ^^^^^^^^^^^
-
+- Disable U-Boot console for security (Ilias)
 
 Conference Details
 ------------------
-Time: This is a recurring meeting Meet anytime
-
 Join Zoom Meeting
 https://armltd.zoom.us/j/92081365511?pwd=SFZpRitXUEp3Zy9GM0h3UUZ1b1pnUT09
 
@@ -41,20 +34,3 @@ Dial by your location
         +1 408 638 0968 US (San Jose)
         +1 646 518 9805 US (New York)
         +1 346 248 7799 US (Houston)
-
-Past meetings
--------------
-* [[EBBR Notes 19 July 2018|EBBR Notes 2018.07.19]]
-* [[EBBR Notes 12 July 2018|EBBR Notes 2018.07.12]]
-* [[EBBR Notes 5 July 2018|EBBR Notes 2018.07.05]]
-* [[EBBR Notes 28 June 2018|EBBR Notes 2018.06.28]]
-* [[EBBR Notes 21 June 2018|EBBR Notes 2018.06.21]]
-* [[EBBR Notes 7 June 2018|EBBR Notes 2018.06.07]]
-* [[EBBR Notes 31 May 2018|EBBR Notes 2018.05.31]]
-* [[EBBR Notes 24 May 2018|EBBR Notes 2018.05.24]]
-* [[EBBR Notes 17 May 2018|EBBR Notes 2018.05.17]]
-* [[EBBR Notes 10 May 2018|EBBR Notes 2018.05.10]]
-* [[EBBR Notes 26 April 2018|EBBR Notes 2018.04.26]]
-* [[EBBR Notes 19 April 2018|EBBR Notes 2018.04.19]]
-* [[EBBR Notes 12 April 2018|EBBR Notes 2018.04.12]]
-* [[EBBR Notes 5 April 2018|EBBR Notes 2018.04.05]]
