@@ -10,25 +10,6 @@ As of writing next meeting is 22 Nov 2021
 Upcoming Meetings
 -----------------
 
-22 Nov 2021
-^^^^^^^^^^^
-
-- UEFI EBBR Conformance profile (Jose)
-  - https://bugzilla.tianocore.org/show_bug.cgi?id=3591
-- Requirements for measured boot (Ilias)
-
-6 Dec 2021
-^^^^^^^^^^
-- Requirements on A/B update (Ilias)
-- Can the OS be responsible for firmware update? (Ilias)
-  - e.g., via fwupd or similar to stage UpdateCapsule()
-- IR 2.1 or 3.0 release schedule
-
-17 Jan 2022
-^^^^^^^^^^^
-- A/B Update Presentation (Ilias & Jose)
-- Requirement to disable or remove command line when secure (Ilias)
-
 31 Jan 2022
 ^^^^^^^^^^^
 - SystemReady IR 2.0 draft plan
