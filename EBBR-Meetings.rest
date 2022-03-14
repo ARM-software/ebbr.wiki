@@ -5,18 +5,14 @@ Date/Time
 Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 (following UTC/BST daylight savings time shifts)
 
-As of writing next meeting is 28 Feb 2022
+As of writing next meeting is 21 Mar 2022
 
 Upcoming Meetings
 -----------------
 
-14 Feb 2022
+21 Mar 2022
 ^^^^^^^^^^^
-No meeting
-
-28 Feb 2022
-^^^^^^^^^^^
-- Disable U-Boot console for security (Ilias)
+No agenda yet
 
 Conference Details
 ------------------
