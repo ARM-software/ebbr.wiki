@@ -5,18 +5,26 @@ Date/Time
 Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 (following UTC/BST daylight savings time shifts)
 
-As of writing next meeting is 11 Apr 2022
+As of writing next meeting is 26 Sep 2022
 
 Upcoming Meetings
 -----------------
 
-28 Mar 2022
+26 Sep 2022
 ^^^^^^^^^^^
-Cancelled
+Topics:
 
-11 Apr 2022
-^^^^^^^^^^^
-No agenda yet
+- EFI_CONFORMANCE_PROFILE_TABLE_
+- EFI_DT_FIXUP_PROTOCOL_
+- ESRT_
+- Authenticated_capsules_
+- Bump UEFI specification version to 2.10_
+
+.. _EFI_CONFORMANCE_PROFILE_TABLE: https://github.com/ARM-software/ebbr/pull/96
+.. _EFI_DT_FIXUP_PROTOCOL: https://github.com/ARM-software/ebbr/issues/68
+.. _ESRT: https://github.com/ARM-software/ebbr/pull/94
+.. _Authenticated_capsules: https://github.com/ARM-software/ebbr/pull/94
+.. _2.10: https://uefi.org/specs/UEFI/2.10/
 
 Conference Details
 ------------------
