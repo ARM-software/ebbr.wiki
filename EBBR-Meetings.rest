@@ -10,21 +10,10 @@ As of writing next meeting is 26 Sep 2022
 Upcoming Meetings
 -----------------
 
-26 Sep 2022
+10 Oct 2022
 ^^^^^^^^^^^
-Topics:
 
-- EFI_CONFORMANCE_PROFILE_TABLE_
-- EFI_DT_FIXUP_PROTOCOL_
-- ESRT_
-- Authenticated_capsules_
-- Bump UEFI specification version to 2.10_
-
-.. _EFI_CONFORMANCE_PROFILE_TABLE: https://github.com/ARM-software/ebbr/pull/96
-.. _EFI_DT_FIXUP_PROTOCOL: https://github.com/ARM-software/ebbr/issues/68
-.. _ESRT: https://github.com/ARM-software/ebbr/pull/94
-.. _Authenticated_capsules: https://github.com/ARM-software/ebbr/pull/94
-.. _2.10: https://uefi.org/specs/UEFI/2.10/
+(No agenda yet.)
 
 Conference Details
 ------------------
