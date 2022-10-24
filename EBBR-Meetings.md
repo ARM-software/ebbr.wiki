@@ -1,4 +1,5 @@
-The weekly EBBR meeting is open for anyone to join. Notes from each meeting are posted here.
+The weekly EBBR meeting is open for anyone to join. Notes from each meeting are posted here. Meeting announces are posted to the 
+[boot-architecture mailing-list](https://lists.linaro.org/mailman3/lists/boot-architecture.lists.linaro.org/).
 
 Date/Time
 ---------
