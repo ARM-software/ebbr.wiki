@@ -19,7 +19,7 @@ Upcoming Meetings
 21 Nov 2022
 ^^^^^^^^^^^
 
-(No agenda yet.)
+- Re-visit Conformance Profile Table (https://github.com/ARM-software/ebbr/pull/96)
 
 Conference Details
 ------------------
