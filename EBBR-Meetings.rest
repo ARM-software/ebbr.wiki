@@ -19,7 +19,8 @@ Upcoming Meetings
 21 Nov 2022
 ^^^^^^^^^^^
 
-- Re-visit Conformance Profile Table (https://github.com/ARM-software/ebbr/pull/96)
+- Preparing version 2.1 (UEFI 2.10, ESRT, etc.)
+- Issues scrub (https://github.com/ARM-software/ebbr/issues)
 
 Conference Details
 ------------------
