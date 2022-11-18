@@ -19,7 +19,10 @@ Upcoming Meetings
 21 Nov 2022
 ^^^^^^^^^^^
 
-- Preparing version 2.1 (UEFI 2.10, ESRT, etc.)
+- Preparing for next version 2.x.y (UEFI 2.10, ESRT, etc.)
+
+  - Version numbering and corresponding update to conformance profile
+
 - Issues scrub (https://github.com/ARM-software/ebbr/issues)
 
 Conference Details
