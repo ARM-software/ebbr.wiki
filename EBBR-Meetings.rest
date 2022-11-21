@@ -24,6 +24,10 @@ Upcoming Meetings
   - Version numbering and corresponding update to conformance profile
 
 - Issues scrub (https://github.com/ARM-software/ebbr/issues)
+- Can we define a minimum viable product (MVP)?
+
+  - Does this help?
+  - Is Security in?
 
 Conference Details
 ------------------
