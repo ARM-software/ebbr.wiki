@@ -23,11 +23,16 @@ Upcoming Meetings
 
   - Version numbering and corresponding update to conformance profile
 
-- Issues scrub (https://github.com/ARM-software/ebbr/issues)
+- `Issues`_ scrub
 - Can we define a minimum viable product (MVP)?
 
   - Does this help?
   - Is Security in?
+
+(`Pad`_)
+
+.. _Issues: https://github.com/ARM-software/ebbr/issues
+.. _Pad: https://mensuel.framapad.org/p/ebbr-meeting-of-2022-11-21-9xq8
 
 Conference Details
 ------------------
