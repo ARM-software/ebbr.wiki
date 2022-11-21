@@ -29,6 +29,10 @@ Upcoming Meetings
   - Does this help?
   - Is Security in?
 
+- Requiring the PKCS7 protocol
+
+  - To help authenticating initrams/command line/dtb pre-EBS
+
 (`Pad`_)
 
 .. _Issues: https://github.com/ARM-software/ebbr/issues
