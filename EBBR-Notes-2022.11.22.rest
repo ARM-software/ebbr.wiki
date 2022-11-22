@@ -36,15 +36,13 @@ Notes
 
 - Next EBBR version
 
-  - Could be 2.0.2
+  - Next version could be 2.1.0 after all (middle digit indicating content change, last digit minor text corrections)
   - EFI conformance table
   - ESRT requirement was dropped between 2.0.0 and 2.0.1
-  - Conformance table could mean 2.0.2
-  - Action: update accordingly to mean 2.0.2
-  - U-Boot implements conformance profile entry only when other dependencies are there
-  - HII, collation2, conformance table
-  - Next version could be 2.1.0 after all
-  - Action: change the ECPT GUID and U-Boot
+  - Conformance table could mean 2.1.0
+  - Action: update accordingly to mean 2.1.0
+  - U-Boot implements conformance profile entry only when other dependencies are there, e.g. HII, collation2, conformance table
+  - Action: change the ECPT GUID variable name to reflect version 2.1 and U-Boot Kconfig texts.
 
 - PKCS7 (Ilias)
 
@@ -78,7 +76,7 @@ Notes
   - Need platform specific code in TF-A
   - Probably all banks are exposed in the ESRT to the OS
   - Action: Ilias to confirm
-  - Ilias: setvariable at runtime
+  - Ilias: SetVariable() at runtime
 
 (Not all topics were discussed due to time constraints; continue in two weeks.)
 
