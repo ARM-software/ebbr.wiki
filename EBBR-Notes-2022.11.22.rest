@@ -1,18 +1,20 @@
-# Attendees
+Attendees
+---------
 
 - Heinrich Schuchardt (Canonical)
 - Anton Antonov (Arm)
 - Ilias Apalodimas (Linaro)
 - Vincent Stehlé (Arm)
 
-# Agenda
+Agenda
+------
 
 - Preparing for next version 2.x.y (UEFI 2.10, ESRT, etc.)
 
   - Version numbering and corresponding update to conformance profile; 2.0.2?
   - Changes since v2.0.1 listed below
 
-- Issues scrub
+- `Issues`_ scrub
 - Can we define a minimum viable product (MVP)?
 
   - Does this help?
@@ -26,9 +28,14 @@
 
 - More?
 
-# Notes
+.. _Issues:
+   https://github.com/ARM-software/ebbr/issues
+
+Notes
+-----
 
 - Next EBBR version
+
   - Could be 2.0.2
   - EFI conformance table
   - ESRT requirement was dropped between 2.0.0 and 2.0.1
@@ -75,11 +82,13 @@
 
 (Not all topics were discussed due to time constraints; continue in two weeks.)
 
-# Links
+Links
+-----
 
 - https://github.com/ARM-software/ebbr/issues
 
-# Appendix
+Appendix
+--------
 
 Changes to EBBR since v2.0.1:
 
