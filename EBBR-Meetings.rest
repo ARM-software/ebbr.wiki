@@ -11,32 +11,14 @@ Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 Upcoming Meetings
 -----------------
 
-7 Nov 2022
+5 Dec 2022
 ^^^^^^^^^^
 
-(Skipped.)
-
-21 Nov 2022
-^^^^^^^^^^^
-
-- Preparing for next version 2.x.y (UEFI 2.10, ESRT, etc.)
-
-  - Version numbering and corresponding update to conformance profile
-
+- Preparing for version 2.1.0
 - `Issues`_ scrub
-- Can we define a minimum viable product (MVP)?
-
-  - Does this help?
-  - Is Security in?
-
-- Requiring the PKCS7 protocol
-
-  - To help authenticating initrams/command line/dtb pre-EBS
-
-(`Pad`_)
+- Continue the discussion on Minimum Viable Product (MVP)
 
 .. _Issues: https://github.com/ARM-software/ebbr/issues
-.. _Pad: https://mensuel.framapad.org/p/ebbr-meeting-of-2022-11-21-9xq8
 
 Conference Details
 ------------------
