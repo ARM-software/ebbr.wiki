@@ -20,6 +20,11 @@ Upcoming Meetings
 
 .. _Issues: https://github.com/ARM-software/ebbr/issues
 
+19 Dec 2022
+^^^^^^^^^^^
+
+(No meeting on Dec 19.)
+
 Conference Details
 ------------------
 Join Zoom Meeting
