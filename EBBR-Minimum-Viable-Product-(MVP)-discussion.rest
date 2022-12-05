@@ -5,45 +5,38 @@
    * - Features / keywords
      - Timeframe
      - Details / comments
-
    * - HTTP(S) boot
      -
      - U-Boot has TCP and HTTP support, with `wget`_ command now. Need to expose through UEFI, HTTPS.
-
    * - FIDO device onboarding
      - Wait?
      - Only OS involved for now; firmware involvement in the future
-
    * - Authenticated capsules
      - Mandatory by v3.0.0
      -
-
    * - A/B update
      -
      -
-
    * - Secure Boot
      - Mandatory by v3.0.0?
      -
-
    * - TPM / fTPM
      -
      -
-
    * - Media / display
      -
      -
-
    * - Devicetree
      -
      -
-
    * - Power management
      -
      -
-
    * - PKCS7
      -
      - Maybe not require but recommend in EBBR to implement
+   * - Ramdisk
+     -
+     - Support OS installation through the network?
 
 .. _wget: https://source.denx.de/u-boot/u-boot/-/blob/master/doc/usage/cmd/wget.rst
