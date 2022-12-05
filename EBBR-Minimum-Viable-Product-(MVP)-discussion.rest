@@ -4,11 +4,11 @@
 
    * - Features / keywords
      - Timeframe
-     - Comments
+     - Details / comments
 
    * - HTTP(S) boot
      -
-     -
+     - U-Boot has TCP and HTTP support, with `wget`_ command now. Need to expose through UEFI, HTTPS.
 
    * - FIDO device onboarding
      - Wait?
@@ -45,3 +45,5 @@
    * - PKCS7
      -
      - Maybe not require but recommend in EBBR to implement
+
+.. _wget: https://source.denx.de/u-boot/u-boot/-/blob/master/doc/usage/cmd/wget.rst
