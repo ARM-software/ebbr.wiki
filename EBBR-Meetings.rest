@@ -16,12 +16,13 @@ Upcoming Meetings
 
 - Preparing for version 2.1.0
 - `Issues`_ scrub
-- Continue the discussion on Minimum Viable Product (MVP)
+- Continue the `discussion on Minimum Viable Product (MVP)`_
 - Confirm Jan 2 meeting
 
 (`Pad`_)
 
 .. _Issues: https://github.com/ARM-software/ebbr/issues
+.. _discussion on Minimum Viable Product (MVP): https://github.com/ARM-software/ebbr/wiki/EBBR-Minimum-Viable-Product-(MVP)-discussion
 .. _Pad: https://mensuel.framapad.org/p/ebbr-notes-20221205-9xzm?lang=en
 
 19 Dec 2022
