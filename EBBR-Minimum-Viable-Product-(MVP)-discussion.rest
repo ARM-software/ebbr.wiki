@@ -20,7 +20,7 @@
    * - Secure Boot
      - Mandatory by v3.0.0?
      -
-   * - TPM / fTPM
+   * - TPM(2) / fTPM
      -
      -
    * - Media / display
