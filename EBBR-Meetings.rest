@@ -17,6 +17,7 @@ Upcoming Meetings
 - Preparing for version 2.1.0
 - `Issues`_ scrub
 - Continue the discussion on Minimum Viable Product (MVP)
+- Confirm Jan 2 meeting
 
 (`Pad`_)
 
