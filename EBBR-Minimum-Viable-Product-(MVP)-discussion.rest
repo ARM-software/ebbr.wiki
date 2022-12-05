@@ -1,0 +1,47 @@
+.. list-table:: Minimum Viable Product (MVP) features and keywords table
+   :widths: 20 20 60
+   :header-rows: 1
+
+   * - Features / keywords
+     - Timeframe
+     - Comments
+
+   * - HTTP(S) boot
+     -
+     -
+
+   * - FIDO device onboarding
+     - Wait?
+     - Only OS involved for now; firmware involvement in the future
+
+   * - Authenticated capsules
+     - Mandatory by v3.0.0
+     -
+
+   * - A/B update
+     -
+     -
+
+   * - Secure Boot
+     - Mandatory by v3.0.0?
+     -
+
+   * - TPM / fTPM
+     -
+     -
+
+   * - Media / display
+     -
+     -
+
+   * - Devicetree
+     -
+     -
+
+   * - Power management
+     -
+     -
+
+   * - PKCS7
+     -
+     - Maybe not require but recommend in EBBR to implement
