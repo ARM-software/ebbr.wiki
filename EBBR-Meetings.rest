@@ -18,7 +18,10 @@ Upcoming Meetings
 - `Issues`_ scrub
 - Continue the discussion on Minimum Viable Product (MVP)
 
+(`Pad`_)
+
 .. _Issues: https://github.com/ARM-software/ebbr/issues
+.. _Pad: https://mensuel.framapad.org/p/ebbr-notes-20221205-9xzm?lang=en
 
 19 Dec 2022
 ^^^^^^^^^^^
