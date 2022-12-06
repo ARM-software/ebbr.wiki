@@ -13,7 +13,7 @@ Agenda
 
   - Patch to require RISCV_EFI_BOOT_PROTOCOL from Heinrich
 
-- Issues scrub
+- `Issues`_ scrub
 - Continue the discussion on Minimum Viable Product (MVP)
 - No meeting on Dec 19, confirm Jan 2 meeting
 
@@ -37,23 +37,23 @@ Notes
 
 - Issues scrub
 
-  - Variable update at runtime #63
+  - `Issue #63`_, Variable update at runtime
 
     - Longstanding, hard issue. Kernel could override setvariable at runtime in some cases (e.g. eMMC RPMB). Violate capsule update spec.
     - Action: Ilias will send patch to add explanations to EBBR, close #63
 
-  - Add reference to EFI_TCG2_PROTOCOL #65
+  - `Issue #65`_, Add reference to EFI_TCG2_PROTOCOL
 
     - Action: Ilias will submit a pull request, keep #65
     - Need to make sure it is compatible with Arm BBSR
 
-  - EFI_DT_FIXUP_PROTOCOL #68
+  - `Issue #68`_, EFI_DT_FIXUP_PROTOCOL
 
     - Let the protocol live in U-Boot? Put in EBBR as optional?
     - Action: Vincent to organise call with Samer & Heinrich
     - Difficult to sign initrd/devicetree
 
-  - EBBR provisions for UART console #70
+  - `Issue #70`_, EBBR provisions for UART console
 
     - We have stdout-path in chosen node
     - Action: require chosen node & close #70
@@ -78,3 +78,9 @@ Links
 - https://github.com/ARM-software/ebbr/wiki/EBBR-Minimum-Viable-Product-(MVP)-discussion
 - https://github.com/ARM-software/ebbr/pull/99
 - https://github.com/U-Boot-EFI/EFI_DT_FIXUP_PROTOCOL
+
+.. _Issues: https://github.com/ARM-software/ebbr/issues
+.. _Issue #63: https://github.com/ARM-software/ebbr/issues/63
+.. _Issue #65: https://github.com/ARM-software/ebbr/issues/65
+.. _Issue #68: https://github.com/ARM-software/ebbr/issues/68
+.. _Issue #70: https://github.com/ARM-software/ebbr/issues/70
