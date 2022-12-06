@@ -11,10 +11,10 @@ Agenda
 
 - Preparing for version 2.1.0
 
-  - Patch to require RISCV_EFI_BOOT_PROTOCOL from Heinrich
+  - `Patch`_ to require RISCV_EFI_BOOT_PROTOCOL from Heinrich
 
 - `Issues`_ scrub
-- Continue the discussion on Minimum Viable Product (MVP)
+- Continue the discussion on Minimum Viable Product (`MVP`_)
 - No meeting on Dec 19, confirm Jan 2 meeting
 
 Notes
@@ -28,7 +28,7 @@ Notes
 
 - 2.1.0 very soon
 
-  - Integrate RISCV pull request
+  - Integrate RISCV `pull request`_
 
 - Heinrich: GRUB Devicetree command
 
@@ -64,7 +64,7 @@ Notes
 
   - Cancel call on 2nd
 
-- MVP table
+- `MVP`_ table
 
   - Ramdisk. Is that EFI_RAMDISK_PROTOCOL? Ilias: NFIT protocol. U-Boot code missing.
   - TCP & HTTP / wget in U-Boot now. Ilias: why keep re-inventing the wheel? In an ideal world, link against an external lib. License must be compatible, though.
@@ -79,8 +79,11 @@ Links
 - https://github.com/ARM-software/ebbr/pull/99
 - https://github.com/U-Boot-EFI/EFI_DT_FIXUP_PROTOCOL
 
+.. _Patch: https://github.com/ARM-software/ebbr/pull/99/commits
 .. _Issues: https://github.com/ARM-software/ebbr/issues
+.. _pull request: https://github.com/ARM-software/ebbr/pull/99
 .. _Issue #63: https://github.com/ARM-software/ebbr/issues/63
 .. _Issue #65: https://github.com/ARM-software/ebbr/issues/65
 .. _Issue #68: https://github.com/ARM-software/ebbr/issues/68
 .. _Issue #70: https://github.com/ARM-software/ebbr/issues/70
+.. _MVP: https://github.com/ARM-software/ebbr/wiki/EBBR-Minimum-Viable-Product-(MVP)-discussion
