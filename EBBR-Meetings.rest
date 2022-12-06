@@ -11,20 +11,6 @@ Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 Upcoming Meetings
 -----------------
 
-5 Dec 2022
-^^^^^^^^^^
-
-- Preparing for version 2.1.0
-- `Issues`_ scrub
-- Continue the `discussion on Minimum Viable Product (MVP)`_
-- Confirm Jan 2 meeting
-
-(`Pad`_)
-
-.. _Issues: https://github.com/ARM-software/ebbr/issues
-.. _discussion on Minimum Viable Product (MVP): https://github.com/ARM-software/ebbr/wiki/EBBR-Minimum-Viable-Product-(MVP)-discussion
-.. _Pad: https://mensuel.framapad.org/p/ebbr-notes-20221205-9xzm?lang=en
-
 19 Dec 2022
 ^^^^^^^^^^^
 
@@ -33,7 +19,17 @@ Upcoming Meetings
 2 Jan 2023
 ^^^^^^^^^^
 
-(No agenda yet.)
+(No meeting on Jan 2.)
+
+16 Jan 2023
+^^^^^^^^^^^
+
+- Feel free to add topics. Otherwise:
+- Continue `issues`_ scrub
+- Continue the `discussion on Minimum Viable Product (MVP)`_
+
+.. _issues: https://github.com/ARM-software/ebbr/issues
+.. _discussion on Minimum Viable Product (MVP): https://github.com/ARM-software/ebbr/wiki/EBBR-Minimum-Viable-Product-(MVP)-discussion
 
 Conference Details
 ------------------
