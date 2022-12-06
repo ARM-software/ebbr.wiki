@@ -1,0 +1,80 @@
+Attendees
+---------
+
+- Ilias Apalodimas (Linaro)
+- Heinrich Shuchardt (Canonical)
+- Andreas Färber (SUSE)
+- Vincent Stehlé (Arm)
+
+Agenda
+------
+
+- Preparing for version 2.1.0
+
+  - Patch to require RISCV_EFI_BOOT_PROTOCOL from Heinrich
+
+- Issues scrub
+- Continue the discussion on Minimum Viable Product (MVP)
+- No meeting on Dec 19, confirm Jan 2 meeting
+
+Notes
+-----
+
+- Ilias: PKCS7, ACS, authenticated UEFI variables. U-Boot will not support all types of certificate, probably will break SIE ACS.
+
+  - Need a test using an unsupported certificate in dbx, try to boot, should be rejected by bootloader
+  - Heinrich: edk2 will support all types. At least make sure we support the secure certificate types (e.g. not sha1)
+  - Action: Ilias to run SIE ACS on Synquacer, Vincent to follow up with Stuart
+
+- 2.1.0 very soon
+
+  - Integrate RISCV pull request
+
+- Heinrich: GRUB Devicetree command
+
+  - Andreas: SUSE usually takes bootloader input unmodified. openSUSE has kernel dtb packages.
+  - Heinrich: systemd-boot calling into the firmware to do the fixup, Ubuntu's GRUB on non-secure-boot systems does the same.
+
+- Issues scrub
+
+  - Variable update at runtime #63
+
+    - Longstanding, hard issue. Kernel could override setvariable at runtime in some cases (e.g. eMMC RPMB). Violate capsule update spec.
+    - Action: Ilias will send patch to add explanations to EBBR, close #63
+
+  - Add reference to EFI_TCG2_PROTOCOL #65
+
+    - Action: Ilias will submit a pull request, keep #65
+    - Need to make sure it is compatible with Arm BBSR
+
+  - EFI_DT_FIXUP_PROTOCOL #68
+
+    - Let the protocol live in U-Boot? Put in EBBR as optional?
+    - Action: Vincent to organise call with Samer & Heinrich
+    - Difficult to sign initrd/devicetree
+
+  - EBBR provisions for UART console #70
+
+    - We have stdout-path in chosen node
+    - Action: require chosen node & close #70
+
+  - (Stopping there on the issue list because of time.)
+
+- Next EBBR call
+
+  - Cancel call on 2nd
+
+- MVP table
+
+  - Ramdisk. Is that EFI_RAMDISK_PROTOCOL? Ilias: NFIT protocol. U-Boot code missing.
+  - TCP & HTTP / wget in U-Boot now. Ilias: why keep re-inventing the wheel? In an ideal world, link against an external lib. License must be compatible, though.
+
+- Last meeting of 2022, thanks for the work on EBBR and see you next year.
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/issues
+- https://github.com/ARM-software/ebbr/wiki/EBBR-Minimum-Viable-Product-(MVP)-discussion
+- https://github.com/ARM-software/ebbr/pull/99
+- https://github.com/U-Boot-EFI/EFI_DT_FIXUP_PROTOCOL
