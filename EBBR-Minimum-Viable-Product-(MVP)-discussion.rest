@@ -36,11 +36,8 @@
      -
      - Maybe not require but recommend in EBBR to implement
    * - UEFI Ramdisk
-     - Drop
-     - Will not help for network installation of Linux distros.
-   * - UEFI NFIT
      -
-     - Support OS installation through the network and HTTP boot.
+     - Support OS installation through the network but currently requires ACPI NFIT
    * - Hardening
      -
      - Make sure we can conciliate with EBBR requirements
