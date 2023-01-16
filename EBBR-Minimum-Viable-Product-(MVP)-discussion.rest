@@ -50,5 +50,8 @@
    * - SCMI
      -
      - Arm only
+   * - Firmware protected from the OS
+     -
+     - eMMC write protect, flash in secure world (Arm only)
 
 .. _wget: https://source.denx.de/u-boot/u-boot/-/blob/master/doc/usage/cmd/wget.rst
