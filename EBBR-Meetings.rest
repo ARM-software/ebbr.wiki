@@ -11,22 +11,17 @@ Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 Upcoming Meetings
 -----------------
 
-19 Dec 2022
-^^^^^^^^^^^
-
-(No meeting on Dec 19.)
-
-2 Jan 2023
-^^^^^^^^^^
-
-(No meeting on Jan 2.)
-
 16 Jan 2023
 ^^^^^^^^^^^
 
 - Feel free to add topics. Otherwise:
 - Continue `issues`_ scrub
 - Continue the `discussion on Minimum Viable Product (MVP)`_
+
+30 Jan 2023
+^^^^^^^^^^^
+
+(No agenda yet.)
 
 .. _issues: https://github.com/ARM-software/ebbr/issues
 .. _discussion on Minimum Viable Product (MVP): https://github.com/ARM-software/ebbr/wiki/EBBR-Minimum-Viable-Product-(MVP)-discussion
