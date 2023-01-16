@@ -35,9 +35,12 @@
    * - PKCS7
      -
      - Maybe not require but recommend in EBBR to implement
-   * - Ramdisk
+   * - UEFI Ramdisk
+     - Drop
+     - Will not help for network installation of Linux distros.
+   * - UEFI NFIT
      -
-     - Support OS installation through the network?
+     - Support OS installation through the network and HTTP boot.
    * - Hardening
      -
      - Make sure we can conciliate with EBBR requirements
