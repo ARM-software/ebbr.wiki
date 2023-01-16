@@ -40,6 +40,9 @@
      - Support OS installation through the network?
    * - Hardening
      -
+     - Make sure we can conciliate with EBBR requirements
+   * - Ethernet
      -
+     - Useful for CI and deployment
 
 .. _wget: https://source.denx.de/u-boot/u-boot/-/blob/master/doc/usage/cmd/wget.rst
