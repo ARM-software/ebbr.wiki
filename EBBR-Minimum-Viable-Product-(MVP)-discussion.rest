@@ -44,5 +44,8 @@
    * - Ethernet
      -
      - Useful for CI and deployment
+   * - ESRT
+     -
+     - More requirements on resource entries?
 
 .. _wget: https://source.denx.de/u-boot/u-boot/-/blob/master/doc/usage/cmd/wget.rst
