@@ -21,8 +21,8 @@
      - Mandatory by v3.0.0?
      -
    * - TPM(2) / fTPM
-     -
-     -
+     - Add in v3.0.0
+     - Add conditional requirement (if TPM then TCG2). Implemented in U-Boot and EDK II already.
    * - Media / display
      -
      -
