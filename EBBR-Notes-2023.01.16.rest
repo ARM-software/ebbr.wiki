@@ -1,0 +1,62 @@
+Attendees
+---------
+
+- Ilias Apalodimas (Linaro)
+- François Ozog (Linaro)
+- Heinrich Shuchardt (Canonical)
+- Vincent Stehlé (Arm)
+
+Agenda
+------
+
+- Thank you for your contributions to v2.1.0
+- `Issues`_ scrub
+
+  - `Issue #100`_: Wrong link to hypervisor extension for RISC-V
+  - `Issue #84`_: Firmware Storage: Partition type GUID recommendations
+  - `Issue #77`_: Minimum sizes an OS can expect from the firmware
+
+- Continue the discussion on Minimum Viable Product (`MVP`_)
+
+  - Hardening, ethernet / CI, ESRT, SCMI, secure flash...
+
+Notes
+-----
+
+- Linaro connect
+
+  - There will be topics about EFI, U-Boot...
+
+- Arm SystemReady IR workshop in Sophia-Antipolis (in France, the week of Feb 6)
+
+- `Issues`_ scrub
+
+  - Closing `Issue #84`_ ("Firmware Storage: Partition type GUID recommendations")
+  - Will likely close `Issue #77`_ ("Minimum sizes an OS can expect from the firmware")
+  - `Issue #100`_ simple to fix
+
+- `MVP`_
+
+  - Firmware handover protocol; hard to specify at EBBR level.
+  - Trusted services; part of PSA level 3 (to be verified)? FF-A (on Arm) and handoff
+
+    - Do not require FF-A but rather add conditional requirements for when it is implemented
+    - Context: SOAFEE; leverage FF-A from BL33 and handoff. Start hypervisor from TF-A directly.
+
+  - Gone through: TPM, ramdisk, hardening, ethernet
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/releases/tag/v2.1.0
+- https://github.com/ARM-software/ebbr/issues
+- https://github.com/ARM-software/ebbr/issues/100
+- https://github.com/ARM-software/ebbr/issues/84
+- https://github.com/ARM-software/ebbr/issues/77
+- https://github.com/ARM-software/ebbr/wiki/EBBR-Minimum-Viable-Product-(MVP)-discussion
+
+.. _Issues: https://github.com/ARM-software/ebbr/issues
+.. _Issue #100: https://github.com/ARM-software/ebbr/issues/100
+.. _Issue #84: https://github.com/ARM-software/ebbr/issues/84
+.. _Issue #77: https://github.com/ARM-software/ebbr/issues/77
+.. _MVP: https://github.com/ARM-software/ebbr/wiki/EBBR-Minimum-Viable-Product-(MVP)-discussion
