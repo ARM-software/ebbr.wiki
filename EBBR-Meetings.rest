@@ -19,7 +19,10 @@ Upcoming Meetings
 13 Feb 2023
 ^^^^^^^^^^^
 
-(No topic yet.)
+- `SetVariable() at runtime`_ for boards that store EFI variables on an RPMB (Ilias)
+- More?
+
+.. _SetVariable() at runtime: https://lore.kernel.org/linux-efi/20230126132120.1661-2-masahisa.kojima@linaro.org/
 
 Conference Details
 ------------------
