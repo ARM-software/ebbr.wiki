@@ -15,11 +15,13 @@ Upcoming Meetings
 ^^^^^^^^^^^
 
 - `SetVariable() at runtime`_ for boards that store EFI variables on an RPMB (Ilias)
+- Review `pull request #101`_
 - More?
 
 (`pad`_)
 
 .. _SetVariable() at runtime: https://lore.kernel.org/linux-efi/20230126132120.1661-2-masahisa.kojima@linaro.org/
+.. _pull request #101: https://github.com/ARM-software/ebbr/pull/101
 .. _pad: https://mensuel.framapad.org/p/ebbr-call-of-feb-13-9za9?lang=en
 
 27 Feb 2023
