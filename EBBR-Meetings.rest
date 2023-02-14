@@ -14,10 +14,15 @@ Upcoming Meetings
 27 Feb 2023
 ^^^^^^^^^^^
 
-- Review `pull request #102`_: "File Format For Storing EFI Variables" (*Heinrich*)
+- Review pull requests
+
+  - `Pull request #102`_: File Format For Storing EFI Variables (*Heinrich*)
+  - `Pull request #103`_: Require capsule update "on disk" and corresponding variables
+
 - More?
 
-.. _pull request #102: https://github.com/ARM-software/ebbr/pull/102
+.. _Pull request #102: https://github.com/ARM-software/ebbr/pull/102
+.. _Pull request #103: https://github.com/ARM-software/ebbr/pull/103
 
 13 Mar 2023
 ^^^^^^^^^^^
