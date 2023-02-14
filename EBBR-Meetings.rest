@@ -14,7 +14,10 @@ Upcoming Meetings
 27 Feb 2023
 ^^^^^^^^^^^
 
-(No agenda yet.)
+- Review `pull request #102`_: "File Format For Storing EFI Variables" (*Heinrich*)
+- More?
+
+.. _pull request #102: https://github.com/ARM-software/ebbr/pull/102
 
 13 Mar 2023
 ^^^^^^^^^^^
