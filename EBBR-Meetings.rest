@@ -21,8 +21,11 @@ Upcoming Meetings
 
 - More?
 
+(`Pad`_.)
+
 .. _Pull request #102: https://github.com/ARM-software/ebbr/pull/102
 .. _Pull request #103: https://github.com/ARM-software/ebbr/pull/103
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-feb-27-9zjk
 
 13 Mar 2023
 ^^^^^^^^^^^
