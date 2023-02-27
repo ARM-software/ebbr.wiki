@@ -11,23 +11,15 @@ Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 Upcoming Meetings
 -----------------
 
-27 Feb 2023
+13 Mar 2023
 ^^^^^^^^^^^
 
-- Review pull requests
-
-  - `Pull request #102`_: File Format For Storing EFI Variables (*Heinrich*)
-  - `Pull request #103`_: Require capsule update "on disk" and corresponding variables
-
+- Continue with `pull request #102`_: File Format For Storing EFI Variables (*Heinrich*)
 - More?
 
-(`Pad`_.)
+.. _pull request #102: https://github.com/ARM-software/ebbr/pull/102
 
-.. _Pull request #102: https://github.com/ARM-software/ebbr/pull/102
-.. _Pull request #103: https://github.com/ARM-software/ebbr/pull/103
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-feb-27-9zjk
-
-13 Mar 2023
+27 Mar 2023
 ^^^^^^^^^^^
 
 (No agenda yet.)
