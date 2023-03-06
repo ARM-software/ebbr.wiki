@@ -36,7 +36,7 @@
      -
      - Maybe not require but recommend in EBBR to implement
    * - UEFI Ramdisk
-     -
+     - Drop for now
      - Support OS installation through the network but currently requires ACPI NFIT
    * - Hardening
      -
@@ -53,5 +53,8 @@
    * - Firmware protected from the OS
      -
      - eMMC write protect, flash in secure world (Arm only)
+   * - Allowing fixed PK
+     -
+     - SetupMode fixed to 0. PK and AuditMode RO.
 
 .. _wget: https://source.denx.de/u-boot/u-boot/-/blob/master/doc/usage/cmd/wget.rst
