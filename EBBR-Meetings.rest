@@ -14,10 +14,15 @@ Upcoming Meetings
 13 Mar 2023
 ^^^^^^^^^^^
 
-- Continue with `pull request #102`_: File Format For Storing EFI Variables (*Heinrich*)
+- Review pull requests:
+
+  - Continue with `pull request #102`_: File Format For Storing EFI Variables (*Heinrich*)
+  - `Pull request #104`_: Relax monotonic counter nonvolatility
+
 - More?
 
 .. _pull request #102: https://github.com/ARM-software/ebbr/pull/102
+.. _Pull request #104: https://github.com/ARM-software/ebbr/pull/104
 
 27 Mar 2023
 ^^^^^^^^^^^
