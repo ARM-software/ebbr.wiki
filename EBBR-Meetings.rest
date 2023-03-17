@@ -17,7 +17,7 @@ Upcoming Meetings
 - Review pull requests:
 
   - Continue with `pull request #102`_: File Format For Storing EFI Variables (*Heinrich*)
-  - Continue with `pull request #104`_: Relax monotonic counter nonvolatility
+  - Continue with `pull request #104`_: Make monotonic counter optional (was: Relax monotonic counter nonvolatility)
   - Continue with `pull request #105`_: Recommend the firmware update protocol
 
 - More?
