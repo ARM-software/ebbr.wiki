@@ -22,9 +22,12 @@ Upcoming Meetings
 
 - More?
 
+(`Pad`_.)
+
 .. _pull request #102: https://github.com/ARM-software/ebbr/pull/102
 .. _pull request #104: https://github.com/ARM-software/ebbr/pull/104
 .. _pull request #105: https://github.com/ARM-software/ebbr/pull/105
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-mar-27-a027
 
 10 Apr 2023
 ^^^^^^^^^^^
