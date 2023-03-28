@@ -11,25 +11,18 @@ Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 Upcoming Meetings
 -----------------
 
-27 Mar 2023
+10 Apr 2023
 ^^^^^^^^^^^
 
 - Review pull requests:
 
-  - Continue with `pull request #102`_: File Format For Storing EFI Variables (*Heinrich*)
-  - Continue with `pull request #104`_: Make monotonic counter optional (was: Relax monotonic counter nonvolatility)
   - Continue with `pull request #105`_: Recommend the firmware update protocol
 
 - More?
 
-(`Pad`_.)
-
-.. _pull request #102: https://github.com/ARM-software/ebbr/pull/102
-.. _pull request #104: https://github.com/ARM-software/ebbr/pull/104
 .. _pull request #105: https://github.com/ARM-software/ebbr/pull/105
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-mar-27-a027
 
-10 Apr 2023
+24 Apr 2023
 ^^^^^^^^^^^
 
 (No agenda yet.)
