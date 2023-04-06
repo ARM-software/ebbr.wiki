@@ -14,6 +14,11 @@ Upcoming Meetings
 10 Apr 2023
 ^^^^^^^^^^^
 
+(Skipped.)
+
+24 Apr 2023
+^^^^^^^^^^^
+
 - Review pull requests:
 
   - Continue with `pull request #105`_: Recommend the firmware update protocol
@@ -22,7 +27,12 @@ Upcoming Meetings
 
 .. _pull request #105: https://github.com/ARM-software/ebbr/pull/105
 
-24 Apr 2023
+8 May 2023
+^^^^^^^^^^
+
+(Skipped.)
+
+22 May 2023
 ^^^^^^^^^^^
 
 (No agenda yet.)
