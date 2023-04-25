@@ -14,18 +14,7 @@ Upcoming Meetings
 24 Apr 2023
 ^^^^^^^^^^^
 
-- Review pull requests:
-
-  - Continue with `pull request #105`_: Recommend the firmware update protocol
-
-- `Issues`_ scrub?
-- More?
-
-(`Pad`_.)
-
-.. _pull request #105: https://github.com/ARM-software/ebbr/pull/105
-.. _Issues: https://github.com/ARM-software/ebbr/issues
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-apr-24-a0kw?lang=en
+(Adjourned.)
 
 8 May 2023
 ^^^^^^^^^^
@@ -35,7 +24,15 @@ Upcoming Meetings
 22 May 2023
 ^^^^^^^^^^^
 
-(No agenda yet.)
+- Review pull requests:
+
+  - Continue with `pull request #105`_: Recommend the firmware update protocol
+
+- `Issues`_ scrub?
+- More?
+
+.. _pull request #105: https://github.com/ARM-software/ebbr/pull/105
+.. _Issues: https://github.com/ARM-software/ebbr/issues
 
 Conference Details
 ------------------
