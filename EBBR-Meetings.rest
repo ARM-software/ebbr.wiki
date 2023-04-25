@@ -34,6 +34,11 @@ Upcoming Meetings
 .. _pull request #105: https://github.com/ARM-software/ebbr/pull/105
 .. _Issues: https://github.com/ARM-software/ebbr/issues
 
+5 June 2023
+^^^^^^^^^^^
+
+(No agenda yet.)
+
 Conference Details
 ------------------
 Join Zoom Meeting
