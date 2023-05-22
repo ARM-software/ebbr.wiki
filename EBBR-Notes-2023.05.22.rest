@@ -23,6 +23,7 @@ Notes
 - Pull requests
 
   - `Pull request #105`_: Recommend the firmware update protocol
+
     - Approved.
 
   - `Pull request #106`_: Recommend usage of partition type GUIDs to find firmware (*Heinrich*)
