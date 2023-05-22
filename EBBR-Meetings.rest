@@ -17,11 +17,13 @@ Upcoming Meetings
 - Review pull requests:
 
   - Continue with `pull request #105`_: Recommend the firmware update protocol
+  - `Pull request #106`_: Recommend usage of partition type GUIDs to find firmware (*Heinrich*)
 
 - `Issues`_ scrub?
 - More?
 
 .. _pull request #105: https://github.com/ARM-software/ebbr/pull/105
+.. _Pull request #106: https://github.com/ARM-software/ebbr/pull/106
 .. _Issues: https://github.com/ARM-software/ebbr/issues
 
 5 June 2023
