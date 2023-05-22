@@ -22,7 +22,7 @@ Upcoming Meetings
 - `Issues`_ scrub?
 - More?
 
-(`Pad`.)
+(`Pad`_.)
 
 .. _pull request #105: https://github.com/ARM-software/ebbr/pull/105
 .. _Pull request #106: https://github.com/ARM-software/ebbr/pull/106
