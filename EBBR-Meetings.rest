@@ -22,9 +22,12 @@ Upcoming Meetings
 - `Issues`_ scrub?
 - More?
 
+(`Pad`.)
+
 .. _pull request #105: https://github.com/ARM-software/ebbr/pull/105
 .. _Pull request #106: https://github.com/ARM-software/ebbr/pull/106
 .. _Issues: https://github.com/ARM-software/ebbr/issues
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-22-may-a13j
 
 5 June 2023
 ^^^^^^^^^^^
