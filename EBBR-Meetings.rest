@@ -17,9 +17,11 @@ Upcoming Meetings
 - Continue reviewing `pull request #106`_: Recommend usage of partition type GUIDs to find firmware (*Heinrich*)
 - `Issues`_ scrub?
 - More?
+(`Pad`_.)
 
 .. _pull request #106: https://github.com/ARM-software/ebbr/pull/106
 .. _Issues: https://github.com/ARM-software/ebbr/issues
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-jun-5-a1cv
 
 19 June -> 28 August 2023
 ^^^^^^^^^^^^^^^^^^^^^^^^^
