@@ -11,18 +11,6 @@ Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 Upcoming Meetings
 -----------------
 
-5 June 2023
-^^^^^^^^^^^
-
-- Continue reviewing `pull request #106`_: Recommend usage of partition type GUIDs to find firmware (*Heinrich*)
-- `Issues`_ scrub?
-- More?
-(`Pad`_.)
-
-.. _pull request #106: https://github.com/ARM-software/ebbr/pull/106
-.. _Issues: https://github.com/ARM-software/ebbr/issues
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-jun-5-a1cv
-
 19 June -> 28 August 2023
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -31,7 +19,15 @@ Upcoming Meetings
 11 September 2023
 ^^^^^^^^^^^^^^^^^
 
-(No agenda yet.)
+5 June 2023
+^^^^^^^^^^^
+
+- Continue reviewing `pull request #106`_: Recommend usage of partition type GUIDs to find firmware (*Heinrich*)
+- `Issues`_ scrub?
+- More?
+
+.. _pull request #106: https://github.com/ARM-software/ebbr/pull/106
+.. _Issues: https://github.com/ARM-software/ebbr/issues
 
 Conference Details
 ------------------
