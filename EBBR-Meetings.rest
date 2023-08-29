@@ -15,6 +15,7 @@ Upcoming Meetings
 ^^^^^^^^^^^^^^^^^
 
 - Continue reviewing `pull request #106`_: Recommend usage of partition type GUIDs to find firmware (*Heinrich*)
+- Secure boot with systemd requires EFI_SECURITY_ARCH_PROTOCOL and EFI_SECURITY2_ARCH_PROTOCOL
 - `Issues`_ scrub?
 - More?
 
