@@ -14,7 +14,11 @@ Upcoming Meetings
 11 September 2023
 ^^^^^^^^^^^^^^^^^
 
-- Continue reviewing `pull request #106`_: Recommend usage of partition type GUIDs to find firmware (*Heinrich*)
+- Pull requests:
+
+  - Continue reviewing `pull request #106`_: Recommend usage of partition type GUIDs to find firmware (*Heinrich*)
+  - Start reviewing `pull request #107`_: Support Armv8-R AArch64
+
 - Secure boot with systemd-boot requires EFI_SECURITY_ARCH_PROTOCOL and EFI_SECURITY2_ARCH_PROTOCOL
 - Info: upcoming `BBR ECR #634`_ forbidding some SMCs after `ExitBootServices`
 
@@ -24,6 +28,7 @@ Upcoming Meetings
 - More?
 
 .. _pull request #106: https://github.com/ARM-software/ebbr/pull/106
+.. _pull request #107: https://github.com/ARM-software/ebbr/pull/107
 .. _Issues: https://github.com/ARM-software/ebbr/issues
 .. _BBR ECR #634: https://mantis.arm.causewaynow.com/view.php?id=634
 
