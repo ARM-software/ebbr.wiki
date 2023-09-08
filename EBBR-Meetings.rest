@@ -22,6 +22,10 @@ Upcoming Meetings
 
     - No real requirement change here but should we require SMBIOS?
 
+  - `Pull request #109`_: Add an extension for UEFI references
+
+    - This is purely cosmetic but impacts the whole document.
+
 - Secure boot with systemd-boot requires EFI_SECURITY_ARCH_PROTOCOL and EFI_SECURITY2_ARCH_PROTOCOL
 - Info: upcoming `BBR ECR #634`_ forbidding some SMCs after `ExitBootServices`
 
@@ -34,6 +38,7 @@ Upcoming Meetings
 .. _pull request #106: https://github.com/ARM-software/ebbr/pull/106
 .. _pull request #107: https://github.com/ARM-software/ebbr/pull/107
 .. _Pull request #108: https://github.com/ARM-software/ebbr/pull/108
+.. _Pull request #109: https://github.com/ARM-software/ebbr/pull/109
 .. _Issues: https://github.com/ARM-software/ebbr/issues
 .. _BBR ECR #634: https://mantis.arm.causewaynow.com/view.php?id=634
 
