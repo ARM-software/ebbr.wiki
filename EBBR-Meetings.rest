@@ -24,6 +24,7 @@ Upcoming Meetings
 
   *"Platform firmware must not implement any SMC calls from the SMCCC Vendor Specific EL3 Monitor range (FIDs 0x8700_0000—0x8700_FFFF and 0xC700_0000—0xC700_FFFF) after ExitBootServices."*
 
+- Should we specify which Devicetree nodes are allowed? (suggested by *Sughosh*)
 - `Issues`_ scrub?
 - More?
 
