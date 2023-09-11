@@ -35,12 +35,15 @@ Upcoming Meetings
 - `Issues`_ scrub?
 - More?
 
+(`Pad`_ for this call.)
+
 .. _pull request #106: https://github.com/ARM-software/ebbr/pull/106
 .. _pull request #107: https://github.com/ARM-software/ebbr/pull/107
 .. _Pull request #108: https://github.com/ARM-software/ebbr/pull/108
 .. _Pull request #109: https://github.com/ARM-software/ebbr/pull/109
 .. _Issues: https://github.com/ARM-software/ebbr/issues
 .. _BBR ECR #634: https://mantis.arm.causewaynow.com/view.php?id=634
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-sep-11-a368
 
 Conference Details
 ------------------
