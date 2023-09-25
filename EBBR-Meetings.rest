@@ -39,6 +39,16 @@ Upcoming Meetings
 .. _Issues: https://github.com/ARM-software/ebbr/issues
 .. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-sep-25-a3fj
 
+9 October 2023
+^^^^^^^^^^^^^^
+
+(No agenda yet.)
+
+23 October 2023
+^^^^^^^^^^^^^^^
+
+(No agenda yet.)
+
 Conference Details
 ------------------
 Join Zoom Meeting
