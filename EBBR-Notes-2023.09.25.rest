@@ -26,7 +26,7 @@ Notes
 - Pull request `#106`_: Recommend usage of partition type GUIDs to find firmware: delay until next meeting.
 - Secure boot with systemd-boot requires EFI_SECURITY_ARCH_PROTOCOL and EFI_SECURITY2_ARCH_PROTOCOL: *Heinrich* will create a pull request to recommend those protocols.
 - Pull request `#109`_: Add an extension for UEFI (and now DTSPEC) references: add more details to the README.
-- Pull request `#110`_: Bump ACPI and PSCI versions: merged.
+- Pull request `#110`_: Bump ACPI and PSCI versions: merged. Send pull request to clarify PSCI details.
 - Pull request `#108`_: Add smbios tables details: no will to require SMBIOS, evaluate if we require a subset of SMBIOS structures.
 
 Raw notes
