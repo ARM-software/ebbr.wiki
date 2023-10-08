@@ -14,6 +14,11 @@ Upcoming Meetings
 9 October 2023
 ^^^^^^^^^^^^^^
 
+Skipped.
+
+23 October 2023
+^^^^^^^^^^^^^^^
+
 - Pull requests:
 
   - Continue reviewing pull request `#106`_: Recommend usage of partition type GUIDs to find firmware (*Heinrich*)
