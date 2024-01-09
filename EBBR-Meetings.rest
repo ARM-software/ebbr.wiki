@@ -11,31 +11,12 @@ Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 Upcoming Meetings
 -----------------
 
-9 October 2023
-^^^^^^^^^^^^^^
-
-Skipped.
-
-23 October 2023
+15 January 2024
 ^^^^^^^^^^^^^^^
 
-- Pull requests:
+(No agenda yet.)
 
-  - Continue reviewing pull request `#106`_: Recommend usage of partition type GUIDs to find firmware (*Heinrich*)
-  - Continue reviewing pull request `#107`_: Arm sections changes (was support Armv8-R AArch64)
-  - Continue reviewing pull request `#108`_: Add smbios tables details
-  - Continue reviewing pull request `#109`_: Add an extension for UEFI (and now DTSPEC) references
-
-- `Issues`_ scrub?
-- More?
-
-.. _#106: https://github.com/ARM-software/ebbr/pull/106
-.. _#107: https://github.com/ARM-software/ebbr/pull/107
-.. _#108: https://github.com/ARM-software/ebbr/pull/108
-.. _#109: https://github.com/ARM-software/ebbr/pull/109
-.. _Issues: https://github.com/ARM-software/ebbr/issues
-
-23 October 2023
+29 January 2024
 ^^^^^^^^^^^^^^^
 
 (No agenda yet.)
