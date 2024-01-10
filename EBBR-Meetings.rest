@@ -14,7 +14,12 @@ Upcoming Meetings
 15 January 2024
 ^^^^^^^^^^^^^^^
 
-(No agenda yet.)
+- `Pull requests`_.
+- `Issues`_ scrub.
+- More?
+
+.. _Pull requests: https://github.com/ARM-software/ebbr/pulls
+.. _Issues: https://github.com/ARM-software/ebbr/issues
 
 29 January 2024
 ^^^^^^^^^^^^^^^
