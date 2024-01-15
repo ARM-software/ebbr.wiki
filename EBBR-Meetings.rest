@@ -18,8 +18,11 @@ Upcoming Meetings
 - `Issues`_ scrub.
 - More?
 
+(`Pad`_.)
+
 .. _Pull requests: https://github.com/ARM-software/ebbr/pulls
 .. _Issues: https://github.com/ARM-software/ebbr/issues
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-jan-15-a5i8
 
 29 January 2024
 ^^^^^^^^^^^^^^^
