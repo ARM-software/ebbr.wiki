@@ -10,28 +10,31 @@ Attendees
 Agenda
 ======
 
+- Support for OS provided DTBs
 - Pull requests
 - Issues scrub
 
 Notes
 =====
 
-- TBD
+- Issue `#114`_: ConnectController isn't mandated but used: agreement to clarify that it must be implemented.
+- Issue `#113`_: clarify location of firmware for removable storage: agreement to remove some unclear sentences.
+- Support for OS provided DTBs: discussions around the need for the OS loader to replace the default DTB provided as a UEFI System Table, the practical solutions, as well as the implications in the case of UEFI Secure Boot.
 
 Raw notes
 =========
 
-- ConnectController()
+- ``ConnectController()``
 
-  - Cannot return unsupported thus must be implemented
-  - In a future EBBR -> clarify
+  - Cannot return unsupported thus must be implemented.
+  - In a future version of EBBR -> clarify.
 
 - Clarify firmware location with removable storage
 
-  - Firmware in ESP
-  - One example: SPL in SPI flash + edk2 in ESP (SPI flash not large enough)
-  - -> clarify the sentence
-  - Remove sentence about boot order (unclear)
+  - Firmware in ESP.
+  - One example: SPL in SPI flash + ``edk2`` in ESP (SPI flash not large enough).
+  - -> Clarify the sentence.
+  - Remove sentence about boot order (unclear):
 
     - "the recommended boot sequence is to first search for firmware in a dedicated firmware partition, and second search for firmware in the ESP."
 
@@ -39,15 +42,18 @@ Raw notes
 
   - Some OS supply a dtb, expect to be booted with it.
   - Secure Boot & no agreed method to sign dtb -> issue.
-  - In U-Boot, no "easy" way to override dtb except bootefi / script.
-  - Teach U-Boot boot manager to override the DT; use load options compatible with UEFI
+  - In U-Boot, no "easy" way to override dtb except ``bootefi`` / script.
+  - There is the ``EFI_DT_FIXUP_PROTOCOL`` proposal in issue `#68`_.
+  - Teach U-Boot boot manager to override the DT; use load options compatible with UEFI.
 
-    - initramfs supported; do something similar for dtb
+    - Initramfs supported; do something similar for dtb.
 
-  - (existing) UEFI protocol to authenticate non-executable with UEFI pkcs#7 against Secure Boot db
+  - (Existing) UEFI protocol to authenticate non-executable with UEFI pkcs#7 against Secure Boot db.
 
-    - apply to initramfs and dtb
-    - could be used by e.g. GRUB and systemd-boot
+    - Apply to initramfs and dtb.
+    - Could be used by e.g. GRUB and systemd-boot.
+
+  - It could be good to standardize signing and configuring the initramfs and DTB, but ideally push this to UEFI and avoid conflicting specifications.
 
 Links
 =====
@@ -55,3 +61,7 @@ Links
 - https://github.com/ARM-software/ebbr/pulls
 - https://github.com/ARM-software/ebbr/issues
 - https://uefi.org/specs/UEFI/2.10/37_Secure_Technologies.html#pkcs7-verify-protocol
+
+.. _#68: https://github.com/ARM-software/ebbr/issues/68
+.. _#113: https://github.com/ARM-software/ebbr/issues/113
+.. _#114: https://github.com/ARM-software/ebbr/issues/114
