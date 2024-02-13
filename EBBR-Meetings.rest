@@ -11,18 +11,6 @@ Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 Upcoming Meetings
 -----------------
 
-12 February 2024
-^^^^^^^^^^^^^^^^
-
-- Pull request `#115`_: Bump PSCI + recommend >= 1.0
-- Heads up on upcoming work on A/B update from SysArchAc IoT
-- Others?
-
-(`Pad`_.)
-
-.. _#115: https://github.com/ARM-software/ebbr/pull/115
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-feb-12-a60x
-
 26 February 2024
 ^^^^^^^^^^^^^^^^
 
