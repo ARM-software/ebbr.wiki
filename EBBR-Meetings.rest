@@ -14,7 +14,12 @@ Upcoming Meetings
 26 February 2024
 ^^^^^^^^^^^^^^^^
 
-(No agenda yet.)
+- Pull request `#116`_: Recommend SMCCC >= 1.1
+- Pull request `#109`_: Add an extension for UEFI references (not DTSPEC anymore)
+- Other?
+
+.. _#116: https://github.com/ARM-software/ebbr/pull/116
+.. _#109: https://github.com/ARM-software/ebbr/pull/109
 
 11 March 2024
 ^^^^^^^^^^^^^
