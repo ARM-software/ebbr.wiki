@@ -18,8 +18,11 @@ Upcoming Meetings
 - Pull request `#109`_: Add an extension for UEFI references (not DTSPEC anymore)
 - Other?
 
+(`Pad`_)
+
 .. _#116: https://github.com/ARM-software/ebbr/pull/116
 .. _#109: https://github.com/ARM-software/ebbr/pull/109
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-26-feb-a6a7?lang=en
 
 11 March 2024
 ^^^^^^^^^^^^^
