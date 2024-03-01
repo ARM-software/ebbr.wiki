@@ -14,6 +14,7 @@ Upcoming Meetings
 11 March 2024
 ^^^^^^^^^^^^^
 
+- Next EBBR release schedule
 - Pull `#120`_: Clarify that ConnectController must be implemented (call of `15 Jan`_, issue `#114`_)
 - Pull `#108`_: Require smbios
 - Pull `#119`_: Require authenticated capsules
