@@ -15,6 +15,7 @@ Upcoming Meetings
 ^^^^^^^^^^^^^
 
 - Next EBBR release schedule
+- Upstreaming ``/chosen/efivarfile`` definition to `dt-schema`_
 - Pull `#120`_: Clarify that ConnectController must be implemented (call of `15 Jan`_, issue `#114`_)
 - Pull `#108`_: Require smbios
 - Pull `#119`_: Require authenticated capsules
@@ -23,6 +24,7 @@ Upcoming Meetings
 - Pull `#118`_: Request-for-comments about adding version annotations
 - Other?
 
+.. _dt-schema: https://github.com/devicetree-org/dt-schema/blob/main/dtschema/schemas/chosen.yaml
 .. _15 Jan: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2024.01.15
 .. _#65: https://github.com/ARM-software/ebbr/issues/65
 .. _#108: https://github.com/ARM-software/ebbr/pull/108
