@@ -24,6 +24,8 @@ Upcoming Meetings
 - Pull `#118`_: Request-for-comments about adding version annotations
 - Other?
 
+(`Pad`_.)
+
 .. _dt-schema: https://github.com/devicetree-org/dt-schema/blob/main/dtschema/schemas/chosen.yaml
 .. _15 Jan: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2024.01.15
 .. _#65: https://github.com/ARM-software/ebbr/issues/65
@@ -34,6 +36,7 @@ Upcoming Meetings
 .. _#119: https://github.com/ARM-software/ebbr/pull/119
 .. _#120: https://github.com/ARM-software/ebbr/pull/120
 .. _#121: https://github.com/ARM-software/ebbr/pull/121
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-mar-11-a6jk
 
 25 March 2024
 ^^^^^^^^^^^^^
