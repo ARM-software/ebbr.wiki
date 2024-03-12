@@ -12,7 +12,7 @@ Agenda
 
 - Next EBBR release schedule
 - Upstreaming ``/chosen/efivarfile`` definition to ``dt-schema``
-- Pull `#120`_: Clarify that ConnectController must be implemented (call of 15 Jan, issue `#114`_)
+- Pull `#120`_: Clarify that ConnectController must be implemented (`call of 15 Jan`_, issue `#114`_)
 - Pull `#108`_: Require smbios
 - Pull `#119`_: Require authenticated capsules
 - Pull `#121`_: Require the TCG2 protocol if system has a TPM (issue `#65`_)
@@ -47,7 +47,7 @@ Raw notes
   - Solution before release? Not
   - **Action** *Vincent* -> Remove ``/chosen/efivarfile`` before release
 
-- Pull `#120`_: Clarify that ConnectController must be implemented (call of 15 Jan, issue `#114`_)
+- Pull `#120`_: Clarify that ConnectController must be implemented (`call of 15 Jan`_, issue `#114`_)
 
   - Pull request is enough -> **merge**
 
@@ -118,3 +118,4 @@ Links
 .. _#120: https://github.com/ARM-software/ebbr/pull/120
 .. _#121: https://github.com/ARM-software/ebbr/pull/121
 .. _commit 2a60aad30c84: https://github.com/ARM-software/ebbr/commit/2a60aad30c8490cb077153144245da85462fbd28
+.. _call of 15 Jan: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2024.01.15
