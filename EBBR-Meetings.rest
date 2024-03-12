@@ -11,42 +11,19 @@ Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 Upcoming Meetings
 -----------------
 
-11 March 2024
-^^^^^^^^^^^^^
-
-- Next EBBR release schedule
-- Upstreaming ``/chosen/efivarfile`` definition to `dt-schema`_
-- Pull `#120`_: Clarify that ConnectController must be implemented (call of `15 Jan`_, issue `#114`_)
-- Pull `#108`_: Require smbios
-- Pull `#119`_: Require authenticated capsules
-- Pull `#121`_: Require the TCG2 protocol if system has a TPM (issue `#65`_)
-- Pull `#117`_: Request-for-comments about moving away references to footnotes
-- Pull `#118`_: Request-for-comments about adding version annotations
-- Other?
-
-(`Pad`_.)
-
-.. _dt-schema: https://github.com/devicetree-org/dt-schema/blob/main/dtschema/schemas/chosen.yaml
-.. _15 Jan: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2024.01.15
-.. _#65: https://github.com/ARM-software/ebbr/issues/65
-.. _#108: https://github.com/ARM-software/ebbr/pull/108
-.. _#114: https://github.com/ARM-software/ebbr/issues/114
-.. _#117: https://github.com/ARM-software/ebbr/pull/117
-.. _#118: https://github.com/ARM-software/ebbr/pull/118
-.. _#119: https://github.com/ARM-software/ebbr/pull/119
-.. _#120: https://github.com/ARM-software/ebbr/pull/120
-.. _#121: https://github.com/ARM-software/ebbr/pull/121
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-mar-11-a6jk
-
 25 March 2024
 ^^^^^^^^^^^^^
 
 (No agenda yet.)
 
+.. Note: this call will still be at 15h UTC/GMT.
+
 8 April 2024
 ^^^^^^^^^^^^
 
 (No agenda yet.)
+
+.. Note: this call will be at 15h BST (14h UTC).
 
 Conference Details
 ------------------
