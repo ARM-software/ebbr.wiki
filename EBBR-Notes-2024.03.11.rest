@@ -24,10 +24,10 @@ Notes
 
 - Agreement that an EBBR release makes sense; sort out what is in and what is out
 - Remove wording about ``/chosen/efivarfile`` for now
-- Agreement to merge pull `#120`_: Clarify that ConnectController must be implemented
-- Respin pull `#108`_: Require smbios, and discuss further
-- Revisit pull `#119`_: Require authenticated capsules, with A/B update in mind
-- Interest for pull `#118`_: Request-for-comments about adding version annotations, continue in that direction
+- Agreement to merge pull `#120`_
+- Respin pull `#108`_ and discuss further
+- Revisit pull `#119`_ with A/B update in mind
+- Interest for pull `#118`_; continue in that direction
 - Reminder: EBBR call will be on BST starting 31 March
 
 Raw notes
