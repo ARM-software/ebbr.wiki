@@ -11,13 +11,13 @@ Agenda
 ------
 
 - Next EBBR release schedule
-- Upstreaming /chosen/efivarfile definition to dt-schema
-- Pull #120: Clarify that ConnectController must be implemented (call of 15 Jan, issue #114)
-- Pull #108: Require smbios
-- Pull #119: Require authenticated capsules
-- Pull #121: Require the TCG2 protocol if system has a TPM (issue #65)
-- Pull #117: Request-for-comments about moving away references to footnotes
-- Pull #118: Request-for-comments about adding version annotations
+- Upstreaming ``/chosen/efivarfile`` definition to ``dt-schema``
+- Pull `#120`_: Clarify that ConnectController must be implemented (call of 15 Jan, issue `#114`_)
+- Pull `#108`_: Require smbios
+- Pull `#119`_: Require authenticated capsules
+- Pull `#121`_: Require the TCG2 protocol if system has a TPM (issue `#65`_)
+- Pull `#117`_: Request-for-comments about moving away references to footnotes
+- Pull `#118`_: Request-for-comments about adding version annotations
 
 Raw notes
 ---------
@@ -28,21 +28,21 @@ Raw notes
   - A release makes sense, at least for the EFI variables file format
   - The sooner the better, but see each in-flight item and see if it is a must have
 
-- Upstreaming /chosen/efivarfile definition to dt-schema
+- Upstreaming ``/chosen/efivarfile`` definition to ``dt-schema``
 
   - If you have edk2, preferable to define a config table? edk2 mostly ACPI
   - U-Boot + Qemu even pass-through ACPI tables
-  - Discuss on the next call with Ilias' presentation to support
+  - Discuss on the next call with *Ilias*' presentation to support
   - Solution before release? Not
-  - Action Vincent -> Remove /chosen/efivarfile before release
+  - **Action** *Vincent* -> Remove ``/chosen/efivarfile`` before release
 
-- Pull #120: Clarify that ConnectController must be implemented (call of 15 Jan, issue #114)
+- Pull `#120`_: Clarify that ConnectController must be implemented (call of 15 Jan, issue `#114`_)
 
-  - Pull request is enough -> merge
+  - Pull request is enough -> **merge**
 
-- Pull #108: Require smbios
+- Pull `#108`_: Require smbios
 
-  - We could strongly recommend instead -> Action: Vincent respin
+  - We could strongly recommend instead -> **Action:** *Vincent* respin
 
     - if implemented, then ... those structures are required ("at least")
 
@@ -56,9 +56,9 @@ Raw notes
     - Which ones are actually used by the OS?
     - Add the missing ones to U-Boot (Types 19 & 32)
 
-  - Delay decision; ping *Peter*
+  - **Delay** decision; ping *Peter*
 
-- Pull #119: Require authenticated capsules
+- Pull `#119`_: Require authenticated capsules
 
   - Problem with A/B update; the empty capsules do not have FMP or authentication
 
@@ -71,12 +71,12 @@ Raw notes
       - The firmware shall accept only authenticated updates.
       - ...to the firmware (or similar)?
 
-    - Revisit with A/B update in mind, with *Jose*.
+    - **Revisit** with A/B update in mind, with *Jose*.
 
-- Pull #118: Request-for-comments about adding version annotations
+- Pull `#118`_: Request-for-comments about adding version annotations
 
   - Interesting to have the information
-  - How do we phrase those informations? Continue to work on it
+  - How do we phrase those informations? **Continue to work on it**
 
 - EBBR call and BST
 
@@ -97,3 +97,12 @@ Links
 - https://github.com/ARM-software/ebbr/pull/121
 - https://github.com/ARM-software/ebbr/commit/2a60aad30c8490cb077153144245da85462fbd28
 - https://www.dmtf.org/sites/default/files/standards/documents/DSP0134_3.7.0.pdf
+
+.. _#65: https://github.com/ARM-software/ebbr/issues/65
+.. _#108: https://github.com/ARM-software/ebbr/pull/108
+.. _#114: https://github.com/ARM-software/ebbr/issues/114
+.. _#117: https://github.com/ARM-software/ebbr/pull/117
+.. _#118: https://github.com/ARM-software/ebbr/pull/118
+.. _#119: https://github.com/ARM-software/ebbr/pull/119
+.. _#120: https://github.com/ARM-software/ebbr/pull/120
+.. _#121: https://github.com/ARM-software/ebbr/pull/121
