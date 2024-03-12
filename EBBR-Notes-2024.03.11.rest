@@ -19,12 +19,23 @@ Agenda
 - Pull `#117`_: Request-for-comments about moving away references to footnotes
 - Pull `#118`_: Request-for-comments about adding version annotations
 
+Notes
+-----
+
+- Agreement that an EBBR release makes sense; sort out what is in and what is out
+- Remove wording about ``/chosen/efivarfile`` for now
+- Agreement to merge pull `#120`_: Clarify that ConnectController must be implemented
+- Respin pull `#108`_: Require smbios, and discuss further
+- Revisit pull `#119`_: Require authenticated capsules, with A/B update in mind
+- Interest for pull `#118`_: Request-for-comments about adding version annotations, continue in that direction
+- Reminder: EBBR call will be on BST starting 31 March
+
 Raw notes
 ---------
 
 - Next EBBR release schedule
 
-  - Changes captured in commit 2a60aad30c84
+  - Changes captured in `commit 2a60aad30c84`_
   - A release makes sense, at least for the EFI variables file format
   - The sooner the better, but see each in-flight item and see if it is a must have
 
@@ -106,3 +117,4 @@ Links
 .. _#119: https://github.com/ARM-software/ebbr/pull/119
 .. _#120: https://github.com/ARM-software/ebbr/pull/120
 .. _#121: https://github.com/ARM-software/ebbr/pull/121
+.. _commit 2a60aad30c84: https://github.com/ARM-software/ebbr/commit/2a60aad30c8490cb077153144245da85462fbd28
