@@ -16,12 +16,14 @@ Upcoming Meetings
 
 - Pull `#121`_: Require the TCG2 protocol if system has a TPM (issue `#65`_)
 - Pull `#117`_: Request-for-comments about moving away references to footnotes
+- Pull `#123`_: Provision conformance profile guid
 - Other?
 
 *Note: this call will still be at 15h UTC/GMT.*
 
 .. _#117: https://github.com/ARM-software/ebbr/pull/117
 .. _#121: https://github.com/ARM-software/ebbr/pull/121
+.. _#123: https://github.com/ARM-software/ebbr/pull/123
 
 8 April 2024
 ^^^^^^^^^^^^
