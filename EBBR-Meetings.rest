@@ -19,11 +19,14 @@ Upcoming Meetings
 - Pull `#123`_: Provision conformance profile guid
 - Other?
 
+(`Pad`_.)
+
 *Note: this call will still be at 15h UTC/GMT.*
 
 .. _#117: https://github.com/ARM-software/ebbr/pull/117
 .. _#121: https://github.com/ARM-software/ebbr/pull/121
 .. _#123: https://github.com/ARM-software/ebbr/pull/123
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-mar-25-a6sw
 
 8 April 2024
 ^^^^^^^^^^^^
