@@ -23,6 +23,7 @@ Upcoming Meetings
 
 *Note: this call will still be at 15h UTC/GMT.*
 
+.. _#65: https://github.com/ARM-software/ebbr/issues/65
 .. _#117: https://github.com/ARM-software/ebbr/pull/117
 .. _#121: https://github.com/ARM-software/ebbr/pull/121
 .. _#123: https://github.com/ARM-software/ebbr/pull/123
