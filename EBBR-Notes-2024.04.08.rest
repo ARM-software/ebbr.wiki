@@ -19,6 +19,7 @@ Notes
 - Agreement to merge `#123`_ after the version 2.2 change mentioned in the comments has been done.
 - Agreement to merge `#121`_.
 - Agreement that an EBBR release 2.2 can be prepared for review after the aforementioned actions have been adressed.
+- Discussions around a U-Boot regression in the UEFI boot manager.
 
 Raw notes
 ---------
