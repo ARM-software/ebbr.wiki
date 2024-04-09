@@ -1,0 +1,77 @@
+Attendees
+---------
+
+- *Heinrich Schuchardt* (Canonical)
+- *Etienne Carrière* (STMicroelectronics)
+- *Vincent Stehlé* (Arm)
+
+Agenda
+------
+
+- Pull `#121`_: Require the TCG2 protocol if system has a TPM (issue `#65`_)
+- Pull `#117`_: Request-for-comments about moving away references to footnotes
+- Pull `#123`_: Provision conformance profile guid
+
+Notes
+-----
+
+- No general agreement that the footnotes proposed in `#117`_ actually help; dropped.
+- Agreement to merge `#123`_ after the version 2.2 change mentioned in the comments has been done.
+- Agreement to merge `#121`_.
+- Agreement that an EBBR release 2.2 can be prepared for review after the aforementioned actions have been adressed.
+
+Raw notes
+---------
+
+- Pull `#117`_: Request-for-comments about moving away references to footnotes
+
+  - -> drop it
+
+- Pull `#123`_: Provision conformance profile guid
+
+  - **Action**: *Vincent* to ``s/TBD/2.2/``, then merge.
+
+- Pull `#121`_: Require the TCG2 protocol if system has a TPM (issue `#65`_)
+
+  - "if TPM then -> must implement TCG2"
+  - Agreed; **action** *Vincent* -> merge
+
+- EBBR release
+
+  - `#119`_ needs to be refined -> it is out of next release
+  - `#118`_ is nice to have; does not block next release
+  - `#108`_ discussion in SysArchAc not settled; wait a bit -> is out of next release
+  - `#106`_ is nice to have; does not block next release
+  - -> address actions then release
+
+- Last U-Boot release; boot manager regression
+
+  - Are we testing ``Boot#### / BootNext`` / etc. in SCT/ACS?
+  - Solution close; needs to "ripple down" into efi var lib and the distros
+  - In SCT: ``uefi-sct/SctPkg/TestCase/UEFI/EFI/Generic/EfiCompliant/BlackBoxTest/EfiCompliantBBTestRequired_uefi.c``
+  - We might be missing some coverage in SCT...
+  - We need a test inside U-Boot
+
+    - UEFI selftest is maybe not suitable due to the reset, though.
+    - A python test might be better. Use one UEFI binary, with a boot option passing a string, printed by the binary. "bootefi helloworld" could do? There is also a separate helloworld UEFI binary -> create a disk image with it. Could rename to ``hello1, hello2`` and ``hello3`` and we could test the devicepath, too.
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/pull/121
+- https://github.com/ARM-software/ebbr/pull/117
+- https://github.com/ARM-software/ebbr/pull/123
+- https://github.com/ARM-software/ebbr/issues/65
+- https://github.com/ARM-software/ebbr/pull/119
+- https://github.com/ARM-software/ebbr/pull/118
+- https://github.com/ARM-software/ebbr/pull/108
+- https://github.com/ARM-software/ebbr/pull/106
+
+.. _#65: https://github.com/ARM-software/ebbr/issues/65
+.. _#106: https://github.com/ARM-software/ebbr/issues/106
+.. _#108: https://github.com/ARM-software/ebbr/issues/108
+.. _#117: https://github.com/ARM-software/ebbr/pull/117
+.. _#118: https://github.com/ARM-software/ebbr/issues/118
+.. _#119: https://github.com/ARM-software/ebbr/issues/119
+.. _#121: https://github.com/ARM-software/ebbr/pull/121
+.. _#123: https://github.com/ARM-software/ebbr/pull/123
