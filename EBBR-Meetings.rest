@@ -14,18 +14,20 @@ Upcoming Meetings
 22 April 2024
 ^^^^^^^^^^^^^
 
-- Decide if `v2.2.0-pre1`_ is ok for release.
+- First round of feedbacks on `v2.2.0-pre1`_.
+- More?
 
 *Warning: this call will be at 15h BST (14h UTC).*
-
-.. _v2.2.0-pre1: https://github.com/ARM-software/ebbr/releases/tag/v2.2.0-pre1
 
 6 May 2024
 ^^^^^^^^^^
 
-(No agenda yet.)
+- Decide if `v2.2.0-pre1`_ is ok for release.
+- More?
 
 This call will be at 15h BST (14h UTC).
+
+.. _v2.2.0-pre1: https://github.com/ARM-software/ebbr/releases/tag/v2.2.0-pre1
 
 20 May 2024
 ^^^^^^^^^^^
