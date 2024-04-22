@@ -11,18 +11,6 @@ Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 Upcoming Meetings
 -----------------
 
-22 April 2024
-^^^^^^^^^^^^^
-
-- First round of feedbacks on `v2.2.0-pre1`_.
-- More?
-
-(`Pad`_.)
-
-*Warning: this call will be at 15h BST (14h UTC).*
-
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-apr-22-a7bj
-
 6 May 2024
 ^^^^^^^^^^
 
