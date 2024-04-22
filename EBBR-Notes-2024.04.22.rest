@@ -1,0 +1,34 @@
+Attendees
+---------
+
+- *Ilias Apalodimas* (Linaro)
+- *Vincent Stehlé* (Arm)
+
+Agenda
+------
+
+- First round of feedbacks on v2.2.0-pre1.
+
+Notes
+-----
+
+- No blocker for v2.2.0 so far; will release on next call of May 6 if everybody agrees.
+
+Raw notes
+---------
+
+- First round of feedbacks on v2.2.0-pre1.
+
+  - A couple of pull requests submitted by Heinrich (`#124`_ & `#125`_).
+  - No blocker for release so far.
+  - If everybody agrees it should become v2.2.0 by May 6.
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/releases/tag/v2.2.0-pre1
+- https://github.com/ARM-software/ebbr/pull/124
+- https://github.com/ARM-software/ebbr/pull/125
+
+.. _#124: https://github.com/ARM-software/ebbr/pull/124
+.. _#125: https://github.com/ARM-software/ebbr/pull/125
