@@ -15,11 +15,13 @@ Upcoming Meetings
 ^^^^^^^^^^
 
 - Decide if `v2.2.0-pre1`_ is ok for release.
+- `OS provided DT proposal`_ (*Jon*)
 - More?
 
 This call will be at 15h BST (14h UTC).
 
 .. _v2.2.0-pre1: https://github.com/ARM-software/ebbr/releases/tag/v2.2.0-pre1
+.. _OS provided DT proposal: https://lists.linaro.org/archives/list/boot-architecture@lists.linaro.org/thread/DZCZSOCRH5BN7YOXEL2OQKSDIY7DCW2M/
 
 20 May 2024
 ^^^^^^^^^^^
