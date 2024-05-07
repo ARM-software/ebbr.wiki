@@ -25,7 +25,10 @@ Agenda
 Notes
 -----
 
-- TBD
+- Delay decision to release v2.2.0.
+- OS provided DT proposal presented by *Jon*.
+
+  - Continue the investigations on DTB sining/measurement and leveraging the load_file2 protocol.
 
 Raw notes
 ---------
