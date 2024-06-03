@@ -36,8 +36,8 @@ Raw notes
 
   - Do we want the SMBIOS pull request in?
 
-    - Being discussed in Arm SystemArchAc; avoid being incompatible with what will come out.
-    - Also, Arm BBR has requirements for SystemReady SR/ES systems.
+    - Being discussed in Arm `SystemArchAC`_; avoid being incompatible with what will come out.
+    - Also, Arm `BBR`_ has requirements for SystemReady SR/ES systems.
     - In U-Boot, *Ilias* has worked on meaningful minimal informations in SMBIOS coming from Devicetree. This needs to be re-designed properly.
     - *Michal* has `done experiments`_ filling SMBIOS informations.
 
@@ -66,6 +66,10 @@ Links
 - https://source.denx.de/u-boot/u-boot/-/commit/00da8d65a3baea8c3745367bea99b1d76f8f129c/
 - https://lore.kernel.org/u-boot/cover.1714138688.git.michal.simek@amd.com/
 - https://github.com/rhboot/efivar
+- https://developer.arm.com/documentation/den0044/latest
+- https://arm.causewaynow.com/wg/systemarchac/workgroup
 
 .. _has support: https://source.denx.de/u-boot/u-boot/-/commit/00da8d65a3baea8c3745367bea99b1d76f8f129c/
 .. _done experiments: https://lore.kernel.org/u-boot/cover.1714138688.git.michal.simek@amd.com/
+.. _BBR: https://developer.arm.com/documentation/den0044/latest
+.. _SystemArchAC: https://arm.causewaynow.com/wg/systemarchac/workgroup
