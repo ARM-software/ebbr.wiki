@@ -19,7 +19,9 @@ Upcoming Meetings
 1st July 2024
 ^^^^^^^^^^^^^
 
-(No agenda yet.)
+- Pull request `#108`_: Recommend smbios
+
+.. _#108: https://github.com/ARM-software/ebbr/pull/108
 
 15 July 2024
 ^^^^^^^^^^^^
