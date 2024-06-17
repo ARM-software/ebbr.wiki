@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is obsolete and kept for convenience.
+
 This page documents how to enable the SystemReady IR requirements on a U-Boot based system.
 
 This guide assumes the platform is already running a recent version of TF-A and U-Boot.
