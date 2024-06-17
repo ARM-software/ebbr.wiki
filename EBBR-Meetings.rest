@@ -25,9 +25,11 @@ Upcoming Meetings
 
 - Pull request `#108`_: Recommend smbios
 - Pull request `#119`_: Require authenticated FMP firmware updates
+- Pull request `#129`_: Deprecate spin tables
 
 .. _#108: https://github.com/ARM-software/ebbr/pull/108
 .. _#119: https://github.com/ARM-software/ebbr/pull/119
+.. _#129: https://github.com/ARM-software/ebbr/pull/129
 
 15 July 2024
 ^^^^^^^^^^^^
