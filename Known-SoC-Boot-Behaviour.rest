@@ -1,3 +1,6 @@
+.. note::
+   This page is obsolete and kept for convenience.
+
 Embedded SoC Boot from eMMC/SD behaviour rollup
 ===============================================
 
