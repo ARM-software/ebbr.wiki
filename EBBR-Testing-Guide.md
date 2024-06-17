@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is obsolete and kept for convenience.
+
 This document is a guide for testing EBBR compliance.
 
 # Prerequisites
