@@ -17,7 +17,13 @@ Agenda
 Notes
 -----
 
-- Discussions around the pull requests: no interest for pull `#108`_ as it is.
+- Discussions around the pull requests
+
+  - No interest for pull `#108`_ as it is, pull `#119`_ wording looks fine, pull `#129`_ seems acceptable.
+
+- Other impromptu discussions
+
+  - UEFI Variables in RAM, GUID in Capsule (and GPT)
 
 Raw notes
 ---------
