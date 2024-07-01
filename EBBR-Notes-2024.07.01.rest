@@ -1,0 +1,52 @@
+Attendees
+---------
+
+- *Heinrich Schuchardt* (Canonical)
+- *Etienne Carrière* (STMicroelectronics)
+- *Andrea Della Porta* (SUSE)
+- *Vincent Stehlé* (Arm)
+
+Agenda
+------
+
+- Pull requests:
+
+  - `#119`_: Require authenticated FMP firmware updates
+  - `#129`_: Deprecate spin tables
+
+Notes
+-----
+
+- `#119`_: approved (with modification)
+- `#129`_: approved
+
+Raw notes
+---------
+
+- `#119`_: Require authenticated FMP firmware updates
+
+  - *Heinrich* reviewed; unrelated change for the typo should go into a separate commit
+  - -> (with this modification) approved
+
+- `#129`_: Deprecate spin tables
+
+  - *Peter* reviewed. *Etienne*: ST never used spin tables.
+  - *Heinrich*: traces of spin tables in U-Boot, maybe not even used?
+  - -> approved
+
+- MBR; probably harder to deprecate...
+
+  - **Action**: list all the items we could/want to deprecate and discuss next time
+
+- Could we move the call 1/2 hour earlier?
+
+  - Seems possible; **Action**: ask *Ilias* + mail and confirm
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/pull/119
+- https://github.com/ARM-software/ebbr/pull/129
+
+.. _#119: https://github.com/ARM-software/ebbr/pull/119
+.. _#129: https://github.com/ARM-software/ebbr/pull/129
