@@ -11,25 +11,17 @@ Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 Upcoming Meetings
 -----------------
 
-17 June 2024
-^^^^^^^^^^^^
-
-(No agenda yet.)
-
-`Pad`_.
-
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-june-17-a8cv
-
 1st July 2024
 ^^^^^^^^^^^^^
 
-- Pull request `#108`_: Recommend smbios
 - Pull request `#119`_: Require authenticated FMP firmware updates
 - Pull request `#129`_: Deprecate spin tables
 
-.. _#108: https://github.com/ARM-software/ebbr/pull/108
+(`Pad`_.)
+
 .. _#119: https://github.com/ARM-software/ebbr/pull/119
 .. _#129: https://github.com/ARM-software/ebbr/pull/129
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-jul-1-a8m7
 
 15 July 2024
 ^^^^^^^^^^^^
