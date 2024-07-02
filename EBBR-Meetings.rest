@@ -5,6 +5,7 @@ The weekly EBBR meeting is open for anyone to join. Notes from each meeting are 
 
 Date/Time
 ---------
+
 Biweekly on Mondays at 15:00 UTC/BST, 7:00 PST/PDT, 23:00 CST
 (following UTC/BST daylight savings time shifts)
 
@@ -15,6 +16,12 @@ Upcoming Meetings
 ^^^^^^^^^^^^
 
 (No agenda yet.)
+
+**Note**: there is a request to move the EBBR call to 1/2h earlier.
+Please add your availability in this `poll`_.
+If possible we will move the call.
+
+.. _poll: https://framadate.org/FWI2Ff4Tmyz9yOfR                                                                                                                                                                                                                               
 
 29 July 2024
 ^^^^^^^^^^^^
