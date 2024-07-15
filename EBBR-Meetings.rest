@@ -9,13 +9,17 @@ Date/Time
 Biweekly on Mondays at 14:30 UTC/BST, 6:30 PST/PDT, 22:30 CST
 (following UTC/BST daylight savings time shifts)
 
+We have a `poll`_ on-going to see if we can find a better schedule for the call, starting next September.
+
+.. _poll: https://framadate.org/6jm8P3jHqAzmv8Xo
+
 Upcoming Meetings
 -----------------
 
 15 July 2024
 ^^^^^^^^^^^^
 
-(No agenda yet.)
+(Adjourned.)
 
 29 July 2024
 ^^^^^^^^^^^^
@@ -28,6 +32,16 @@ Upcoming Meetings
 (Skipped.)
 
 26 Aug 2024
+^^^^^^^^^^^
+
+(No agenda yet.)
+
+9 Sep 2024
+^^^^^^^^^^
+
+(No agenda yet.)
+
+23 Sep 2024
 ^^^^^^^^^^^
 
 (No agenda yet.)
