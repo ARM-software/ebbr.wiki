@@ -19,9 +19,13 @@ Upcoming Meetings
 26 Aug 2024
 ^^^^^^^^^^^
 
-- Pull request `#131`_: Update UEFI version to 2.10 A
+- Pull requests:
+
+  - `#131`_: Update UEFI version to 2.10 A
+  - `#132`_: Boot Manager requirements
 
 .. _#131: https://github.com/ARM-software/ebbr/pull/131
+.. _#132: https://github.com/ARM-software/ebbr/pull/132
 
 9 Sep 2024
 ^^^^^^^^^^
