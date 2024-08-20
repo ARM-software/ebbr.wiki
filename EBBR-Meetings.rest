@@ -16,25 +16,12 @@ We have a `poll`_ on-going to see if we can find a better schedule for the call,
 Upcoming Meetings
 -----------------
 
-15 July 2024
-^^^^^^^^^^^^
-
-(Adjourned.)
-
-29 July 2024
-^^^^^^^^^^^^
-
-(Skipped.)
-
-12 Aug 2024
-^^^^^^^^^^^
-
-(Skipped.)
-
 26 Aug 2024
 ^^^^^^^^^^^
 
-(No agenda yet.)
+- Pull request `#131`_: Update UEFI version to 2.10 A
+
+.. _#131: https://github.com/ARM-software/ebbr/pull/131
 
 9 Sep 2024
 ^^^^^^^^^^
