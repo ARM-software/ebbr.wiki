@@ -94,9 +94,9 @@ Raw notes
   - After the patch, `uefivar` package will support it when U-Boot is configured correctly
   - Every time userspace writes to the UEFI variables, variables will be stored to a file transparently
 
-- OSFC next week
+- `OSFC`_ next week
 
-- U-Boot patches flying on dynamic GUIDs v5
+- U-Boot `patches`_ flying on dynamic GUIDs v5
 
   - Keep hardcoded GUID option for now, remove in the future?
 
@@ -115,3 +115,5 @@ Links
 .. _#131: https://github.com/ARM-software/ebbr/pull/131
 .. _#132: https://github.com/ARM-software/ebbr/pull/132
 .. _poll: https://framadate.org/6jm8P3jHqAzmv8Xo
+.. _OSFC: https://www.osfc.io
+.. _patches: https://lists.denx.de/pipermail/u-boot/2024-August/561680.html
