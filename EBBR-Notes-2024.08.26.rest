@@ -27,6 +27,18 @@ Agenda
 Notes
 -----
 
+- UEFI 2.11 draft adding Chinese SM2, SM3 crypto algorithms
+
+  - We need to clarify if this impacts capsule authentication.
+  - In all cases, keep in mind for when adding Secure Boot requirements into EBBR.
+
+- Pull request `#131`_ "Update UEFI version to 2.10 A" approved.
+- Pull request `#132`_ "Boot Manager requirements" needs some respin.
+
+  - Also, require more "discovery" variables in EBBR.
+
+- Updates from *Ilias* on ``pmem`` node, ``uefivar`` storing variables to a file, and dynamic GUIDs v5 in U-Boot.
+
 Raw notes
 ---------
 
