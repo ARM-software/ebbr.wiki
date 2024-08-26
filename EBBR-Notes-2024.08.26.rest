@@ -33,10 +33,10 @@ Raw notes
 - UEFI 2.11 draft adding Chinese SM2, SM3 crypto algorithms
 
   - Firmware shipping in China; would it have other algos as well?
-  - Current U-Boot not implementing SM algos; would not be able to check user's PK/KEK signed with those algos.
+  - Current U-Boot not implementing SM algos; would not be able to check user's ``PK/KEK`` signed with those algos.
   - EBBR not requiring Secure Boot right now, not requiring algos (except for capsule authentication).
 
-    - Add that if we support Secure Boot, then some CryptoIndications* must be implemented?
+    - Add that if we support Secure Boot, then some ``CryptoIndications*`` must be implemented?
 
       - And also maybe capsule authentication
 
@@ -52,22 +52,22 @@ Raw notes
   - `#132`_: Boot Manager requirements
 
     - (see issue `#130`_)
-    - Problem with `BootOptionsSupport` and proposed wording
-    - Ideally, discovery variables such as `BootOptionSupport` should be required
+    - Problem with ``BootOptionsSupport`` and proposed wording
+    - Ideally, discovery variables such as ``BootOptionSupport`` should be required
 
       - Could be a separate pull request
 
     - *Ilias*: needed for capsule update on-disk, too.
-    - Note: U-Boot _can_ do the menu
+    - Note: U-Boot can do the menu
     - Why not have an EBBR config fragment in U-Boot?
 
       - Arm IR docs try to capture that, too, only a bit outdated
 
     - **Action: respin pull**
 
-- Update on `pmem` node (*Ilias*)
+- Update on ``pmem`` node (*Ilias*)
 
-  - Problem with some installers and `pmem` node
+  - Problem with some installers and ``pmem`` node
 
     - Problem with finding the iso on medium
     - Fedora, Ubuntu, Rocky & Debian do not work
@@ -75,7 +75,7 @@ Raw notes
 
   - Potential kernel bug revealed
 
-    - Reserve the `pmem` memory area as a workaround?
+    - Reserve the ``pmem`` memory area as a workaround?
 
       - Only sometimes
 
@@ -86,12 +86,12 @@ Raw notes
 
     - Problems with some v7 systems, when poking a hole in the memory map
 
-  - U-Boot patch to remove the `pmem` area from the UEFI memory map
+  - U-Boot patch to remove the ``pmem`` area from the UEFI memory map
 
-- `SetVariable()` at runtime (*Ilias*)
+- ``SetVariable()`` at runtime (*Ilias*)
 
-  - `Patch`_ to `uefivar` is the last missing piece for the case where storing UEFI variables in a file
-  - After the patch, `uefivar` package will support it when U-Boot is configured correctly
+  - `Patch`_ to ``uefivar`` is the last missing piece for the case where storing UEFI variables in a file
+  - After the patch, ``uefivar`` package will support it when U-Boot is configured correctly
   - Every time userspace writes to the UEFI variables, variables will be stored to a file transparently
 
 - `OSFC`_ next week
