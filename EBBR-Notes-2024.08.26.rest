@@ -90,7 +90,7 @@ Raw notes
 
 - `SetVariable()` at runtime (*Ilias*)
 
-  - Patch to `uefivar` is the last missing piece for the case where storing UEFI variables in a file
+  - `Patch`_ to `uefivar` is the last missing piece for the case where storing UEFI variables in a file
   - After the patch, `uefivar` package will support it when U-Boot is configured correctly
   - Every time userspace writes to the UEFI variables, variables will be stored to a file transparently
 
@@ -110,6 +110,8 @@ Links
 - https://uefi.org/specs/UEFI/2.10_A/
 - https://members.uefi.org/wg/uswg/document/1484
 - https://github.com/rhboot/efivar/pull/267
+- https://www.osfc.io
+- https://lists.denx.de/pipermail/u-boot/2024-August/561680.html
 
 .. _#130: https://github.com/ARM-software/ebbr/issues/130
 .. _#131: https://github.com/ARM-software/ebbr/pull/131
@@ -117,3 +119,4 @@ Links
 .. _poll: https://framadate.org/6jm8P3jHqAzmv8Xo
 .. _OSFC: https://www.osfc.io
 .. _patches: https://lists.denx.de/pipermail/u-boot/2024-August/561680.html
+.. _Patch: https://github.com/rhboot/efivar/pull/267
