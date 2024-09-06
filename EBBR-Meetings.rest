@@ -16,24 +16,14 @@ We have a `poll`_ on-going to see if we can find a better schedule for the call,
 Upcoming Meetings
 -----------------
 
-26 Aug 2024
-^^^^^^^^^^^
-
-- Pull requests:
-
-  - `#131`_: Update UEFI version to 2.10 A
-  - `#132`_: Boot Manager requirements
-
-(`Pad`_.)
-
-.. _#131: https://github.com/ARM-software/ebbr/pull/131
-.. _#132: https://github.com/ARM-software/ebbr/pull/132
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-aug-26-a9nj
-
 9 Sep 2024
 ^^^^^^^^^^
 
-(No agenda yet.)
+- Pull requests:
+
+  - `#132`_: Boot Manager requirements
+
+.. _#132: https://github.com/ARM-software/ebbr/pull/132
 
 23 Sep 2024
 ^^^^^^^^^^^
