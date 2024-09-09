@@ -30,12 +30,12 @@ Raw notes
 
   - Current UEFI spec 2.10 A: SHA-256 for PKCS#7 (and we do not require at this point).
   - Upcoming UEFI spec 2.11 says SHA-256 can be replaced by the Chinese algos.
-  - Today EBBR does not modify 2.6.5 requirements (Cryptographic Algorithm Requirement). Can we leave that as it is?
+  - Today EBBR does not modify `§ 2.6.5`_ requirements (Cryptographic Algorithm Requirement). Can we leave that as it is?
 
-    - -> We should clarify where we stand w.r.t. 2.6.5
-    - -> Ask if 2.6.5 should/will refer to the Chinese algos. in upcoming UEFI spec 2.11.
+    - -> We should clarify where we stand w.r.t. `§ 2.6.5`_
+    - -> Ask if `§ 2.6.5`_ should/will refer to the Chinese algos. in upcoming UEFI spec 2.11.
 
-  - Upcoming UEFI spec 2.11 does not change 2.6.5; strange?
+  - Upcoming UEFI spec 2.11 does not change `§ 2.6.5`_; strange?
 
 - While at it -> move the extensions out of source so that we do not grep the index by mistake when looking for terms.
 
@@ -43,5 +43,7 @@ Links
 -----
 
 - https://github.com/ARM-software/ebbr/pull/132
+- https://uefi.org/specs/UEFI/2.10_A/02_Overview.html#cryptographic-algorithm-requirement
 
 .. _#132: https://github.com/ARM-software/ebbr/pull/132
+.. _§ 2.6.5: https://uefi.org/specs/UEFI/2.10_A/02_Overview.html#cryptographic-algorithm-requirement
