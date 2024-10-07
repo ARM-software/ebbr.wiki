@@ -23,6 +23,7 @@ Raw notes
 
 - Discussion around Boot Manager (see `#132`_, "Boot Manager requirements").
 
+  - Attempt at a (simplified) `Boot Manager diagram`_.
   - Ilias: default only if no boot option. Does not make sense to run out of boot options and go to default.
 
     - -> Check that
@@ -72,15 +73,14 @@ Boot options examples
     file_path: /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b,0000000000000000)/VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b,6d00000000000000)/VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b,6d0000000b000000)/VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b,7d00000000000000)/USB(0x0,0x0)/USB(0x3,0x0)/USB(                                                                                                                                                                                                                                                                                   I
     data:
 
-
-
-
 Links
 -----
 
 - https://github.com/ARM-software/ebbr/pull/132
 - https://uefi.org/specs/UEFI/2.10_A/03_Boot_Manager.html
 - https://framadate.org/Wwf2GCiOsQywWfTg
+- https://github.com/user-attachments/assets/3be813e0-a369-41d7-8402-87c8d00a63b5
 
+.. _Boot Manager diagram: https://github.com/user-attachments/assets/3be813e0-a369-41d7-8402-87c8d00a63b5
 .. _#132: https://github.com/ARM-software/ebbr/pull/132
 .. _second poll: https://framadate.org/Wwf2GCiOsQywWfTg
