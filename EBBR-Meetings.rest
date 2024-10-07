@@ -16,15 +16,13 @@ We have a `second poll`_ on-going to see if we can find a better schedule for th
 Upcoming Meetings
 -----------------
 
-23 Sep 2024
-^^^^^^^^^^^
-
-(Adjourned.)
-
 7 Oct 2024
 ^^^^^^^^^^
 
-(No agenda yet.)
+- Discussion around Boot Manager (see `#132`_, "Boot Manager requirements").
+- Poll results and choosing a new schedule for the EBBR call (see `second poll`_)
+
+.. _#132: https://github.com/ARM-software/ebbr/pull/132
 
 21 Oct 2024
 ^^^^^^^^^^^
