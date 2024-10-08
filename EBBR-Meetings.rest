@@ -6,38 +6,30 @@ The weekly EBBR meeting is open for anyone to join. Notes from each meeting are 
 Date/Time
 ---------
 
-Biweekly on Mondays at 14:30 UTC/BST, 6:30 PST/PDT, 22:30 CST
+Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 (following UTC/BST daylight savings time shifts)
-
-We have a `second poll`_ on-going to see if we can find a better schedule for the call, starting next September.
-
-.. _second poll: https://framadate.org/Wwf2GCiOsQywWfTg
 
 Upcoming Meetings
 -----------------
 
-7 Oct 2024
-^^^^^^^^^^
-
-- Discussion around Boot Manager (see `#132`_, "Boot Manager requirements").
-- Poll results and choosing a new schedule for the EBBR call (see `second poll`_)
-
-(`Pad`_ for this call.)
-
-.. _#132: https://github.com/ARM-software/ebbr/pull/132
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-oct-7-aafj?lang=en
-
-21 Oct 2024
+23 Oct 2024
 ^^^^^^^^^^^
 
 (No agenda yet.)
 
-4 Nov 2024
+6 Nov 2024
 ^^^^^^^^^^
 
 (No agenda yet.)
 
-Beware: BST ends on Oct 27, therefore this call will take place at 14:30 UTC.
+Beware: BST ends on Oct 27, therefore this call will take place at 14:00 UTC.
+
+20 Nov 2024
+^^^^^^^^^^^
+
+(No agenda yet.)
+
+Beware: this call will take place at 14:00 UTC.
 
 Conference Details
 ------------------
