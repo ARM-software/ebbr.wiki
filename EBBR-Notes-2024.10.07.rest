@@ -13,6 +13,12 @@ Agenda
 - Discussion around Boot Manager (see `#132`_, "Boot Manager requirements").
 - Poll results and choosing a new schedule for the EBBR call (see `second poll`_)
 
+Notes
+-----
+
+- Poll results and choosing a new schedule for the EBBR call: move the call to Wednesday, 2pm UTC/BST.
+- Discussion around Boot Manager: went through the boot manager diagram and shared our respective understandings.
+
 Raw notes
 ---------
 
