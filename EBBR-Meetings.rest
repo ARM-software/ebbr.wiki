@@ -15,7 +15,11 @@ Upcoming Meetings
 23 Oct 2024
 ^^^^^^^^^^^
 
-(No agenda yet.)
+- Pull request `#132`_ Boot Manager requirements
+- Pull request `#134`_ Recommend psci node under firmware
+
+.. _#132: https://github.com/ARM-software/ebbr/pull/132
+.. _#134: https://github.com/ARM-software/ebbr/pull/134
 
 6 Nov 2024
 ^^^^^^^^^^
