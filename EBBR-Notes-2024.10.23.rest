@@ -55,9 +55,9 @@ Raw notes
   - (and let's fix SystemReady tools)
   - Code references
 
-    - For u-boot: u-boot/arch/arm/lib/psci-dt.c
-    - For OP-TEE: ``dt_add_psci_node()`` in core/arch/arm/kernel/boot.c
-    - Qemu: hw/arm/boot.c:472:    ``qemu_fdt_add_subnode(fdt, "/psci");``
+    - For u-boot: `u-boot/arch/arm/lib/psci-dt.c`_
+    - For OP-TEE: ``dt_add_psci_node()`` in `core/arch/arm/kernel/boot.c`_
+    - Qemu: `hw/arm/boot.c:472`_:    ``qemu_fdt_add_subnode(fdt, "/psci");``
     - U-Boot looks under root: ``rc = fdt_path_offset(fdt, "/psci");``
     - U-Boot is not looking for compatible string.
 
@@ -75,6 +75,12 @@ Links
 
 - https://github.com/ARM-software/ebbr/pull/132
 - https://github.com/ARM-software/ebbr/pull/134
+- https://source.denx.de/u-boot/u-boot/-/blob/master/arch/arm/lib/psci-dt.c?ref_type=heads
+- https://github.com/OP-TEE/optee_os/blob/master/core/arch/arm/kernel/boot.c
+- https://gitlab.com/qemu-project/qemu/-/blob/master/hw/arm/boot.c?ref_type=heads#L472
 
 .. _#132: https://github.com/ARM-software/ebbr/pull/132
 .. _#134: https://github.com/ARM-software/ebbr/pull/134
+.. _u-boot/arch/arm/lib/psci-dt.c: https://source.denx.de/u-boot/u-boot/-/blob/master/arch/arm/lib/psci-dt.c?ref_type=heads
+.. _core/arch/arm/kernel/boot.c: https://github.com/OP-TEE/optee_os/blob/master/core/arch/arm/kernel/boot.c
+.. _hw/arm/boot.c:472: https://gitlab.com/qemu-project/qemu/-/blob/master/hw/arm/boot.c?ref_type=heads#L472
