@@ -52,7 +52,7 @@ Raw notes
     - U-Boot accepts an existing ``/psci`` node anywhere
 
   - **-> Let's validate a bit more before adding the recommendation**
-  - (and let's fix SystemReady tools)
+  - (and let's fix `SystemReady tools`_)
   - Code references
 
     - For u-boot: `u-boot/arch/arm/lib/psci-dt.c`_
@@ -78,9 +78,11 @@ Links
 - https://source.denx.de/u-boot/u-boot/-/blob/master/arch/arm/lib/psci-dt.c?ref_type=heads
 - https://github.com/OP-TEE/optee_os/blob/master/core/arch/arm/kernel/boot.c
 - https://gitlab.com/qemu-project/qemu/-/blob/master/hw/arm/boot.c?ref_type=heads#L472
+- https://gitlab.arm.com/systemready/systemready-scripts
 
 .. _#132: https://github.com/ARM-software/ebbr/pull/132
 .. _#134: https://github.com/ARM-software/ebbr/pull/134
 .. _u-boot/arch/arm/lib/psci-dt.c: https://source.denx.de/u-boot/u-boot/-/blob/master/arch/arm/lib/psci-dt.c?ref_type=heads
 .. _core/arch/arm/kernel/boot.c: https://github.com/OP-TEE/optee_os/blob/master/core/arch/arm/kernel/boot.c
 .. _hw/arm/boot.c:472: https://gitlab.com/qemu-project/qemu/-/blob/master/hw/arm/boot.c?ref_type=heads#L472
+.. _SystemReady tools: https://gitlab.arm.com/systemready/systemready-scripts
