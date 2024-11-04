@@ -12,18 +12,6 @@ Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Upcoming Meetings
 -----------------
 
-23 Oct 2024
-^^^^^^^^^^^
-
-- Pull request `#132`_ Boot Manager requirements
-- Pull request `#134`_ Recommend psci node under firmware
-
-(`Pad`_.)
-
-.. _#132: https://github.com/ARM-software/ebbr/pull/132
-.. _#134: https://github.com/ARM-software/ebbr/pull/134
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-oct-23-aaq7?lang=en
-
 6 Nov 2024
 ^^^^^^^^^^
 
