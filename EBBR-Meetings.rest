@@ -21,6 +21,7 @@ Upcoming Meetings
 ^^^^^^^^^^
 
 - Pull request `#135`_: Prepare for v2.3.0
+- HTTP Boot (*Ilias*)
 - More?
 
 Beware: this call will take place at 14:00 UTC.
