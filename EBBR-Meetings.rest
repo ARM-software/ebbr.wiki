@@ -12,11 +12,6 @@ Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Upcoming Meetings
 -----------------
 
-20 Nov 2024
-^^^^^^^^^^^
-
-(Adjourned.)
-
 4 Dec 2024
 ^^^^^^^^^^
 
@@ -25,9 +20,12 @@ Upcoming Meetings
 - Changing ``SetVirtualAddressMap() + ConvertPointer()`` to optional and not recommended (*Ilias*)
 - More?
 
+(`Pad`_)
+
 Beware: this call will take place at 14:00 UTC.
 
 .. _#135: https://github.com/ARM-software/ebbr/pull/135
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-dec-4-abi8?lang=en
 
 18 Dec 2024
 ^^^^^^^^^^^
