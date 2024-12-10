@@ -20,7 +20,13 @@ Upcoming Meetings
 ^^^^^^^^^^^
 
 - Feedbacks on v2.3.0-pre1 and releasing v2.3.0.
+- Pull request `#136`_: Update UEFI version to 2.11
+
+  - Should we take it for v2.3.0?
+
 - More?
+
+.. _#136: https://github.com/ARM-software/ebbr/pull/136
 
 1 Jan 2025
 ^^^^^^^^^^
