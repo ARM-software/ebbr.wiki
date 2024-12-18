@@ -1,0 +1,47 @@
+Attendees
+---------
+
+- *Heinrich Schuchardt* (Canonical)
+- *Ricardo Salveti* (Foundries.io / Qualcomm)
+- *Jon Humphreys* (TI)
+- *Etienne Carrière* (STMicroelectronics)
+- *Vincent Stehlé* (Arm)
+
+Agenda
+------
+
+- Feedbacks on `v2.3.0-pre1`_ and releasing v2.3.0
+- Pull request `#136`_: Update UEFI version to 2.11
+
+  - Should we take it for v2.3.0?
+
+Notes
+-----
+
+- Moving to UEFI v2.11 (pull request `#136`_) and releasing EBBR v2.3.0 have been approved.
+
+Raw notes
+---------
+
+- UEFI 2.11 and EBBR v2.3.0
+
+  - Delta from UEFI 2.10 A to 2.11:
+
+    - *Heinrich*: as far as U-Boot is concerned, new memory types
+    - *Ricardo*: changes are `here`_
+    - UEFI new chinese cyphers, EBBR not concerned (now)
+
+  - **-> Moving to UEFI 2.11 and releasing v2.3.0 approved**
+
+- Thanks for all contributions to EBBR, merry Christmas and happy new year!
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/pull/136
+- https://uefi.org/specs/UEFI/2.11/Frontmatter/Revision_History.html
+- https://github.com/ARM-software/ebbr/releases/tag/v2.3.0-pre1
+
+.. _#136: https://github.com/ARM-software/ebbr/pull/136
+.. _here: https://uefi.org/specs/UEFI/2.11/Frontmatter/Revision_History.html
+.. _v2.3.0-pre1: https://github.com/ARM-software/ebbr/releases/tag/v2.3.0-pre1
