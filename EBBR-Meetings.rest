@@ -26,7 +26,10 @@ Upcoming Meetings
 
 - More?
 
+(`Pad`_.)
+
 .. _#136: https://github.com/ARM-software/ebbr/pull/136
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-dec-18-abrk?lang=en
 
 1 Jan 2025
 ^^^^^^^^^^
