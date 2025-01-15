@@ -23,6 +23,31 @@ Upcoming Meetings
 .. _#137: https://github.com/ARM-software/ebbr/pull/137
 .. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-jan-15-aca9?lang=en
 
+29 Jan 2025
+^^^^^^^^^^^
+
+(No agenda yet.)
+
+12 Feb 2025
+^^^^^^^^^^^
+
+(No agenda yet.)
+
+26 Feb 2025
+^^^^^^^^^^^
+
+(No agenda yet.)
+
+12 Mar 2025
+^^^^^^^^^^^
+
+(No agenda yet.)
+
+26 Mar 2025
+^^^^^^^^^^^
+
+(No agenda yet.)
+
 Conference Details
 ------------------
 Join Zoom Meeting
