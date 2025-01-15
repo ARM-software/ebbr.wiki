@@ -1,0 +1,65 @@
+Attendees
+---------
+
+- *Ilias Apalodimas* (Linaro)
+- *Jon Humphreys* (TI)
+- *Etienne Carrière* (STMicroelectronics)
+- *Heinrich Schuchardt* (Canonical)
+- *Ricardo Salveti* (Foundries.io/Qualcomm)
+- *Vincent Stehlé* (Arm)
+- *Joakim Bech* (Linaro)
+
+Agenda
+------
+
+- Pull request `#137`_: Require FMP and "on disk" ``OsIndicationsSupported`` bits when supported
+
+Notes
+-----
+
+TBD
+
+Raw notes
+---------
+
+- Pull request `#137`_: Require FMP and "on disk" ``OsIndicationsSupported`` bits when supported
+
+  - Default in U-Boot for ``OsIndications`` is "yes" when ``SetVariable()`` at runtime is supported
+  - *Ilias*: we are implicitly requiring the ``OsIndicationsSupported`` bits already
+  - **-> Rework into footnote or similar**
+  - Existing wording around FMP capsules not fully precise
+
+    - Proposal is not fully accurate either
+
+      - Notion of scatterlist not captured for example
+
+    - **-> Keep existing wording, define FMP in acronyms if really needed**
+
+- *Heinrich*: `UKI`_-fied kernels
+
+  - Issue on `MACCHIATObin`_ with upstream Devicetree, will not boot
+  - What is the experience with that?
+
+    - Was *Jon's* feedback that relying on a "good" Devicetree in the firmware was not his experience.
+    - *Ricardo*: forces vendor to provide up-to-date Devicetree, which at least boots. But we know that we also need to be able to boot with OS-provided Devicetree.
+
+  - UKI allows multiple Devicetrees bundled with the kernel, picks the right Devicetree at runtime, calls U-Boot fixup protocol.
+  - EDK2 from 5 years ago, Devicetree good enough.
+  - U-Boot copying Linux's Devicetree each cycle.
+  - UKI allows to sign Devicetree and initrd, too.
+  - UKI allows to pick a Devicetree even on ACPI without a Devicetree (e.g. Qcom devices).
+  - UKI does install its Devicetree as UEFI configuration table.
+  - *Ricardo*: other frameworks such as systemd do that, too.
+  - Linux Devicetree for Macchiatobin has already changed in the past in a non-backward-compatible way.
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/pull/137
+- https://github.com/systemd/systemd/pull/34158
+- https://uapi-group.org/specifications/specs/unified_kernel_image/
+- https://solidrun.atlassian.net/wiki/spaces/developer/pages/286655749/MACCHIATObin+Single+Double+Shot+Quick+Start+Guide
+
+.. _#137: https://github.com/ARM-software/ebbr/pull/137
+.. _UKI: https://uapi-group.org/specifications/specs/unified_kernel_image/
+.. _MACCHIATObin: https://solidrun.atlassian.net/wiki/spaces/developer/pages/286655749/MACCHIATObin+Single+Double+Shot+Quick+Start+Guide
