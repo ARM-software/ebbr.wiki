@@ -17,7 +17,8 @@ Agenda
 Notes
 -----
 
-TBD
+- Pull request `#137`_ was discussed; feedback that changes around the format language are not a definitive clarification and that adding requirements on the ``OsIndicationsSupported`` bits to set could be seen as duplicating the UEFI specification. This needs to be reworked.
+- *Heinrich* shared his experience with UKI-fied kernels, which lead to a discussion rich in technical details.
 
 Raw notes
 ---------
