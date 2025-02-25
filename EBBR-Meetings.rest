@@ -12,20 +12,13 @@ Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Upcoming Meetings
 -----------------
 
-29 Jan 2025
-^^^^^^^^^^^
-
-(Adjourned.)
-
-12 Feb 2025
-^^^^^^^^^^^
-
-(Skipped.)
-
 26 Feb 2025
 ^^^^^^^^^^^
 
-(No agenda yet.)
+* Pull request `#138`_: Require FF-A compatibility with v1.2
+* More?
+
+.. _#138: https://github.com/ARM-software/ebbr/pull/138
 
 12 Mar 2025
 ^^^^^^^^^^^
