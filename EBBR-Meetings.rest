@@ -15,17 +15,15 @@ Upcoming Meetings
 26 Feb 2025
 ^^^^^^^^^^^
 
-* Pull request `#138`_: Require FF-A compatibility with v1.2
-* More?
-(`Pad`_.)
-
-.. _#138: https://github.com/ARM-software/ebbr/pull/138
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-feb-26-ad28?lang=en
+(Adjourned.)
 
 12 Mar 2025
 ^^^^^^^^^^^
 
-(No agenda yet.)
+* Pull request `#138`_: Require FF-A compatibility with v1.2
+* More?
+
+.. _#138: https://github.com/ARM-software/ebbr/pull/138
 
 26 Mar 2025
 ^^^^^^^^^^^
