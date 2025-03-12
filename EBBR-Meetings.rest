@@ -19,8 +19,11 @@ Upcoming Meetings
 * Pull request `#139`_: Recommend GOP
 * More?
 
+(`Pad`_.)
+
 .. _#138: https://github.com/ARM-software/ebbr/pull/138
 .. _#139: https://github.com/ARM-software/ebbr/pull/139
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-mar-12-adbk?lang=en
 
 26 Mar 2025
 ^^^^^^^^^^^
