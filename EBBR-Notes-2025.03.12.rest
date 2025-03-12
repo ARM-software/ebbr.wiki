@@ -1,0 +1,71 @@
+Attendees
+---------
+
+- *Ilias Apalodimas* (Linaro)
+- *Heinrich Schuchardt* (Canonical)
+- *Etienne Carrière* (STMicroelectronics)
+- *Vincent Stehlé* (Arm)
+
+Agenda
+------
+
+- Pull request `#138`_: Require FF-A compatibility with v1.2
+- Pull request `#139`_: Recommend GOP
+- Pull request `#140`_: PSCI and SMCCC min versions requirements warning
+- Linaro Connect EBBR "birds of a feather" session
+
+Notes
+-----
+
+- TBD
+
+Raw notes
+---------
+
+- Pull request `#138`_: Require FF-A compatibility with v1.2
+
+  - Will *Abdelatif* update U-Boot FF-A to v1.2? No memory sharing, hardcoded regions.
+  - *Etienne*: URL link is wrong. Remove chapter? Refer to ``FFA_VERSION`` chapter instead.
+  - **-> approved** (with link fix + chapter change)
+
+- Pull request  `#139`_: Recommend GOP
+
+  - *Heinrich*: how about very small LCDs?
+  - Leave recommended -> remove warning.
+  - Turn around: if graphics with text, then GOP?
+  - Remove the future requirement warning.
+  - Mention ``EFI_EDID_OVERRIDE_PROTOCOL``, too.
+  - **-> approved** (with warning removed and added non-required protocol).
+
+- Pull request `#140`_: PSCI and SMCCC min versions requirements warning
+
+  - **-> approved**
+
+- Linaro Connect EBBR "birds of a feather" session
+
+  - All participations, suggestions and feedbacks welcome
+  - *Ilias*: demo? U-Boot HTTP boot on Qemu?
+  - *Heinrich*: U-Boot HTTP protocol?
+  - ``pmem``
+  - On a board?
+  - GRUB is slow in comparison
+  - LEDGE experiment with same EFI app on U-Boot and EDK II
+  - *Heinrich*: Execution protection topic
+
+    - *Ilias*: patches in-flight for U-Boot MMU
+    - Not colliding with UEFI spec
+    - ``SetVirtualAddressMap()`` in U-Boot is tricky
+    - Future: PE header indicating support for W^X
+    - U-Boot test binaries have that!
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/pull/138
+- https://github.com/ARM-software/ebbr/pull/139
+- https://github.com/ARM-software/ebbr/pull/140
+- https://uefi.org/specs/UEFI/2.9_A/12_Protocols_Console_Support.html#efi-edid-override-protocol
+
+.. _#138: https://github.com/ARM-software/ebbr/pull/138
+.. _#139: https://github.com/ARM-software/ebbr/pull/139
+.. _#140: https://github.com/ARM-software/ebbr/pull/140
