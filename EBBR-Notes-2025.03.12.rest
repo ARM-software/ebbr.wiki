@@ -17,7 +17,8 @@ Agenda
 Notes
 -----
 
-- TBD
+- All three pull requests were discussed and approved, one "as is" and the two remaining ones with changes to be done.
+- Some brainstorming followed on the upcoming Linaro Connect EBBR "birds of a feather" session.
 
 Raw notes
 ---------
