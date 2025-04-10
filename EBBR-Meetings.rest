@@ -3,6 +3,13 @@ The weekly EBBR meeting is open for anyone to join. Notes from each meeting are 
 
 .. _boot-architecture: https://lists.linaro.org/mailman3/lists/boot-architecture.lists.linaro.org/
 
+.. list-table::
+   :widths: 100
+
+   * - **People attending the Linaro Connect in Lisbon are welcome to join the** `EBBR "birds of a feather" session`_ **there!**
+
+.. _EBBR "birds of a feather" session: https://www.kitefor.events/events/linaro-connect-2025/submissions/331
+
 Date/Time
 ---------
 
