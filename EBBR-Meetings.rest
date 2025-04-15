@@ -22,7 +22,9 @@ Upcoming Meetings
 23 Apr 2025
 ^^^^^^^^^^^
 
-(No agenda yet.)
+- Pull `#141`_: All runtime services optional after ``ExitBootServices()``.
+
+.. _#141: https://github.com/ARM-software/ebbr/pull/141
 
 7 May 2025
 ^^^^^^^^^^
