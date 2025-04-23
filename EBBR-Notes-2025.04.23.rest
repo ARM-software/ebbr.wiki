@@ -8,10 +8,10 @@ Attendees
 Agenda
 ------
 
-- Pull #141: All runtime services optional after ExitBootServices()
-- Pull #142: Conditionally require SCMI 2.x, x >= 1 recommended
+- Pull `#141`_: All runtime services optional after ``ExitBootServices()``
+- Pull `#142`_: Conditionally require `SCMI`_ 2.x, x >= 1 recommended
 
-  - *Heinrich* has posted feedback on Base protocol version
+  - *Heinrich* has `posted feedback`_ on Base protocol version
 
 Notes
 -----
@@ -21,23 +21,23 @@ Notes
 Raw notes
 ---------
 
-- Pull #141: All runtime services optional after ExitBootServices()
+- Pull `#141`_: All runtime services optional after ``ExitBootServices()``
 
-  - Fear that other OSes need SetVirtualAddressMap() & ConvertPointer()
-  - Linux has efi=novamap
+  - Fear that other OSes need ``SetVirtualAddressMap() & ConvertPointer()``
+  - Linux has ``efi=novamap``
   - Concerns for automotive about runtime services harming realtime and/or safety
-  - Target of EBBR? Allow _all_ OSes to boot?
+  - Target of EBBR? Allow *all* OSes to boot?
   - We are stricter than UEFI 2.11 at this point
   - Do we pass SCT if we do not have those services?
   - Do we have enough to boot Windows today? Even with ACPI?
-  - Check if BSD would be happy without SVAM+CP
+  - Check if BSD would be happy without ``SetVirtualAddressMap() & ConvertPointer()``
 
-    - Pine64 A64 could boot BSD
+    - Pine64 A64 could boot BSD; see `list`_
     - Try on a mac :)
 
   - **-> investigate a bit more**
 
-- Pull #142: Conditionally require SCMI 2.x, x >= 1 recommended
+- Pull `#142`_: Conditionally require `SCMI`_ 2.x, x >= 1 recommended
 
   - Is it really desired to prevent 3.0?
   - Add a comment why it cannot be 3.x and must be 2.x
@@ -60,3 +60,9 @@ Links
 - https://github.com/ARM-software/ebbr/pull/142#pullrequestreview-2773131593
 - https://developer.arm.com/Architectures/System%20Control%20and%20Management%20Interface
 - https://www.openbsd.org/arm64.html
+
+.. _#141: https://github.com/ARM-software/ebbr/pull/141
+.. _#142: https://github.com/ARM-software/ebbr/pull/142
+.. _posted feedback: https://github.com/ARM-software/ebbr/pull/142#pullrequestreview-2773131593
+.. _SCMI: https://developer.arm.com/Architectures/System%20Control%20and%20Management%20Interface
+.. _list: https://www.openbsd.org/arm64.html
