@@ -24,7 +24,7 @@ Raw notes
 - Pull `#141`_: All runtime services optional after ``ExitBootServices()``
 
   - Fear that other OSes need ``SetVirtualAddressMap() & ConvertPointer()``
-  - Linux has ``efi=novamap``
+  - Linux `has`_ ``efi=novamap``
   - Concerns for automotive about runtime services harming realtime and/or safety
   - Target of EBBR? Allow *all* OSes to boot?
   - We are stricter than UEFI 2.11 at this point
@@ -50,7 +50,7 @@ Raw notes
   - Given the complexity, capturing a nice requirement is of help to system implementers
   - **-> polish a bit more**
 
-- Birds of a feather session at Connect
+- `Birds of a feather session`_ at Connect
 
 Links
 -----
@@ -60,9 +60,13 @@ Links
 - https://github.com/ARM-software/ebbr/pull/142#pullrequestreview-2773131593
 - https://developer.arm.com/Architectures/System%20Control%20and%20Management%20Interface
 - https://www.openbsd.org/arm64.html
+- https://www.kitefor.events/events/linaro-connect-2025/submissions/331
+- https://docs.kernel.org/admin-guide/kernel-parameters.html
 
 .. _#141: https://github.com/ARM-software/ebbr/pull/141
 .. _#142: https://github.com/ARM-software/ebbr/pull/142
 .. _posted feedback: https://github.com/ARM-software/ebbr/pull/142#pullrequestreview-2773131593
 .. _SCMI: https://developer.arm.com/Architectures/System%20Control%20and%20Management%20Interface
 .. _list: https://www.openbsd.org/arm64.html
+.. _Birds of a feather session: https://www.kitefor.events/events/linaro-connect-2025/submissions/331
+.. _has: https://docs.kernel.org/admin-guide/kernel-parameters.html
