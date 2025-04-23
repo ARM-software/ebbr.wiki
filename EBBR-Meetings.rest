@@ -16,8 +16,15 @@ Date/Time
 Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 (following UTC/BST daylight savings time shifts)
 
-Upcoming Meetings
------------------
+Recent & Upcoming Meetings
+--------------------------
+
+23 Apr 2025
+^^^^^^^^^^^
+
+- `Notes of 2025.04.23`_
+
+.. _Notes of 2025.04.23: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2025.04.23
 
 7 May 2025
 ^^^^^^^^^^
