@@ -25,8 +25,11 @@ Upcoming Meetings
 - Pull `#141`_: All runtime services optional after ``ExitBootServices()``.
 - Pull `#142`_: Conditionally require SCMI 2.x, x >= 1 recommended
 
+(`Pad`_.)
+
 .. _#141: https://github.com/ARM-software/ebbr/pull/141
 .. _#142: https://github.com/ARM-software/ebbr/pull/142
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-23-apr-ae3j?lang=en
 
 7 May 2025
 ^^^^^^^^^^
