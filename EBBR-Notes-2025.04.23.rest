@@ -16,7 +16,7 @@ Agenda
 Notes
 -----
 
-- TBD
+- The two pull requests were discussed; some more investigations are needed to progress on the runtime services, and for the SCMI one some more comments are needed for clarity.
 
 Raw notes
 ---------
