@@ -29,7 +29,9 @@ Recent & Upcoming Meetings
 7 May 2025
 ^^^^^^^^^^
 
-(No agenda yet.)
+- Pull request `#142`_: Conditionally require SCMI 2.x, x >= 1 recommended
+
+.. _#142: https://github.com/ARM-software/ebbr/pull/142
 
 21 May 2025
 ^^^^^^^^^^^
