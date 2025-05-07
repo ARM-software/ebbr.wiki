@@ -29,12 +29,9 @@ Recent & Upcoming Meetings
 7 May 2025
 ^^^^^^^^^^
 
-- Pull request `#142`_: Conditionally require SCMI 2.x, x >= 1 recommended
+- `Notes of 2025.05.07`_
 
-(`Pad`_.)
-
-.. _#142: https://github.com/ARM-software/ebbr/pull/142
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-may-7-aecv?lang=en
+.. _Notes of 2025.05.07: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2025.05.07
 
 21 May 2025
 ^^^^^^^^^^^
