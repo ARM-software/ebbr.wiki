@@ -12,15 +12,14 @@ Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Recent & Upcoming Meetings
 --------------------------
 
-4 June 2025
-^^^^^^^^^^^
-
-(Adjourned.)
-
 18 June 2025
 ^^^^^^^^^^^^
 
-(No agenda yet.)
+- Summary of the investigations for pull request `#141`_ ("All runtime services optional after ``ExitBootServices()``")
+
+  - Let's decide if we drop it completely.
+
+.. _#141: https://github.com/ARM-software/ebbr/pull/141
 
 2 July 2025
 ^^^^^^^^^^^
