@@ -19,6 +19,8 @@ Recent & Upcoming Meetings
 
   - Let's decide if we drop it completely.
 
+- Cleanup of old issues and pull requests
+
 .. _#141: https://github.com/ARM-software/ebbr/pull/141
 
 2 July 2025
