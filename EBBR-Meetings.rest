@@ -15,16 +15,9 @@ Recent & Upcoming Meetings
 18 June 2025
 ^^^^^^^^^^^^
 
-- Summary of the investigations for pull request `#141`_ ("All runtime services optional after ``ExitBootServices()``")
+- `Notes of 2025.06.18`_
 
-  - Let's decide if we drop it completely.
-
-- Cleanup of old issues and pull requests?
-
-(`Pad`_.)
-
-.. _#141: https://github.com/ARM-software/ebbr/pull/141
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-jun-18-af4v?lang=en
+.. _Notes of 2025.06.18: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2025.06.18
 
 2 July 2025
 ^^^^^^^^^^^
