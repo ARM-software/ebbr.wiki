@@ -16,51 +16,51 @@ Agenda
 Notes
 -----
 
-- TBD
+- A few issues and pull requests were revisited (including `#141`_), and, in some cases, closed.
 
 Raw notes
 ---------
 
 - Dropping pull request `#141`_ ("All runtime services optional after ``ExitBootServices()``")
 
-  - *Heinrich*: let's drop it
+  - *Heinrich*: **let's drop it**
 
 - Old issues scrub
 
   - ``EFI_DT_FIXUP_PROTOCOL`` `#68`_
 
-    - *Heinrich*: more implementations nowadays
+    - *Heinrich*: `more implementations`_ nowadays
     - Best place would be UEFI
-    - Let's close it.
+    - **Let's close it.**
 
   - Minimum sizes an OS can expect from the firmware `#77`_
 
     - Microsoft and/or BBSR: 128KiB storage, 64KiB variables
     - Those are U-Boot defaults now
-    - Relationship with UEFI Secure Boot and dbx
-    - Keep it some more
+    - Relationship with UEFI Secure Boot and ``dbx``
+    - **Keep it some more**
 
   - clarify location of firmware for removable storage `#113`_
 
     - "In both cases, the recommended boot sequence is to first search for firmware in a dedicated firmware partition, and second search for firmware in the ESP."
     - Makes sense only when firmware capable of doing both
-    - Drop the sentence? (fix the issue)
+    - Drop the sentence? (**fix the issue**)
 
-  - Keep formatting issues `#127`_ & `#128`_ for now
+  - **Keep** formatting issues `#127`_ & `#128`_ for now
   - Clarify section 4.2. Firmware Partition Filesystem `#133`_
 
     - *Grant*'s comment: "drop the shared storage option entirely"
-    - Close this issue
+    - **Close this issue**
 
 - Old pull requests scrub
 
   - Recommend usage of partition type GUIDs to find firmware `#106`_
 
-    - No consensus reached: let's close it
+    - No consensus reached: **let's close it**
 
   - Recommend psci node under firmware `#134`_
 
-    - not clear if this belongs to EBBR; let's drop it
+    - not clear if this belongs to EBBR; **let's drop it**
 
 Links
 -----
@@ -68,6 +68,7 @@ Links
 - https://github.com/ARM-software/ebbr/pull/141
 - https://github.com/U-Boot-EFI/EFI_DT_FIXUP_PROTOCOL/blob/master/references.rst
 
+.. _more implementations: https://github.com/U-Boot-EFI/EFI_DT_FIXUP_PROTOCOL/blob/master/references.rst
 .. _#68: https://github.com/ARM-software/ebbr/issues/68
 .. _#77: https://github.com/ARM-software/ebbr/issues/77
 .. _#113: https://github.com/ARM-software/ebbr/issues/113
