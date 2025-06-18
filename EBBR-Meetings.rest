@@ -19,9 +19,12 @@ Recent & Upcoming Meetings
 
   - Let's decide if we drop it completely.
 
-- Cleanup of old issues and pull requests
+- Cleanup of old issues and pull requests?
+
+(`Pad`_.)
 
 .. _#141: https://github.com/ARM-software/ebbr/pull/141
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-jun-18-af4v?lang=en
 
 2 July 2025
 ^^^^^^^^^^^
