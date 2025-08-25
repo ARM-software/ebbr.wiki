@@ -12,33 +12,6 @@ Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Recent & Upcoming Meetings
 --------------------------
 
-18 June 2025
-^^^^^^^^^^^^
-
-- `Notes of 2025.06.18`_
-
-.. _Notes of 2025.06.18: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2025.06.18
-
-2 July 2025
-^^^^^^^^^^^
-
-(Skipped.)
-
-16 July 2025
-^^^^^^^^^^^^
-
-(Skipped.)
-
-30 July 2025
-^^^^^^^^^^^^
-
-(Skipped.)
-
-13 August 2025
-^^^^^^^^^^^^^^
-
-(Skipped.)
-
 27 August 2025
 ^^^^^^^^^^^^^^
 
@@ -46,6 +19,26 @@ Recent & Upcoming Meetings
 
 10 September 2025
 ^^^^^^^^^^^^^^^^^
+
+(No agenda yet.)
+
+24 September 2025
+^^^^^^^^^^^^^^^^^
+
+(No agenda yet.)
+
+8 October 2025
+^^^^^^^^^^^^^^
+
+(No agenda yet.)
+
+22 October 2025
+^^^^^^^^^^^^^^^
+
+(No agenda yet.)
+
+5 November 2025
+^^^^^^^^^^^^^^^
 
 (No agenda yet.)
 
