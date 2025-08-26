@@ -15,7 +15,9 @@ Recent & Upcoming Meetings
 27 August 2025
 ^^^^^^^^^^^^^^
 
-(No agenda yet.)
+- First look at pull request `#144`_: PFDI requirements
+
+.. _#144: https://github.com/ARM-software/ebbr/pull/144
 
 10 September 2025
 ^^^^^^^^^^^^^^^^^
