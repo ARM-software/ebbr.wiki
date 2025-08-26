@@ -16,8 +16,10 @@ Recent & Upcoming Meetings
 ^^^^^^^^^^^^^^
 
 - First look at pull request `#144`_: PFDI requirements
+- Pull request `#145`_: Harmonize sections references titles
 
 .. _#144: https://github.com/ARM-software/ebbr/pull/144
+.. _#145: https://github.com/ARM-software/ebbr/pull/145
 
 10 September 2025
 ^^^^^^^^^^^^^^^^^
