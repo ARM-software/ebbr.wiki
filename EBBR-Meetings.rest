@@ -19,9 +19,12 @@ Recent & Upcoming Meetings
 - Pull request `#145`_: Harmonize sections references titles
 - Pull request `#146`_: Bump references
 
+(`Pad`_.)
+
 .. _#144: https://github.com/ARM-software/ebbr/pull/144
 .. _#145: https://github.com/ARM-software/ebbr/pull/145
 .. _#146: https://github.com/ARM-software/ebbr/pull/146
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-aug-27-agfi?lang=en
 
 10 September 2025
 ^^^^^^^^^^^^^^^^^
