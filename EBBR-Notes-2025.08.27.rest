@@ -14,7 +14,8 @@ Agenda
 Notes
 -----
 
-- TBD
+- Pull requests `#145`_ & `#146`_, which were already reviewed on github, have been pushed.
+- Some discussion on the PFDI pull request `#144`_; it seems we could be more specific around the version required.
 
 Raw notes
 ---------
