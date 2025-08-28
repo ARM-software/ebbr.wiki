@@ -15,16 +15,9 @@ Recent & Upcoming Meetings
 27 August 2025
 ^^^^^^^^^^^^^^
 
-- First look at pull request `#144`_: PFDI requirements
-- Pull request `#145`_: Harmonize sections references titles
-- Pull request `#146`_: Bump references
+- `Notes of 2025.08.27`_
 
-(`Pad`_.)
-
-.. _#144: https://github.com/ARM-software/ebbr/pull/144
-.. _#145: https://github.com/ARM-software/ebbr/pull/145
-.. _#146: https://github.com/ARM-software/ebbr/pull/146
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-aug-27-agfi?lang=en
+.. _Notes of 2025.08.27: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2025.08.27
 
 10 September 2025
 ^^^^^^^^^^^^^^^^^
