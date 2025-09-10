@@ -1,0 +1,85 @@
+Attendees
+---------
+
+- *Heinrich Schuchardt* (Canonical)
+- *Ilias Apalodimas* (Linaro)
+- *Vincent Stehlé* (Arm)
+
+Agenda
+------
+
+- Pull request `#144`_: PFDI requirements
+- Pull request `#147`_: chapter3: raise RISC-V SBI requirement
+
+Notes
+-----
+
+- TBD
+
+Raw notes
+---------
+
+- Pull request `#147`_: chapter3: raise RISC-V SBI requirement
+
+  - Reviewed by *Atish*
+  - **-> merge it!**
+
+- Pull request `#144`_: PFDI requirements
+
+  - Reviewed by *Heinrich, Bertrand and Ilias*
+  - **-> merge it!**
+
+- Ilias: "U-Boot request" to fix something
+
+  - Multiple ESPs confusing
+
+    - Removable media with ESP and variables saved in there, can disappear
+
+  - `Patch`_ on the ML at some point storing the EFI variables in a QSPI
+
+    - Not much worse than in a file
+
+  - Separate format from storage
+
+    - Introduce a SPI backend?
+
+      - ``efi_set_variable_int()``
+
+        - ``efi_var_to_xxx()``
+
+          - ``backend()``
+
+    - SPI driver in the secure world behind StMM
+    - Otherwise, do not store secure variables in there
+
+  - Overall, U-Boot EFI in good shape now
+
+- FWTS seeing EFI variables as r/o at runtime, even though we have the op-tee "trick"
+
+  - *Heinrich*:
+  - ``efi_init_runtime_supported(``
+
+    - ``if (IS_ENABLED(CONFIG_EFI_RT_VOLATILE_STORE``
+
+      - means: in-mem cache r/w with a magic variable to save
+
+  - In the case of eMMC RPMB w/op-tee, this is not enabled
+
+    - and this is true in fact
+
+  - EFI application calling ``ExitBootServices()`` cannot call ``SetVariable()`` anymore -> table is correct
+
+    - Too bad for FWTS...
+
+  - Propose a patch for FWTS?
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/pull/144
+- https://github.com/ARM-software/ebbr/pull/147
+- https://lore.kernel.org/u-boot/20231126220836.374956-1-i@shantur.com/
+
+.. _#144: https://github.com/ARM-software/ebbr/pull/144
+.. _#147: https://github.com/ARM-software/ebbr/pull/147
+.. _Patch: https://lore.kernel.org/u-boot/20231126220836.374956-1-i@shantur.com/
