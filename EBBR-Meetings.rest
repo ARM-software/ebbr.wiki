@@ -24,7 +24,10 @@ Recent & Upcoming Meetings
 
 - Pull request `#144`_: PFDI requirements
 
+(`Pad`_.)
+
 .. _#144: https://github.com/ARM-software/ebbr/pull/144
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-sep-10-agou?lang=en
 
 24 September 2025
 ^^^^^^^^^^^^^^^^^
