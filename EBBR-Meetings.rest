@@ -23,10 +23,12 @@ Recent & Upcoming Meetings
 ^^^^^^^^^^^^^^^^^
 
 - Pull request `#144`_: PFDI requirements
+- Maybe pull request `#147`_: chapter3: raise RISC-V SBI requirement
 
 (`Pad`_.)
 
 .. _#144: https://github.com/ARM-software/ebbr/pull/144
+.. _#147: https://github.com/ARM-software/ebbr/pull/147
 .. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-sep-10-agou?lang=en
 
 24 September 2025
