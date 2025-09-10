@@ -23,7 +23,7 @@ Recent & Upcoming Meetings
 ^^^^^^^^^^^^^^^^^
 
 - Pull request `#144`_: PFDI requirements
-- Maybe pull request `#147`_: chapter3: raise RISC-V SBI requirement
+- Pull request `#147`_: chapter3: raise RISC-V SBI requirement
 
 (`Pad`_.)
 
