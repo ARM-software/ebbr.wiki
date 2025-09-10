@@ -12,24 +12,12 @@ Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Recent & Upcoming Meetings
 --------------------------
 
-27 August 2025
-^^^^^^^^^^^^^^
-
-- `Notes of 2025.08.27`_
-
-.. _Notes of 2025.08.27: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2025.08.27
-
 10 September 2025
 ^^^^^^^^^^^^^^^^^
 
-- Pull request `#144`_: PFDI requirements
-- Pull request `#147`_: chapter3: raise RISC-V SBI requirement
+- `Notes of 2025.09.10`_
 
-(`Pad`_.)
-
-.. _#144: https://github.com/ARM-software/ebbr/pull/144
-.. _#147: https://github.com/ARM-software/ebbr/pull/147
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-sep-10-agou?lang=en
+.. _Notes of 2025.09.10: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2025.09.10
 
 24 September 2025
 ^^^^^^^^^^^^^^^^^
