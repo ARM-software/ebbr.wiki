@@ -55,7 +55,7 @@ Raw notes
 
   - Overall, U-Boot EFI in good shape now
 
-- FWTS seeing EFI variables as r/o at runtime, even though we have the op-tee "trick"
+- `FWTS`_ seeing EFI variables as r/o at runtime, even though we have the op-tee "trick"
 
   - *Heinrich*:
   - ``efi_init_runtime_supported(``
@@ -80,7 +80,9 @@ Links
 - https://github.com/ARM-software/ebbr/pull/144
 - https://github.com/ARM-software/ebbr/pull/147
 - https://lore.kernel.org/u-boot/20231126220836.374956-1-i@shantur.com/
+- https://wiki.ubuntu.com/FirmwareTestSuite
 
 .. _#144: https://github.com/ARM-software/ebbr/pull/144
 .. _#147: https://github.com/ARM-software/ebbr/pull/147
 .. _Patch: https://lore.kernel.org/u-boot/20231126220836.374956-1-i@shantur.com/
+.. _FWTS: https://wiki.ubuntu.com/FirmwareTestSuite
