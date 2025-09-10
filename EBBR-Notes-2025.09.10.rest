@@ -14,7 +14,8 @@ Agenda
 Notes
 -----
 
-- TBD
+- Pull requests `#144`_ & `#147`_ have been reviewed and will be merged.
+- A couple of discussions around U-Boot EFI topics took place.
 
 Raw notes
 ---------
