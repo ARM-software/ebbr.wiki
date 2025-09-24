@@ -13,7 +13,7 @@ Agenda
 Notes
 -----
 
-- TBD
+- Pull request `#142`_ and its comments have been examined; consensus was reached on the modifications to perform.
 
 Raw notes
 ---------
