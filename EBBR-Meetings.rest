@@ -12,27 +12,19 @@ Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Recent & Upcoming Meetings
 --------------------------
 
-10 September 2025
-^^^^^^^^^^^^^^^^^
-
-- `Notes of 2025.09.10`_
-
-.. _Notes of 2025.09.10: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2025.09.10
-
 24 September 2025
 ^^^^^^^^^^^^^^^^^
 
-- Pull request `#142`_: SCMI requirements (was: "Conditionally require SCMI 2.x, x >= 1 recommended")
+- `Notes of 2025.09.24`_
 
-(`Pad`_ for the call.)
-
-.. _#142: https://github.com/ARM-software/ebbr/pull/142
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-sep-24-agy7?lang=en
+.. _Notes of 2025.09.24: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2025.09.24
 
 8 October 2025
 ^^^^^^^^^^^^^^
 
-(No agenda yet.)
+- Pull request `#142`_: SCMI requirements
+
+.. _#142: https://github.com/ARM-software/ebbr/pull/142
 
 22 October 2025
 ^^^^^^^^^^^^^^^
