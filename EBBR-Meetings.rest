@@ -15,19 +15,16 @@ Recent & Upcoming Meetings
 22 October 2025
 ^^^^^^^^^^^^^^^
 
-- Pull request `#142`_: SCMI requirements
-- Pull request `#148`_: Fix bibliography alignment for PDF and HTML
-
-(`Pad`_.)
-
-.. _#142: https://github.com/ARM-software/ebbr/pull/142
-.. _#148: https://github.com/ARM-software/ebbr/pull/148
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-oct-22-ahgu?lang=en
+(Adjourned.)
 
 5 November 2025
 ^^^^^^^^^^^^^^^
 
-(No agenda yet.)
+- Pull request `#142`_: SCMI requirements
+- Pull request `#148`_: Fix bibliography alignment for PDF and HTML
+
+.. _#142: https://github.com/ARM-software/ebbr/pull/142
+.. _#148: https://github.com/ARM-software/ebbr/pull/148
 
 *Warning: This will not be BST anymore but UTC.*
 
