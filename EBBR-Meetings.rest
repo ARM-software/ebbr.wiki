@@ -30,8 +30,11 @@ Adjourned.
 - Pull request `#142`_: SCMI requirements
 - Pull request `#148`_: Fix bibliography alignment for PDF and HTML
 
+(`Pad`_.)
+
 .. _#142: https://github.com/ARM-software/ebbr/pull/142
 .. _#148: https://github.com/ARM-software/ebbr/pull/148
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-oct-22-ahgu?lang=en
 
 5 November 2025
 ^^^^^^^^^^^^^^^
