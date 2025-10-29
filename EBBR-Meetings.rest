@@ -12,19 +12,16 @@ Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Recent & Upcoming Meetings
 --------------------------
 
-22 October 2025
-^^^^^^^^^^^^^^^
-
-(Adjourned.)
-
 5 November 2025
 ^^^^^^^^^^^^^^^
 
 - Pull request `#142`_: SCMI requirements
 - Pull request `#148`_: Fix bibliography alignment for PDF and HTML
+- Pull request `#149`_: chapter1: do not mention levels
 
 .. _#142: https://github.com/ARM-software/ebbr/pull/142
 .. _#148: https://github.com/ARM-software/ebbr/pull/148
+.. _#149: https://github.com/ARM-software/ebbr/pull/149
 
 *Warning: This will not be BST anymore but UTC.*
 
