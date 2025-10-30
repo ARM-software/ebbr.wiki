@@ -18,10 +18,12 @@ Recent & Upcoming Meetings
 - Pull request `#142`_: SCMI requirements
 - Pull request `#148`_: Fix bibliography alignment for PDF and HTML
 - Pull request `#149`_: chapter1: do not mention levels
+- Pull request `#150`_: Clarify compatibility
 
 .. _#142: https://github.com/ARM-software/ebbr/pull/142
 .. _#148: https://github.com/ARM-software/ebbr/pull/148
 .. _#149: https://github.com/ARM-software/ebbr/pull/149
+.. _#150: https://github.com/ARM-software/ebbr/pull/150
 
 *Warning: This will not be BST anymore but UTC.*
 
