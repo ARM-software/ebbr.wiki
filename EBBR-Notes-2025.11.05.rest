@@ -16,7 +16,7 @@ Agenda
 Notes
 -----
 
-- TBD
+- All four pull requests were accepted for merge.
 
 Raw notes
 ---------
