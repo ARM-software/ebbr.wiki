@@ -22,9 +22,11 @@ Recent & Upcoming Meetings
 19 November 2025
 ^^^^^^^^^^^^^^^^
 
-(No agenda yet.)
+- Pull request `#151`_: references: update RISC-V references
 
 *Warning: This will be on UTC (not BST).*
+
+.. _#151: https://github.com/ARM-software/ebbr/pull/151
 
 3 December 2025
 ^^^^^^^^^^^^^^^
