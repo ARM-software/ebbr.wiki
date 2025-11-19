@@ -12,30 +12,12 @@ Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Recent & Upcoming Meetings
 --------------------------
 
-5 November 2025
-^^^^^^^^^^^^^^^
-
-- `Notes of 2025.11.05`_
-
-.. _Notes of 2025.11.05: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2025.11.05
-
 19 November 2025
 ^^^^^^^^^^^^^^^^
 
-- Pull request `#151`_: references: update RISC-V references
-- Pull request `#152`_: Recommend firmware TRNG
-- Pull request `#153`_: Add a note on SMCCC conduits
-- Pull request `#154`_: Recommend the SOC_ID SMCCC call
+- `Notes of 2025.11.19`_
 
-*Warning: This will be on UTC (not BST).*
-
-(`Pad`_.)
-
-.. _#151: https://github.com/ARM-software/ebbr/pull/151
-.. _#152: https://github.com/ARM-software/ebbr/pull/152
-.. _#153: https://github.com/ARM-software/ebbr/pull/153
-.. _#154: https://github.com/ARM-software/ebbr/pull/154
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-nov-19-ahzj?lang=en
+.. _Notes of 2025.11.19: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2025.11.19
 
 3 December 2025
 ^^^^^^^^^^^^^^^
