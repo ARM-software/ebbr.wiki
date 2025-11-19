@@ -29,10 +29,13 @@ Recent & Upcoming Meetings
 
 *Warning: This will be on UTC (not BST).*
 
+(`Pad`_.)
+
 .. _#151: https://github.com/ARM-software/ebbr/pull/151
 .. _#152: https://github.com/ARM-software/ebbr/pull/152
 .. _#153: https://github.com/ARM-software/ebbr/pull/153
 .. _#154: https://github.com/ARM-software/ebbr/pull/154
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-nov-19-ahzj?lang=en
 
 3 December 2025
 ^^^^^^^^^^^^^^^
