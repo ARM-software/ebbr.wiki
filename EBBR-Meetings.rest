@@ -17,6 +17,11 @@ Recent & Upcoming Meetings
 
 - Future EBBR v2.4.0 planning discussion
 
+  - See commit `d86576e426df`_ for the changelog since `v2.3.0`_
+
+.. _d86576e426df: https://github.com/ARM-software/ebbr/commit/d86576e426df7ba6b5d061413b1dde3cc9f506a4
+.. _v2.3.0: https://github.com/ARM-software/ebbr/releases/tag/v2.3.0
+
 31 December 2025
 ^^^^^^^^^^^^^^^^
 
