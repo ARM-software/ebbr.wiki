@@ -15,7 +15,10 @@ Agenda
 Notes
 -----
 
-- TBD
+- Releasing EBBR v2.4.0 makes sense; let people review and plan for a release in January 2026.
+
+Happy Christmas holidays to all EBBR contributors!
+
 
 Raw notes
 ---------
