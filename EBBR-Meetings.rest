@@ -24,8 +24,33 @@ Recent & Upcoming Meetings
 
 (Skipped.)
 
-14 January 2025
+14 January 2026
 ^^^^^^^^^^^^^^^
+
+- Gather feedbacks on v2.4.0-pre1
+
+28 January 2026
+^^^^^^^^^^^^^^^
+
+- Approve EBBR v2.4.0 (tentative)
+
+11 February 2026
+^^^^^^^^^^^^^^^^
+
+(No agenda yet.)
+
+25 February 2026
+^^^^^^^^^^^^^^^^
+
+(No agenda yet.)
+
+11 March 2026
+^^^^^^^^^^^^^
+
+(No agenda yet.)
+
+25 March 2026
+^^^^^^^^^^^^^
 
 (No agenda yet.)
 
