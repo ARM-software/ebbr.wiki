@@ -1,0 +1,95 @@
+Attendees
+---------
+
+- *Ilias Apalodimas* (Linaro)
+- *Heinrich Schuchardt* (Canonical)
+- *Vincent Stehlé* (Arm)
+
+Agenda
+------
+
+- Future EBBR v2.4.0 planning discussion
+
+  - See commit `d86576e426df`_ for the changelog since `v2.3.0`_
+
+Notes
+-----
+
+- TBD
+
+Raw notes
+---------
+
+- Future EBBR v2.4.0 planning discussion
+
+  - Do we have enough to release 2.4?
+  - TPM, MD5
+
+    - MD5 should be disallowed
+    - SHA1 support for TPM, U-Boot patches
+
+      - For old TPMs
+
+    - Must extend all algorithms, always
+
+      - This makes a collision difficult
+
+    - Event log with SHA256
+
+      - Kind of PQ safe, SHA512 better
+
+    - *Heinrich* concern: use of SHA1 (or even MD5) instead of SHA256
+
+      - TCG2 is clear enough about that
+
+  - **-> Doing an EBBR 2.4 release soon is fine**
+
+    - RISC-V SBI is enough already
+    - **-> create candidate tag for review**
+    - **-> if everything goes well, release 2.4 in January**
+
+- Capsule on disk
+
+  - Thought Boot Option must point to ESP
+  - After re-reading: Boot Option pointing to the disk where the ESP is is enough
+
+    - Also, removable drives...
+
+  - This is figured out, `patches in-flight for U-Boot`_
+
+- Is there a gap in testing?
+
+  - SCT, FWTS
+  - `SCRT`_ failing at this point
+
+    - Could that be due to boot-time vs run-time mappings? ``SetVirtualAddressMap``?
+    - How to reproduce?
+    - Binaries for SCRT should be in `Arm ACS image`_
+
+  - FWTS TPM tests in
+
+    - `src/tpm/tpmevlog/tpmevlog.c`_
+    - `src/tpm/tpmevlogdump/tpmevlogdump.c`_
+
+  - U-Boot UEFI run-time drivers not well tested
+
+    - Could that be why SCRT crashes?
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/commit/d86576e426df7ba6b5d061413b1dde3cc9f506a4
+- https://github.com/ARM-software/ebbr/releases/tag/v2.3.0
+- https://github.com/ARM-software/arm-systemready/tree/main/SystemReady-devicetree-band/prebuilt_images
+- https://github.com/fwts/fwts/blob/master/src/tpm/tpmevlog/tpmevlog.c
+- https://github.com/fwts/fwts/blob/master/src/tpm/tpmevlogdump/tpmevlogdump.c
+- https://lists.denx.de/pipermail/u-boot/2025-December/604817.html
+- https://github.com/tianocore/edk2-test/tree/master/uefi-sct/SctPkg/SCRT
+
+.. _SCRT: https://github.com/tianocore/edk2-test/tree/master/uefi-sct/SctPkg/SCRT
+.. _patches in-flight for U-Boot: https://lists.denx.de/pipermail/u-boot/2025-December/604817.html
+.. _src/tpm/tpmevlog/tpmevlog.c: https://github.com/fwts/fwts/blob/master/src/tpm/tpmevlog/tpmevlog.c
+.. _src/tpm/tpmevlogdump/tpmevlogdump.c: https://github.com/fwts/fwts/blob/master/src/tpm/tpmevlogdump/tpmevlogdump.c
+.. _Arm ACS image: https://github.com/ARM-software/arm-systemready/tree/main/SystemReady-devicetree-band/prebuilt_images
+.. _d86576e426df: https://github.com/ARM-software/ebbr/commit/d86576e426df7ba6b5d061413b1dde3cc9f506a4
+.. _v2.3.0: https://github.com/ARM-software/ebbr/releases/tag/v2.3.0
