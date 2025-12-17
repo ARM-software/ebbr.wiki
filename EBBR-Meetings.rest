@@ -1,7 +1,12 @@
 The weekly EBBR meeting is open for anyone to join. Notes from each meeting are posted here. Meeting announces are posted to the 
 `boot-architecture`_  mailing-list.
 
++------------------------------------------------------------------------------+
+| Pre-release `v2.4.0-pre1`_ is available for review; please report any issue. |
++------------------------------------------------------------------------------+
+
 .. _boot-architecture: https://lists.linaro.org/mailman3/lists/boot-architecture.lists.linaro.org/
+.. _v2.4.0-pre1: https://github.com/ARM-software/ebbr/releases/tag/v2.4.0-pre1
 
 Date/Time
 ---------
@@ -27,7 +32,7 @@ Recent & Upcoming Meetings
 14 January 2026
 ^^^^^^^^^^^^^^^
 
-- Gather feedbacks on v2.4.0-pre1
+- Gather feedbacks on `v2.4.0-pre1`_
 
 28 January 2026
 ^^^^^^^^^^^^^^^
