@@ -15,15 +15,9 @@ Recent & Upcoming Meetings
 17 December 2025
 ^^^^^^^^^^^^^^^^
 
-- Future EBBR v2.4.0 planning discussion
+- `Notes of 2025.12.17`_
 
-  - See commit `d86576e426df`_ for the changelog since `v2.3.0`_
-
-(`Pad`_)
-
-.. _d86576e426df: https://github.com/ARM-software/ebbr/commit/d86576e426df7ba6b5d061413b1dde3cc9f506a4
-.. _v2.3.0: https://github.com/ARM-software/ebbr/releases/tag/v2.3.0
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-dec-17-aii7?lang=en
+.. _Notes of 2025.12.17: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2025.12.17
 
 31 December 2025
 ^^^^^^^^^^^^^^^^
