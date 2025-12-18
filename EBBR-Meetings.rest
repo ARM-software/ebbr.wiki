@@ -32,12 +32,12 @@ Recent & Upcoming Meetings
 14 January 2026
 ^^^^^^^^^^^^^^^
 
-- Gather feedbacks on `v2.4.0-pre1`_
+- Gather feedbacks on `v2.4.0-pre1`_ and approve EBBR v2.4.0 (tentative)
 
 28 January 2026
 ^^^^^^^^^^^^^^^
 
-- Approve EBBR v2.4.0 (tentative)
+- Approve EBBR v2.4.0 (second tentative)
 
 11 February 2026
 ^^^^^^^^^^^^^^^^
