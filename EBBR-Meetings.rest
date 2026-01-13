@@ -17,22 +17,13 @@ Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Recent & Upcoming Meetings
 --------------------------
 
-17 December 2025
-^^^^^^^^^^^^^^^^
-
-- `Notes of 2025.12.17`_
-
-.. _Notes of 2025.12.17: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2025.12.17
-
-31 December 2025
-^^^^^^^^^^^^^^^^
-
-(Skipped.)
-
 14 January 2026
 ^^^^^^^^^^^^^^^
 
 - Gather feedbacks on `v2.4.0-pre1`_ and approve EBBR v2.4.0 (tentative)
+- Pull request `#157`_: Add version annotations
+
+.. _#157: https://github.com/ARM-software/ebbr/pull/157
 
 28 January 2026
 ^^^^^^^^^^^^^^^
