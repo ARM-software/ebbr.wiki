@@ -20,15 +20,9 @@ Recent & Upcoming Meetings
 14 January 2026
 ^^^^^^^^^^^^^^^
 
-- Gather feedbacks on `v2.4.0-pre1`_ and approve EBBR v2.4.0 (tentative)
-- Pull request `#155`_: chapter3-secureworld: correct RISC-V heading
-- Pull request `#157`_: Add version annotations
+- `Notes of 2026.01.14`_
 
-(`Pad`_.)
-
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-jan-14-aj0w?lang=en
-.. _#155: https://github.com/ARM-software/ebbr/pull/155
-.. _#157: https://github.com/ARM-software/ebbr/pull/157
+.. _Notes of 2026.01.14: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2026.01.14
 
 28 January 2026
 ^^^^^^^^^^^^^^^
