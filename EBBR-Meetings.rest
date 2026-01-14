@@ -24,6 +24,9 @@ Recent & Upcoming Meetings
 - Pull request `#155`_: chapter3-secureworld: correct RISC-V heading
 - Pull request `#157`_: Add version annotations
 
+(`Pad`_.)
+
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-jan-14-aj0w?lang=en
 .. _#155: https://github.com/ARM-software/ebbr/pull/155
 .. _#157: https://github.com/ARM-software/ebbr/pull/157
 
