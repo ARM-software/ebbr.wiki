@@ -28,8 +28,10 @@ Recent & Upcoming Meetings
 ^^^^^^^^^^^^^^^
 
 - Pull request `#158`_: Firmware should advertise all supported EBBR profiles
+- Pull request `#157`_: Add version annotations (respin)
 - Approve EBBR v2.4.0 (second tentative)
 
+.. _#157: https://github.com/ARM-software/ebbr/pull/157
 .. _#158: https://github.com/ARM-software/ebbr/pull/158
 
 11 February 2026
