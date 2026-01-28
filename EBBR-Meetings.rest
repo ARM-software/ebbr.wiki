@@ -17,32 +17,17 @@ Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Recent & Upcoming Meetings
 --------------------------
 
-14 January 2026
-^^^^^^^^^^^^^^^
-
-- `Notes of 2026.01.14`_
-
-.. _Notes of 2026.01.14: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2026.01.14
-
 28 January 2026
 ^^^^^^^^^^^^^^^
 
-- Pull request `#158`_: Firmware should advertise all supported EBBR profiles
-- Pull request `#157`_: Add version annotations (respin)
-- Pull request `#159`_: Add version annotations (option 2)
-- Approve EBBR v2.4.0 (second tentative)
+- `Notes of 2026.01.28`_
 
-(`Pad`_.)
-
-.. _#157: https://github.com/ARM-software/ebbr/pull/157
-.. _#158: https://github.com/ARM-software/ebbr/pull/158
-.. _#159: https://github.com/ARM-software/ebbr/pull/159
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-jan-28-aja8?lang=en
+.. _Notes of 2026.01.28: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2026.01.28
 
 11 February 2026
 ^^^^^^^^^^^^^^^^
 
-(No agenda yet.)
+- Approve EBBR v2.4.0
 
 25 February 2026
 ^^^^^^^^^^^^^^^^
