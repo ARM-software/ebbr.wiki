@@ -1,0 +1,52 @@
+Attendees
+---------
+
+- *Heinrich Schuchardt* (Canonical)
+- *Vincent Stehlé* (Arm)
+
+Agenda
+------
+
+- Pull request `#158`_: Firmware should advertise all supported EBBR profiles
+- Pull request `#157`_: Add version annotations (respin)
+- Pull request `#159`_: Add version annotations (option 2)
+- Approve EBBR v2.4.0 (second tentative)
+
+Notes
+-----
+
+- All three pull requests have been reviewed, some more time is given to review the future EBBR v2.4.0 before releasing.
+
+Raw notes
+---------
+
+- Pull request `#158`_: Firmware should advertise all supported EBBR profiles
+
+  - *Heinrich* has reviewed
+  - **-> merge it**
+
+- Pull request `#157`_: Add version annotations (respin)
+
+  - *Heinrich* has reviewed
+  - **-> merge this one**
+
+- Pull request `#159`_: Add version annotations (option 2)
+
+  - **-> Reject this one**
+
+- Approve EBBR v2.4.0 (second tentative)
+
+  - Let's give it some more time for everyone to read carefully
+  - Ping *Ilias & Étienne*?
+  - Publish a ``v2.4.0-pre2``?
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/pull/157
+- https://github.com/ARM-software/ebbr/pull/158
+- https://github.com/ARM-software/ebbr/pull/159
+
+.. _#157: https://github.com/ARM-software/ebbr/pull/157
+.. _#158: https://github.com/ARM-software/ebbr/pull/158
+.. _#159: https://github.com/ARM-software/ebbr/pull/159
