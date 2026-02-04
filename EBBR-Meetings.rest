@@ -31,7 +31,6 @@ Recent & Upcoming Meetings
 
   - chapter 1/about: EBBR only supports UEFI architectures `#160`_
   - chapter2: fix EFI_RT_PROPERTIES_TABLE requirement `#162`_
-  - chapter2: typo 'EBBR profiles GUIDs' `#163`_
   - chapter 2: runtime services exist before ExitBootServices `#164`_
   - chapter4: Variable storage description is inprecise `#165`_
 
@@ -39,7 +38,6 @@ Recent & Upcoming Meetings
 
 .. _#160: https://github.com/ARM-software/ebbr/pull/160
 .. _#162: https://github.com/ARM-software/ebbr/pull/162
-.. _#163: https://github.com/ARM-software/ebbr/pull/163
 .. _#164: https://github.com/ARM-software/ebbr/pull/164
 .. _#165: https://github.com/ARM-software/ebbr/pull/165
 
