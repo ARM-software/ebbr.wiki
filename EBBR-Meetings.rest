@@ -30,13 +30,11 @@ Recent & Upcoming Meetings
 - Pull requests:
 
   - chapter 1/about: EBBR only supports UEFI architectures `#160`_
-  - chapter2: fix EFI_RT_PROPERTIES_TABLE requirement `#162`_
   - chapter4: Variable storage description is inprecise `#165`_
 
 - EBBR `v2.4.0-pre2`_ feedbacks / Approve EBBR v2.4.0
 
 .. _#160: https://github.com/ARM-software/ebbr/pull/160
-.. _#162: https://github.com/ARM-software/ebbr/pull/162
 .. _#165: https://github.com/ARM-software/ebbr/pull/165
 
 25 February 2026
