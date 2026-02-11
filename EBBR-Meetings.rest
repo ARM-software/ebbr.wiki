@@ -33,7 +33,10 @@ Recent & Upcoming Meetings
 
 - EBBR `v2.4.0-pre2`_ feedbacks / Approve EBBR v2.4.0
 
+(`Pad`_.)
+
 .. _#160: https://github.com/ARM-software/ebbr/pull/160
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-feb-11-ajjj?lang=en
 
 25 February 2026
 ^^^^^^^^^^^^^^^^
