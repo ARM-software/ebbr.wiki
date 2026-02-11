@@ -1,0 +1,66 @@
+Attendees
+---------
+
+- *Heinrich Schuchardt* (Canonical)
+- *Vincent Stehlé* (Arm)
+
+Agenda
+------
+
+- Pull request `#160`_: chapter 1/about: EBBR only supports UEFI architectures
+- EBBR `v2.4.0-pre2`_ feedbacks / Approve EBBR v2.4.0
+
+Notes
+-----
+
+- Pull request was reviewed but we did not have quorum for a release. We will inform the mailing-list and set a review deadline, after which we will release EBBR 2.4.0.
+- The remaining time was spend matching U-Boot Kconfig symbols to EBBR versions in preparation of conformance profiles patches.
+
+Raw notes
+---------
+
+- Pull request `#160`_: chapter 1/about: EBBR only supports UEFI architectures
+
+  - Last pull from Heinrich after his review
+  - **-> approved**
+
+- EBBR `v2.4.0-pre2`_ feedbacks / Approve EBBR v2.4.0
+
+  - We do not have quorum
+  - **-> Send deadline to the ML :)**
+
+- Review U-Boot conformance KConfig
+
+  - No store for variables -> no compliance
+  - TCG2 required for 2.2 or no TPM
+  - Monotonic counter
+
+    - U-Boot does not implement the persistent part
+    - A matter or return code
+    - Should we just allow ``GetNextMonotonicCount()`` to have a non-persistent high part? Overflow of 32b really hard to reach
+
+  - Capsule authentication in 2.3 and FMP format
+
+    - depend on ``EFI_CAPSULE_AUTHENTICATE or not EFI_HAVE_CAPSULE_SUPPORT``
+
+  - ESRT in 2.2 if in-band
+
+    - ``EFI_ESRT``
+    - In U-Boot this depends on ``EFI_CAPSULE_FIRMWARE_MANAGEMENT``
+
+  - If ``CONFIG_EFI_HAVE_CAPSULE_SUPPORT`` is not defined we have no in-band
+  - Boot Manager in 2.3
+
+    - ``EFI_BOOTMGR``
+
+  - We need ``EFI_VARIABLE_NO_STORE == n`` since 2.1
+  - **-> Create patches**
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/pull/160
+- https://github.com/ARM-software/ebbr/releases/tag/v2.4.0-pre2
+
+.. _#160: https://github.com/ARM-software/ebbr/pull/160
+.. _v2.4.0-pre2: https://github.com/ARM-software/ebbr/releases/tag/v2.4.0-pre2
