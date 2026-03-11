@@ -1,0 +1,32 @@
+Attendees
+---------
+
+- *Heinrich Schuchardt* (Canonical)
+- *Vincent Stehlé* (Arm)
+
+Agenda
+------
+
+- EBBR `v2.4.0-pre3`_ feedbacks ; if no blocker, approve EBBR v2.4.0
+
+Notes
+-----
+
+- Release v2.4.0 has been approved.
+
+Raw notes
+---------
+
+- EBBR `v2.4.0-pre3`_ feedbacks ; if no blocker, approve EBBR v2.4.0
+
+  - *Heinrich* has seen no blocking issue
+  - **-> Release v2.4.0**
+
+- U-Boot patches and confidential compute discussions
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/releases/tag/v2.4.0-pre3
+
+.. _v2.4.0-pre3: https://github.com/ARM-software/ebbr/releases/tag/v2.4.0-pre3
