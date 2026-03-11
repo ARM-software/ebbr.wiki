@@ -1,12 +1,7 @@
 The weekly EBBR meeting is open for anyone to join. Notes from each meeting are posted here. Meeting announces are posted to the 
 `boot-architecture`_  mailing-list.
 
-+------------------------------------------------------------------------------+
-| Pre-release `v2.4.0-pre3`_ is available for review; please report any issue. |
-+------------------------------------------------------------------------------+
-
 .. _boot-architecture: https://lists.linaro.org/mailman3/lists/boot-architecture.lists.linaro.org/
-.. _v2.4.0-pre3: https://github.com/ARM-software/ebbr/releases/tag/v2.4.0-pre3
 
 Date/Time
 ---------
@@ -17,26 +12,12 @@ Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Recent & Upcoming Meetings
 --------------------------
 
-11 February 2026
-^^^^^^^^^^^^^^^^
-
-- `Notes of 2026.02.11`_
-
-.. _Notes of 2026.02.11: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2026.02.11
-
-25 February 2026
-^^^^^^^^^^^^^^^^
-
-(Skipped.)
-
 11 March 2026
 ^^^^^^^^^^^^^
 
-- EBBR `v2.4.0-pre3`_ feedbacks ; if no blocker, approve EBBR v2.4.0
+- `Notes of 2026.03.11`_
 
-(`Pad`_.)
-
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-mar-11-ak28?lang=en
+.. _Notes of 2026.03.11: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2026.03.11
 
 25 March 2026
 ^^^^^^^^^^^^^
