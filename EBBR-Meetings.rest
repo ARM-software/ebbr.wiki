@@ -21,11 +21,13 @@ Recent & Upcoming Meetings
 ^^^^^^^^^^^
 
 - Pull request `#167`_: Request for comments: relaxing time services requirements
+- Pull request `#168`_: Mention smccc arch features in chapter3 aarch64
 - Reduce EBBR calls frequency?
 
 Beware: this call will observe BST.
 
 .. _#167: https://github.com/ARM-software/ebbr/pull/167
+.. _#168: https://github.com/ARM-software/ebbr/pull/168
 
 3 June 2026
 ^^^^^^^^^^^
