@@ -20,9 +20,12 @@ Recent & Upcoming Meetings
 20 May 2026
 ^^^^^^^^^^^
 
+- Pull request `#167`_: Request for comments: relaxing time services requirements
 - Reduce EBBR calls frequency?
 
 Beware: this call will observe BST.
+
+.. _#167: https://github.com/ARM-software/ebbr/pull/167
 
 3 June 2026
 ^^^^^^^^^^^
