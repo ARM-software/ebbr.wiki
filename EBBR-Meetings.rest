@@ -6,7 +6,7 @@ The weekly EBBR meeting is open for anyone to join. Notes from each meeting are 
 Date/Time
 ---------
 
-Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
+Every four weeks on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 (following UTC/BST daylight savings time shifts)
 
 Recent & Upcoming Meetings
@@ -15,22 +15,9 @@ Recent & Upcoming Meetings
 20 May 2026
 ^^^^^^^^^^^
 
-- Pull request `#167`_: Request for comments: relaxing time services requirements
-- Pull request `#168`_: Mention smccc arch features in chapter3 aarch64
-- Reduce EBBR calls frequency?
+- `Notes of 2026.05.20`_
 
-(`Pad`_.)
-
-Beware: this call will observe BST.
-
-.. _#167: https://github.com/ARM-software/ebbr/pull/167
-.. _#168: https://github.com/ARM-software/ebbr/pull/168
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-may-20-alcv?lang=en
-
-3 June 2026
-^^^^^^^^^^^
-
-(No agenda yet.)
+.. _Notes of 2026.05.20: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2026.05.20
 
 17 June 2026
 ^^^^^^^^^^^^
