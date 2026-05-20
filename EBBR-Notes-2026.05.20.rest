@@ -15,7 +15,9 @@ Agenda
 Notes
 -----
 
-- TBD
+- Pull request `#168`_ has been approved.
+- The EBBR call frequency is reduced to once every four weeks.
+- The pull-request-for-comments `#167`_ has been discussed and more investigations are needed.
 
 Raw notes
 ---------
@@ -51,6 +53,9 @@ Raw notes
   - In U-Boot, DST flag is sent to the RTC hardware, not timezone
 
     - ``git grep -n dst drivers/rtc``
+
+      - (or search `on github`_)
+
     - Most drivers even seem to set DST to zero
 
       - There will be real hardware that will not support dst + timezone
@@ -66,3 +71,4 @@ Links
 
 .. _#167: https://github.com/ARM-software/ebbr/pull/167
 .. _#168: https://github.com/ARM-software/ebbr/pull/168
+.. _on github: https://github.com/search?q=repo%3Au-boot%2Fu-boot+path%3A%2F%5Edrivers%5C%2Frtc%5C%2F%2F+dst&type=code
