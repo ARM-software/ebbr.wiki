@@ -1,0 +1,68 @@
+Attendees
+---------
+
+- *Heinrich Schuchardt* (Canonical)
+- *Ilias Apalodimas* (Linaro)
+- *Vincent Stehlé* (Arm)
+
+Agenda
+------
+
+- Pull request `#167`_: Request for comments: relaxing time services requirements
+- Pull request `#168`_: Mention smccc arch features in chapter3 aarch64
+- Reduce EBBR calls frequency?
+
+Notes
+-----
+
+- TBD
+
+Raw notes
+---------
+
+- Pull request `#168`_: Mention smccc arch features in chapter3 aarch64
+
+  - *Heinrich* has reviewed. *Ilias* is ok with it.
+  - **-> merge**
+
+- Reduce EBBR calls frequency
+
+  - **-> Let's reduce to every 4 weeks**
+  - Next call will be Jun 17
+
+- Pull request `#167`_: Request for comments: relaxing time services requirements
+
+  - Not that many EBBR-style boards with RTC
+  - *Ilias* encountered one board with RTC, which failed the tests
+  - With the network, U-Boot could connect to NTP server
+  - Some boards with a hardware RTC but no battery
+  - Do we need the time services to boot?
+
+    - *Heinrich* does not think so
+
+  - Requiring persistence of timezone and all is too much
+  - Not needed for security or boot
+  - Needed to write to filesystem
+  - Do not expect a reasonable time on first boot
+
+    - expect crazy time
+
+  - Some timezones have +30 minutes offsets for DST
+  - In U-Boot, DST flag is sent to the RTC hardware, not timezone
+
+    - ``git grep -n dst drivers/rtc``
+    - Most drivers even seem to set DST to zero
+
+      - There will be real hardware that will not support dst + timezone
+      - Either ignore, or save to some variable
+
+  - **-> Let's figure out what the hardware is doing before we do anything**
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/pull/167
+- https://github.com/ARM-software/ebbr/pull/168
+
+.. _#167: https://github.com/ARM-software/ebbr/pull/167
+.. _#168: https://github.com/ARM-software/ebbr/pull/168
