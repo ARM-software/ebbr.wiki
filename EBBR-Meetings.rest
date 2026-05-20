@@ -12,11 +12,6 @@ Biweekly on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Recent & Upcoming Meetings
 --------------------------
 
-6 May 2026
-^^^^^^^^^^
-
-(Adjourned.)
-
 20 May 2026
 ^^^^^^^^^^^
 
@@ -24,10 +19,13 @@ Recent & Upcoming Meetings
 - Pull request `#168`_: Mention smccc arch features in chapter3 aarch64
 - Reduce EBBR calls frequency?
 
+(`Pad`_.)
+
 Beware: this call will observe BST.
 
 .. _#167: https://github.com/ARM-software/ebbr/pull/167
 .. _#168: https://github.com/ARM-software/ebbr/pull/168
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-may-20-alcv?lang=en
 
 3 June 2026
 ^^^^^^^^^^^
