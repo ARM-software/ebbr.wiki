@@ -22,7 +22,9 @@ Recent & Upcoming Meetings
 17 June 2026
 ^^^^^^^^^^^^
 
-(No agenda yet.)
+- Quick update on pull `#167`_: Request for comments: relaxing time services requirements
+
+.. _#167: https://github.com/ARM-software/ebbr/pull/167
 
 15 July 2026
 ^^^^^^^^^^^^
