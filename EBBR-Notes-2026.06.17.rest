@@ -1,0 +1,53 @@
+Attendees
+---------
+
+- *Heinrich Schuchardt* (Canonical)
+- *Vincent Stehlé* (Arm)
+
+Agenda
+------
+
+- Pull request `#167`_: Request for comments: relaxing time services requirements
+
+Notes
+-----
+
+- Some progress on pull request `#167`_.
+
+Raw notes
+---------
+
+- Pull request `#167`_: Request for comments: relaxing time services requirements
+
+  - *Heinrich*: could be useful to check the time of HTTPS certificates
+
+    - Ex: boot HTTPS URI with Boot Manager
+    - UTC (and time from network) sufficient in that case?
+
+  - Linux EFI RTC ignores timezone
+  - UTC (Linux) vs local time (Windows) in the RTC
+
+    - **-> Recommend UTC in the RTC in EBBR**
+
+  - Could make sense to mandate correct time when HTTPS protocols are supported
+  - Do not allow losing the wakeup time across reset; no
+
+    - Could work even on some devices without a battery, actually, as long as there is power
+
+  - What do we have in U-Boot for wakeup?
+
+    - `Driver class` does not support it
+    - **-> Wakeup services are already optional; no need to relax?**
+
+- `Barebox`_ now `has UEFI` (re-using code from U-Boot)
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/pull/167
+- https://www.barebox.org/
+
+.. _#167: https://github.com/ARM-software/ebbr/pull/167
+.. _Driver class: https://github.com/u-boot/u-boot/blob/master/include/rtc.h#L25
+.. _Barebox: https://www.barebox.org/
+.. _has UEFI: https://lore.kernel.org/barebox/20251218111242.1527495-1-a.fatoum@pengutronix.de/
