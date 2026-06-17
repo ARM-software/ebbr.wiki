@@ -17,7 +17,10 @@ Recent & Upcoming Meetings
 
 - `Notes of 2026.05.20`_
 
+(`Pad`_.)
+
 .. _Notes of 2026.05.20: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2026.05.20
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-jun-17-alvj?lang=en
 
 17 June 2026
 ^^^^^^^^^^^^
