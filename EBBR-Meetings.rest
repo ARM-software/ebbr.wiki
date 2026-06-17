@@ -12,22 +12,12 @@ Every four weeks on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Recent & Upcoming Meetings
 --------------------------
 
-20 May 2026
-^^^^^^^^^^^
-
-- `Notes of 2026.05.20`_
-
-.. _Notes of 2026.05.20: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2026.05.20
-
 17 June 2026
 ^^^^^^^^^^^^
 
-- Quick update on pull `#167`_: Request for comments: relaxing time services requirements
+- `Notes of 2026.06.17`_
 
-(`Pad`_.)
-
-.. _#167: https://github.com/ARM-software/ebbr/pull/167
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-jun-17-alvj?lang=en
+.. _Notes of 2026.06.17: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2026.06.17
 
 15 July 2026
 ^^^^^^^^^^^^
