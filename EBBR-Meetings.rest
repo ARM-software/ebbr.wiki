@@ -22,7 +22,10 @@ Recent & Upcoming Meetings
 15 July 2026
 ^^^^^^^^^^^^
 
-(No agenda yet.)
+- Update on issue `#143`_: Make SetVariableRT mandatory
+- More?
+
+.. _#143: https://github.com/ARM-software/ebbr/issues/143
 
 12 August 2026
 ^^^^^^^^^^^^^^
