@@ -12,23 +12,12 @@ Every four weeks on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Recent & Upcoming Meetings
 --------------------------
 
-17 June 2026
-^^^^^^^^^^^^
-
-- `Notes of 2026.06.17`_
-
-.. _Notes of 2026.06.17: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2026.06.17
-
 15 July 2026
 ^^^^^^^^^^^^
 
-- Update on issue `#143`_: Make SetVariableRT mandatory
-- More?
+- `Notes of 2026.07.15`_
 
-(`Pad`_)
-
-.. _#143: https://github.com/ARM-software/ebbr/issues/143
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-jul-15-ame7?lang=en
+.. _Notes of 2026.07.15: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2026.07.15
 
 12 August 2026
 ^^^^^^^^^^^^^^
