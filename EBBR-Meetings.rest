@@ -27,7 +27,9 @@ Recent & Upcoming Meetings
 9 September 2026
 ^^^^^^^^^^^^^^^^
 
-(No agenda yet.)
+- Pull request #170: Require the Memory Attribute Protocol if Enhanced Memory Protection is supported
+
+.. _#170: https://github.com/ARM-software/ebbr/pull/170
 
 7 October 2026
 ^^^^^^^^^^^^^^
