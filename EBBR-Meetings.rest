@@ -27,8 +27,10 @@ Recent & Upcoming Meetings
 9 September 2026
 ^^^^^^^^^^^^^^^^
 
-- Pull request #170: Require the Memory Attribute Protocol if Enhanced Memory Protection is supported
+- Pull request `#169`_: Specify runtime access to file-backed variable stores
+- Pull request `#170`_: Require the Memory Attribute Protocol if Enhanced Memory Protection is supported
 
+.. _#169: https://github.com/ARM-software/ebbr/pull/169
 .. _#170: https://github.com/ARM-software/ebbr/pull/170
 
 7 October 2026
