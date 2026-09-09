@@ -30,8 +30,11 @@ Recent & Upcoming Meetings
 - Pull request `#169`_: Specify runtime access to file-backed variable stores
 - Pull request `#170`_: Require the Memory Attribute Protocol if Enhanced Memory Protection is supported
 
+(`Pad`_.)
+
 .. _#169: https://github.com/ARM-software/ebbr/pull/169
 .. _#170: https://github.com/ARM-software/ebbr/pull/170
+.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-sep-9-anfi?lang=en
 
 7 October 2026
 ^^^^^^^^^^^^^^
