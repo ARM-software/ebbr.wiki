@@ -22,7 +22,11 @@ Recent & Upcoming Meetings
 7 October 2026
 ^^^^^^^^^^^^^^
 
-(No agenda yet.)
+- Pull request `#170`_: Require the Memory Attribute Protocol if Enhanced Memory Protection is supported
+- More? Feel free to send topics to the `mailing-list`_
+
+.. _#170: https://github.com/ARM-software/ebbr/pull/170
+.. _mailing-list: https://lists.linaro.org/mailman3/lists/boot-architecture.lists.linaro.org/
 
 4 November 2026
 ^^^^^^^^^^^^^^^
