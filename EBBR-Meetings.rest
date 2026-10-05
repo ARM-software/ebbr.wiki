@@ -23,6 +23,7 @@ Recent & Upcoming Meetings
 ^^^^^^^^^^^^^^
 
 - Pull request `#170`_: Require the Memory Attribute Protocol if Enhanced Memory Protection is supported
+- Quick update on the mailing-list
 - More? Feel free to send topics to the `mailing-list`_
 
 .. _#170: https://github.com/ARM-software/ebbr/pull/170
