@@ -23,10 +23,13 @@ Recent & Upcoming Meetings
 ^^^^^^^^^^^^^^
 
 - Pull request `#170`_: Require the Memory Attribute Protocol if Enhanced Memory Protection is supported
+- Pull request `#169`_: Specify runtime access to file-backed variable stores
+
 - Quick update on the mailing-list
 - More? Feel free to send topics to the `mailing-list`_
 
 .. _#170: https://github.com/ARM-software/ebbr/pull/170
+.. _#169: https://github.com/ARM-software/ebbr/pull/169
 .. _mailing-list: https://lists.linaro.org/mailman3/lists/boot-architecture.lists.linaro.org/
 
 4 November 2026
