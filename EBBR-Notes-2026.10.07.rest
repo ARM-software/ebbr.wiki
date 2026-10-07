@@ -29,11 +29,11 @@ Raw notes
     - Clearly marked "non-normative"
     - Good to have the overall mechanism documented somewhere
 
-  - Mechanism was introduced after ``libefivar`` version 39, is on the main branch but no release has it yet
+  - Mechanism was introduced after ``libefivar`` `version 39`_, is on the main branch but no release has it yet
 
     - Debian & Ubuntu are on v39 -> few distros will have it (for now)
 
-      - Actually, the patch is in Debian forky & sid, and in Ubuntu :)
+      - Actually, `the patch is in Debian`_ forky & sid, and in Ubuntu :)
       - *Ricardo*: Yocto has it as well
 
   - We might prefer to link to `the commit on the main branch`_ rather than to the pull request.
@@ -51,15 +51,12 @@ Raw notes
     - Is EBBR sufficient?
 
   - No equivalent at Arm
-  - CoreCollective investigating public mailing-lists
+  - `CoreCollective`_ investigating public mailing-lists
   - *Heinrich*: use Google Groups?
   - *Ilias* asked for 3 months delay
 
 - *Ilias* likes the pull requests, too
-- *Heinrich*: EDK II patch with DT Fixup protocol
-
-  - ``95d38da6c63b ("MdePkg: Introduce DT_FIXUP protocol")``
-  - https://github.com/U-Boot-EFI/EFI_DT_FIXUP_PROTOCOL
+- *Heinrich*: `EDK II commit`_ with `EFI_DT_FIXUP_PROTOCOL`_
 
 Links
 -----
@@ -69,9 +66,17 @@ Links
 - https://lists.linaro.org/mailman3/lists/boot-architecture.lists.linaro.org/
 - https://github.com/rhboot/efivar/commit/68daa04654acbe1bbaa17ebfc23c371b39e69c6b
 - https://github.com/U-Boot-EFI/EFI_DT_FIXUP_PROTOCOL
+- https://github.com/rhboot/efivar/releases/tag/39
+- https://sources.debian.org/patches/efivar/39-2/0002-efivarfs-Update-a-file-variable-store-On-SetVariable.patch/
+- https://corecollective.dev
+- https://github.com/tianocore/edk2/commit/95d38da6c63b151a2cf75f51fa01625749c155d0
 
 .. _#169: https://github.com/ARM-software/ebbr/pull/169
 .. _#170: https://github.com/ARM-software/ebbr/pull/170
 .. _the commit on the main branch: https://github.com/rhboot/efivar/commit/68daa04654acbe1bbaa17ebfc23c371b39e69c6b
 .. _the boot-architecture ML: https://lists.linaro.org/mailman3/lists/boot-architecture.lists.linaro.org/
-
+.. _version 39: https://github.com/rhboot/efivar/releases/tag/39
+.. _the patch is in Debian: https://sources.debian.org/patches/efivar/39-2/0002-efivarfs-Update-a-file-variable-store-On-SetVariable.patch/
+.. _CoreCollective: https://corecollective.dev
+.. _EFI_DT_FIXUP_PROTOCOL: https://github.com/U-Boot-EFI/EFI_DT_FIXUP_PROTOCOL
+.. _EDK II commit: https://github.com/tianocore/edk2/commit/95d38da6c63b151a2cf75f51fa01625749c155d0
