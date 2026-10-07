@@ -1,0 +1,73 @@
+Attendees
+---------
+
+- *Heinrich Schuchardt* (Canonical)
+- *Ilias Apalodimas* (Linaro)
+- *Ricardo Salveti* (Qualcomm)
+- *Vincent Stehlé* (Arm)
+
+Agenda
+------
+
+- Pull request `#170`_: Require the Memory Attribute Protocol if Enhanced Memory Protection is supported
+- Pull request `#169`_: Specify runtime access to file-backed variable stores
+- Quick update on the mailing-list
+
+Notes
+-----
+
+- TBD
+
+Raw notes
+---------
+
+- Pull request `#169`_: Specify runtime access to file-backed variable stores
+
+  - Looks good overall
+
+    - Clearly marked "non-normative"
+    - Good to have the overall mechanism documented somewhere
+
+  - Mechanism was introduced after ``libefivar`` version 39, is on the main branch but no release has it yet
+
+    - Debian & Ubuntu are on v39 -> few distros will have it (for now)
+
+      - Actually, the patch is in Debian forky & sid, and in Ubuntu :)
+      - *Ricardo*: Yocto has it as well
+
+  - We might prefer to link to the commit on the main branch rather than to the pull request https://github.com/rhboot/efivar/commit/68daa04654acbe1bbaa17ebfc23c371b39e69c6b
+  - Overall, good to merge **-> wait for Ricardo's go and merge**
+
+- Pull request `#170`_: Require the Memory Attribute Protocol if Enhanced Memory Protection is supported
+
+  - Merged!
+
+- Quick update on the mailing-list
+
+  - Linaro considering discontinuing the boot-architecture ML
+
+    - *Ilias*: but could be kept if there is a good reason
+    - Is EBBR sufficient?
+
+  - No equivalent at Arm
+  - CoreCollective investigating public mailing-lists
+  - *Heinrich*: use Google Groups?
+  - *Ilias* asked for 3 months delay
+
+- *Ilias* likes the pull requests, too
+- *Heinrich*: EDK II patch with DT Fixup protocol
+
+  - ``95d38da6c63b ("MdePkg: Introduce DT_FIXUP protocol")``
+  - https://github.com/U-Boot-EFI/EFI_DT_FIXUP_PROTOCOL
+
+Links
+-----
+
+- https://github.com/ARM-software/ebbr/pull/169
+- https://github.com/ARM-software/ebbr/pull/170
+- https://lists.linaro.org/mailman3/lists/boot-architecture.lists.linaro.org/
+- https://github.com/rhboot/efivar/commit/68daa04654acbe1bbaa17ebfc23c371b39e69c6b
+- https://github.com/U-Boot-EFI/EFI_DT_FIXUP_PROTOCOL
+
+.. _#169: https://github.com/ARM-software/ebbr/pull/169
+.. _#170: https://github.com/ARM-software/ebbr/pull/170
