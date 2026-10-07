@@ -36,7 +36,7 @@ Raw notes
       - Actually, the patch is in Debian forky & sid, and in Ubuntu :)
       - *Ricardo*: Yocto has it as well
 
-  - We might prefer to link to the commit on the main branch rather than to the pull request https://github.com/rhboot/efivar/commit/68daa04654acbe1bbaa17ebfc23c371b39e69c6b
+  - We might prefer to link to `the commit on the main branch`_ rather than to the pull request.
   - Overall, good to merge **-> wait for Ricardo's go and merge**
 
 - Pull request `#170`_: Require the Memory Attribute Protocol if Enhanced Memory Protection is supported
@@ -45,7 +45,7 @@ Raw notes
 
 - Quick update on the mailing-list
 
-  - Linaro considering discontinuing the boot-architecture ML
+  - Linaro considering discontinuing `the boot-architecture ML`_
 
     - *Ilias*: but could be kept if there is a good reason
     - Is EBBR sufficient?
@@ -72,3 +72,6 @@ Links
 
 .. _#169: https://github.com/ARM-software/ebbr/pull/169
 .. _#170: https://github.com/ARM-software/ebbr/pull/170
+.. _the commit on the main branch: https://github.com/rhboot/efivar/commit/68daa04654acbe1bbaa17ebfc23c371b39e69c6b
+.. _the boot-architecture ML: https://lists.linaro.org/mailman3/lists/boot-architecture.lists.linaro.org/
+
