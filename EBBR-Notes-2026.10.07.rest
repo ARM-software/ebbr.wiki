@@ -16,7 +16,8 @@ Agenda
 Notes
 -----
 
-- TBD
+- The two pull requests are good to go; `#170`_ was merged during the call and `#169`_ should be merged anytime soon.
+- It might be necessary to change mailing-list and investigations are on-going.
 
 Raw notes
 ---------
