@@ -12,27 +12,12 @@ Every four weeks on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
 Recent & Upcoming Meetings
 --------------------------
 
-9 September 2026
-^^^^^^^^^^^^^^^^
-
-- `Notes of 2026.09.09`_
-
-.. _Notes of 2026.09.09: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2026.09.09
-
 7 October 2026
 ^^^^^^^^^^^^^^
 
-- Pull request `#170`_: Require the Memory Attribute Protocol if Enhanced Memory Protection is supported
-- Pull request `#169`_: Specify runtime access to file-backed variable stores
-- Quick update on the mailing-list
-- More? Feel free to send topics to the `mailing-list`_
+- `Notes of 2026.10.07`_
 
-(`Pad`_.)
-
-.. _#170: https://github.com/ARM-software/ebbr/pull/170
-.. _#169: https://github.com/ARM-software/ebbr/pull/169
-.. _mailing-list: https://lists.linaro.org/mailman3/lists/boot-architecture.lists.linaro.org/
-.. _Pad: https://mensuel.framapad.org/p/ebbr-call-of-oct-7-any7?lang=en
+.. _Notes of 2026.10.07: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2026.10.07
 
 4 November 2026
 ^^^^^^^^^^^^^^^
