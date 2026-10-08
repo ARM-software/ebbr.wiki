@@ -6,8 +6,13 @@ The weekly EBBR meeting is open for anyone to join. Notes from each meeting are 
 Date/Time
 ---------
 
-Every four weeks on Wednesdays at 14:00 UTC/BST, 6:00 PST/PDT, 22:00 CST
-(following UTC/BST daylight savings time shifts)
+Every four weeks on Wednesdays, at:
+
++-----------+----------------------------------------------------------------------+
+| 13:00 UTC | When British Summer Time (BST) is observed in the UK (March~October) |
++-----------+----------------------------------------------------------------------+
+| 14:00 UTC | Otherwise                                                            |
++-----------+----------------------------------------------------------------------+
 
 Recent & Upcoming Meetings
 --------------------------
