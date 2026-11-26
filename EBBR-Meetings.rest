@@ -32,7 +32,10 @@ Recent & Upcoming Meetings
 2 December 2026
 ^^^^^^^^^^^^^^^
 
-(No agenda yet. This will be at 14h UTC.)
+(No agenda yet. This clashes with `the Linaro Tech Forum`_ and `we might thus skip it`_. Otherwise this will be at 14h UTC.)
+
+.. _the Linaro Tech Forum: https://corecollective.dev/tech-forum/
+.. _we might thus skip it: https://lists.linaro.org/archives/list/boot-architecture@lists.linaro.org/thread/VDCSY5AJG7JRABW36TAZ2IZWXU5HQRWC/
 
 30 December 2026
 ^^^^^^^^^^^^^^^^
