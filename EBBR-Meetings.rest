@@ -17,25 +17,12 @@ Every four weeks on Wednesdays, at:
 Recent & Upcoming Meetings
 --------------------------
 
-7 October 2026
-^^^^^^^^^^^^^^
-
-- `Notes of 2026.10.07`_
-
-.. _Notes of 2026.10.07: https://github.com/ARM-software/ebbr/wiki/EBBR-Notes-2026.10.07
-
-4 November 2026
-^^^^^^^^^^^^^^^
-
-(Adjourned.)
-
 2 December 2026
 ^^^^^^^^^^^^^^^
 
-(No agenda yet. This clashes with `the Linaro Tech Forum`_ and `we might thus skip it`_. Otherwise this will be at 14h UTC.)
+(Skipped as this clashes with `the Linaro Tech Forum`_.)
 
 .. _the Linaro Tech Forum: https://corecollective.dev/tech-forum/
-.. _we might thus skip it: https://lists.linaro.org/archives/list/boot-architecture@lists.linaro.org/thread/VDCSY5AJG7JRABW36TAZ2IZWXU5HQRWC/
 
 30 December 2026
 ^^^^^^^^^^^^^^^^
@@ -44,6 +31,11 @@ Recent & Upcoming Meetings
 
 27 January 2027
 ^^^^^^^^^^^^^^^
+
+(No agenda yet. This will be at 14h UTC.)
+
+24 February 2027
+^^^^^^^^^^^^^^^^
 
 (No agenda yet. This will be at 14h UTC.)
 
