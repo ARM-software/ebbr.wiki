@@ -1,3 +1,18 @@
++-------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                         |
+| The EBBR meetings and mailing-list should move into `the CoreCollective UEFI Architecture working group`_.              |
+|                                                                                                                         |
+| This will be discussed during `the call of Jan 27`_.                                                                    |
+|                                                                                                                         |
+| If you see a strong reason why this may not be possible, please let us know on the mailing-list and/or during the call. |
+|                                                                                                                         |
++-------------------------------------------------------------------------------------------------------------------------+
+
+.. _the CoreCollective UEFI Architecture working group: https://corecollective.dev/working-groups/uefi_arch/
+.. _the call of Jan 27: #27-january-2027
+
+-----
+
 The weekly EBBR meeting is open for anyone to join. Notes from each meeting are posted here. Meeting announces are posted to the 
 `boot-architecture`_  mailing-list.
 
@@ -17,22 +32,13 @@ Every four weeks on Wednesdays, at:
 Recent & Upcoming Meetings
 --------------------------
 
-2 December 2026
-^^^^^^^^^^^^^^^
-
-(Skipped as this clashes with `the Linaro Tech Forum`_.)
-
-.. _the Linaro Tech Forum: https://corecollective.dev/tech-forum/
-
-30 December 2026
-^^^^^^^^^^^^^^^^
-
-(Skipped.)
-
 27 January 2027
 ^^^^^^^^^^^^^^^
 
-(No agenda yet. This will be at 14h UTC.)
+- Moving the EBBR meetings and mailing-list into the CoreCollective UEFI Architecture working group.
+- More?
+
+(This will be at 14h UTC.)
 
 24 February 2027
 ^^^^^^^^^^^^^^^^
